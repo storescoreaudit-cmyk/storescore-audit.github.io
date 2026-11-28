@@ -120,6 +120,36 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 .mark{font-size:18.5vw;line-height:.8;letter-spacing:-.05em;white-space:nowrap;margin-left:-.04em}
 .legal{font-size:13px;color:#999;margin-top:20px;max-width:70ch}
 
+
+.stampline{margin-top:auto;margin-bottom:32px;max-width:26ch;font-size:var(--step-small);line-height:1.4;background:var(--yellow);color:#000;padding:16px 18px}.stampline b{display:block;font-size:34px;font-weight:500;line-height:1;margin-bottom:6px}
+.hero .left{padding-bottom:0}
+.diag{margin-top:6vh;background:#fff;color:#0b157a;padding:clamp(20px,3vw,36px);max-width:760px;display:grid;align-content:start;gap:18px}
+.diag .bar{height:6px;background:#e4e7fb}.diag .bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .5s var(--ease)}
+.diag h3{font-size:clamp(1.4rem,2.2vw,2rem);font-weight:400;line-height:1.15;letter-spacing:-.01em}
+.diag p{font-size:var(--step-body);color:#2a3394}
+.diag form{display:grid;gap:12px}
+.diag input[type=url],.diag input[type=email],.diag input[type=text]{font:inherit;font-size:17px;min-height:56px;padding:0 16px;border:2px solid #c9cff5;background:#fff;color:#0b157a;width:100%}
+.diag input:focus{border-color:var(--bg);outline:none}
+.diag .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.yn2{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.yn2 button{min-height:64px;border:2px solid #c9cff5;background:#fff;color:#0b157a;font:500 18px Boska,serif;cursor:pointer;transition:transform .2s var(--ease),background .2s,border-color .2s}
+.yn2 button:hover{border-color:var(--bg);transform:translateY(-2px)}.yn2 button:active{transform:scale(.97)}
+.diag .count{font-size:clamp(4.5rem,9vw,8rem);line-height:.85;letter-spacing:-.04em;color:var(--bg)}.diag .count small{font-size:.3em}
+.diag ul{margin:0;padding-left:1.1em;color:#0b157a}.diag li{margin-bottom:6px}
+.diag .ok{background:#e9fbf2;padding:16px;color:#063}
+.diag .back{background:none;border:0;color:#2a3394;font:inherit;font-size:15px;text-decoration:underline;cursor:pointer;justify-self:start;padding:6px 0}
+.serp{padding:clamp(100px,10vw,180px) var(--m);background:var(--black)}
+.serp .grid{align-items:center}
+.serp-txt{grid-column:1/5}.serp-txt h2{font-size:var(--step-head)}.serp-txt p{margin-top:20px;max-width:38ch}.mut{color:var(--muted)}
+.cmp{grid-column:6/13;position:relative;background:#fff;color:#202124;min-height:260px;font-family:Arial,Helvetica,sans-serif;overflow:hidden}
+.res{position:absolute;inset:0;padding:32px 36px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.45}
+.res .u{color:#4d5156;font-size:14px}.res .t{color:#1a0dab;font-size:22px;line-height:1.25}.res .s{color:#8a4b00;font-size:14px}.res .d{color:#4d5156}
+.after{background:#fff;clip-path:inset(0 0 0 50%)}
+.cmp input{position:absolute;inset:auto 0 0 0;width:100%;margin:0;height:48px;opacity:0;cursor:ew-resize;z-index:3}
+.cmp::after{content:"";position:absolute;top:0;bottom:0;left:var(--x,50%);width:4px;background:var(--accent);transform:translateX(-2px);z-index:2;pointer-events:none}
+.lbl{position:absolute;bottom:12px;left:36px;right:36px;display:flex;justify-content:space-between;font-size:13px;color:#4d5156;z-index:2;pointer-events:none}
+@media(max-width:900px){.diag{margin-top:32px;order:4}.hero .left{display:contents}.stampline{order:5;margin:24px 0 40px}.serp-txt,.cmp{grid-column:1/13}.cmp{margin-top:32px;min-height:300px}.res{padding:24px 20px}.res .t{font-size:19px}.diag .row2{grid-template-columns:1fr}}
+
 /* motion */
 .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .rv.in{opacity:1;transform:none}
@@ -129,6 +159,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 @keyframes up{to{transform:none}}@keyframes fd{to{opacity:1}}
 .hero .pic img{animation:drift 18s ease-in-out infinite alternate}
 @keyframes drift{from{transform:scale(1)}to{transform:scale(1.06)}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .no-js .rv{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv,.mask>span,.fade{opacity:1;transform:none;animation:none;transition:none}.hero .pic img{animation:none}html{scroll-behavior:auto}}
 
@@ -152,15 +183,15 @@ footer{min-height:auto}footer>div:nth-child(2){height:12vh}footer .grid>div{grid
 <header class="hero">
   <div class="left">
     <a class="word" href="/">StoreScore</a>
-    <p class="talk fade">J'aide les marques artisanales Made in France à être trouvées sur Google et recommandées par ChatGPT.</p>
-    <a class="btn fade" href="outil/">Calculer mon score gratuit</a>
+    <p class="talk fade">J'aide les marques artisanales Made in France à être trouvées sur Google et recommandées par ChatGPT. Faites le diagnostic : je vous envoie ensuite votre mini-audit, offert.</p>
+    <p class="stampline fade"><b>79 %</b> des visiteurs de Marques de France offrent des cadeaux Made in France. Encore faut-il qu'ils vous trouvent.</p>
   </div>
   <div class="right">
-    <nav class="nav" aria-label="Navigation principale"><a href="#score">Score express</a><a href="#methode">Méthode</a><a href="#tarifs">Tarifs</a><a href="#questions">Questions</a><a href="en.html" hreflang="en">EN</a></nav>
-    <h1><span class="mask"><span>Visible sur Google</span></span><span class="mask"><span>et sur ChatGPT.</span></span></h1>
-    <div class="pic">
-      <div class="stamp"><b>79 %</b>des visiteurs de Marques de France offrent des cadeaux Made in France. Encore faut-il qu'ils vous trouvent.</div>
-      <img src="assets/site/telephone-google-main.jpg" width="1800" height="1200" alt="Une main tient un téléphone ouvert sur la page de recherche Google">
+    <nav class="nav" aria-label="Navigation principale"><a href="#avant-apres">Avant / après</a><a href="#methode">Méthode</a><a href="#tarifs">Tarifs</a><a href="#questions">Questions</a><a href="en.html" hreflang="en">EN</a></nav>
+    <h1><span class="mask"><span>Qu'est-ce qui vous</span></span><span class="mask"><span>cache sur Google ?</span></span></h1>
+    <div class="diag fade" id="diag" aria-live="polite">
+      <div class="bar" aria-hidden="true"><i id="prog"></i></div>
+      <div id="stage"></div>
     </div>
   </div>
 </header>
@@ -170,12 +201,19 @@ footer{min-height:auto}footer>div:nth-child(2){height:12vh}footer .grid>div{grid
   <div class="board" id="board"></div>
 </section>
 
-<section class="live" id="score" aria-labelledby="t-score">
+<section class="serp" id="avant-apres" aria-labelledby="t-serp">
   <div class="grid">
-    <h2 id="t-score" class="rv">Votre score express</h2>
-    <p class="intro rv">Six questions sur votre site, une réponse en direct. Le test complet en compte vingt, avec vos corrections prêtes à coller.</p>
-    <div class="qs rv" id="qs"></div>
-    <div class="result rv" aria-live="polite"><span class="n" id="n">0</span><p id="msg">Répondez aux questions pour voir votre score sur 100.</p></div>
+    <div class="serp-txt">
+      <h2 id="t-serp" class="rv">Le même site, vu par Google</h2>
+      <p class="rv">Faites glisser le curseur. À gauche, ce que je trouve sur la plupart des boutiques. À droite, après corrections : un titre qui dit ce que vous vendez, une description qui donne envie, vos avis en étoiles.</p>
+      <p class="mut rv">Exemple fictif, pour illustrer.</p>
+    </div>
+    <div class="cmp rv" data-ui>
+      <div class="res before"><span class="u">maison-exemple.fr</span><span class="t">Home - Maison Exemple</span><span class="d">Bienvenue ! Livraison offerte dès 60 €. Nous utilisons des cookies pour améliorer votre expérience. Accepter · Refuser · Mon compte · Panier (0)</span></div>
+      <div class="res after" id="after"><span class="u">maison-exemple.fr › sacs-cuir</span><span class="t">Maison Exemple – Sacs en cuir fabriqués à la main à Lyon</span><span class="s">Note : 4,9 sur 5 · 37 avis · De 89 € à 240 €</span><span class="d">Sacs et pochettes en cuir de veau tanné en France, cousus main dans notre atelier lyonnais. Réparables à vie. Livraison offerte.</span></div>
+      <input type="range" id="sl" min="0" max="100" value="50" aria-label="Comparer avant et après">
+      <div class="lbl"><span>Avant</span><span>Après</span></div>
+    </div>
   </div>
 </section>
 
@@ -244,7 +282,7 @@ footer{min-height:auto}footer>div:nth-child(2){height:12vh}footer .grid>div{grid
 
 <section class="cta" aria-labelledby="t-c">
   <h2 id="t-c" class="rv">Qu'on vous trouve, enfin.</h2>
-  <div class="row"><p>Trois minutes pour savoir ce qui vous cache sur Google et ChatGPT. C'est gratuit.</p><a class="btn" href="outil/">Calculer mon score gratuit</a></div>
+  <div class="row"><p>Trois minutes pour savoir ce qui vous cache sur Google et ChatGPT. C'est gratuit.</p><a class="btn" href="#diag">Faire mon diagnostic offert</a></div>
 </section>
 </main>
 
@@ -271,15 +309,33 @@ const T=[["c y span","<h2 id='t-constat'>Le constat</h2><small>Sur les boutiques
 [0],[0],["c g","<span>Testez votre site</span><small>Gratuit, 3 minutes →</small>","a"],[0],[0],[0]];
 const b=document.getElementById("board");
 b.innerHTML=T.map((t,i)=>{const c=i%6,r=Math.floor(i/6);if(t[0]===0)return`<div class="tile" aria-hidden="true"><i style="background-position:${c*20}% ${r*33.333}%"></i></div>`;const tag=t[2]?"a":"div";return`<${tag} class="tile ${t[0]}"${t[2]?' href="outil/"':""}>${t[1]}</${tag}>`}).join("");
-const Q=["Le titre Google de votre accueil dit ce que vous vendez.","Vos fiches indiquent dimensions, matière et entretien.","Vos photos ont un texte descriptif.","Des avis clients s'affichent sur vos fiches.","Votre site est déclaré dans Google Search Console.","Vos produits apparaissent dans Google Shopping."];
-const W=[22,20,12,18,16,12],st=Q.map(()=>null);
-const qs=document.getElementById("qs");
-qs.innerHTML=Q.map((q,i)=>`<div class="q"><span id="q${i}">${q}</span><div class="yn" role="group" aria-labelledby="q${i}"><button data-i="${i}" data-v="1" aria-pressed="false">Oui</button><button data-i="${i}" data-v="0" aria-pressed="false">Non</button></div></div>`).join("");
-const n=document.getElementById("n"),m=document.getElementById("msg");
-qs.addEventListener("click",e=>{const x=e.target.closest("button");if(!x)return;const i=+x.dataset.i;st[i]=+x.dataset.v;
-x.parentNode.querySelectorAll("button").forEach(y=>y.setAttribute("aria-pressed",y===x));
-const s=st.reduce((a,v,j)=>a+(v===1?W[j]:0),0);n.textContent=s;const done=st.every(v=>v!==null);
-m.innerHTML=!done?"Continuez, votre score se met à jour.":s<50?"Google passe à côté de vous. <a href='outil/'>Le test complet</a> vous dit quoi corriger en premier.":s<80?"De bonnes bases. <a href='outil/'>Le test complet</a> trouve ce qui manque encore.":"Très bonne base. <a href='outil/'>Le test complet</a> vérifie les 14 autres points."});
+const Q=[["Le titre Google de votre page d'accueil dit-il ce que vous vendez ?","Tapez le nom de votre marque sur Google : le titre bleu doit dire « sacs en cuir », « bijoux en argent »…",22,"Réécrire le titre Google de l'accueil avec votre produit et votre lieu de fabrication."],
+["Vos fiches produits indiquent-elles dimensions, matière et entretien ?","Ouvrez votre produit phare : une cliente doit tout savoir sans vous écrire.",20,"Compléter vos fiches : dimensions, matière, entretien, délais, retours."],
+["Des avis clients s'affichent-ils sur vos fiches produits ?","Pas seulement sur Google : sous le prix, là où l'on achète.",18,"Afficher vos avis clients sur les fiches, là où se décide l'achat."],
+["Vos photos ont-elles une description lisible par Google ?","Le « texte alternatif » de chaque image : produit, matière, couleur.",12,"Décrire chaque photo pour apparaître aussi dans Google Images."],
+["Votre site est-il déclaré dans Google Search Console ?","C'est gratuit, et c'est là que Google vous dit ce qui bloque.",16,"Déclarer votre site dans Google Search Console et corriger les pages en erreur."],
+["Vos produits apparaissent-ils dans l'onglet Shopping de Google ?","Cherchez votre produit sur Google, puis cliquez sur « Shopping ».",12,"Connecter votre catalogue à Google Merchant Center (gratuit)."]];
+const D={url:"",a:[],step:0};
+const stage=document.getElementById("stage"),prog=document.getElementById("prog");
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const P=p=>{prog.style.width=p+"%"};
+function start(){P(4);stage.innerHTML=`<h3>Collez l'adresse de votre boutique</h3><p>6 questions, 2 minutes. Votre score s'affiche tout de suite.</p><form id="f0"><label class="sr" for="u">Adresse de votre site</label><input id="u" type="url" inputmode="url" placeholder="https://votre-boutique.fr" required value="${esc(D.url)}"><button class="btn" type="submit">Commencer le diagnostic</button></form>`;
+document.getElementById("f0").addEventListener("submit",e=>{e.preventDefault();let v=document.getElementById("u").value.trim();if(!/^https?:\/\//.test(v))v="https://"+v;D.url=v;D.step=0;D.a=[];q()})}
+function q(){const i=D.step,x=Q[i];P(10+i*14);stage.innerHTML=`<p>Question ${i+1} sur 6</p><h3>${x[0]}</h3><p>${x[1]}</p><div class="yn2"><button data-v="1">Oui</button><button data-v="0">Non</button><button data-v="0">Je ne sais pas</button></div><button class="back" type="button" id="bk">Revenir</button>`;
+stage.querySelector(".yn2").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;D.a[i]=+b.dataset.v;D.step++;D.step<6?q():res()});
+document.getElementById("bk").addEventListener("click",()=>{if(D.step>0){D.step--;q()}else start()})}
+function res(){P(96);const s=D.a.reduce((t,v,j)=>t+(v?Q[j][2]:0),0);const todo=Q.filter((x,j)=>!D.a[j]).sort((m,n)=>n[2]-m[2]).slice(0,3);
+const verdict=s<50?"Google passe à côté de vous.":s<80?"De bonnes bases, mais il manque l'essentiel.":"Très bonne base.";
+stage.innerHTML=`<p>Score de visibilité de ${esc(D.url.replace(/^https?:\/\//,""))}</p><div class="count"><span id="cnt">0</span><small>/100</small></div><h3>${verdict}</h3>${todo.length?`<p>Vos priorités :</p><ul>${todo.map(x=>`<li>${x[3]}</li>`).join("")}</ul>`:""}<p><b>Je regarde votre site moi-même</b> et je vous envoie un mini-audit en 5 points, avec les textes prêts à coller. Offert, sous 24 h.</p><form id="f1"><div class="row2"><div><label class="sr" for="pn">Prénom</label><input id="pn" type="text" placeholder="Prénom" autocomplete="given-name" required></div><div><label class="sr" for="em">Email</label><input id="em" type="email" placeholder="Email" autocomplete="email" required></div></div><button class="btn" type="submit">Recevoir mon mini-audit offert</button></form>`;
+let c=0;const el=document.getElementById("cnt");const t=setInterval(()=>{c=Math.min(s,c+2);el.textContent=c;if(c>=s)clearInterval(t)},18);
+document.getElementById("f1").addEventListener("submit",async e=>{e.preventDefault();const btn=e.target.querySelector("button");btn.textContent="Envoi…";btn.disabled=true;
+const body={_subject:"Nouveau diagnostic StoreScore : "+D.url,site:D.url,score:s,prenom:document.getElementById("pn").value,email:document.getElementById("em").value,reponses:Q.map((x,j)=>x[0]+" "+(D.a[j]?"OUI":"NON")).join(" | "),_template:"table",_captcha:"false"};
+try{const r=await fetch("https://formsubmit.co/ajax/neil@getstorescore.shop",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(body)});if(!r.ok)throw 0;P(100);stage.innerHTML=`<div class="ok"><h3>C'est noté, ${esc(body.prenom)} !</h3><p>Je regarde ${esc(D.url.replace(/^https?:\/\//,""))} et je vous écris sous 24 h à ${esc(body.email)}.</p></div><p>En attendant, le <a href="outil/">test complet en 20 points</a> vous donne aussi vos textes prêts à coller.</p>`}
+catch(err){const mt="mailto:neil@getstorescore.shop?subject="+encodeURIComponent("Mini-audit pour "+D.url)+"&body="+encodeURIComponent("Bonjour Neil,\n\nJ'ai fait le diagnostic : "+s+"/100.\nSite : "+D.url+"\nPrénom : "+body.prenom+"\n\nJe veux bien mon mini-audit offert.");stage.innerHTML=`<h3>Un petit souci d'envoi.</h3><p>Écrivez-moi directement à neil@getstorescore.shop, ou <a href="${mt}">cliquez ici pour ouvrir le mail déjà rempli</a>.</p>`}})}
+start();
+const sl=document.getElementById("sl"),af=document.getElementById("after"),cmp=sl.parentNode;
+const setX=v=>{af.style.clipPath=`inset(0 0 0 ${v}%)`;cmp.style.setProperty("--x",v+"%")};sl.addEventListener("input",()=>setX(sl.value));
+cmp.addEventListener("pointermove",e=>{if(e.buttons!==1&&e.pointerType==="mouse")return;const r=cmp.getBoundingClientRect();const v=Math.max(0,Math.min(100,(e.clientX-r.left)/r.width*100));sl.value=v;setX(v)});
 const io="IntersectionObserver"in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15}):null;
 document.querySelectorAll(".rv").forEach((el,k)=>{el.style.transitionDelay=(k%4)*75+"ms";io?io.observe(el):el.classList.add("in")});
 }
