@@ -1,0 +1,349 @@
+{
+ "lang": "fr",
+ "accent": "#ff4d4d",
+ "accent_fg": "#ffffff",
+ "accent_light": "#c21f1f",
+ "slides": [
+  {
+   "type": "text",
+   "theme": "light",
+   "tag": "🎲 Histoire vraie",
+   "cards": [
+    [
+     "photos/lib/trois-des-rouges.jpg",
+     40,
+     170,
+     520,
+     600,
+     -7,
+     "",
+     "50% 55%"
+    ],
+    [
+     "photos/lib/billets-un-dollar-tas.jpg",
+     560,
+     240,
+     470,
+     540,
+     6,
+     "",
+     "50% 50%"
+    ]
+   ],
+   "emoji": [
+    [
+     "🤯",
+     470,
+     110,
+     140,
+     12
+    ],
+    [
+     "🎲",
+     10,
+     650,
+     140,
+     -12
+    ],
+    [
+     "🏠",
+     920,
+     150,
+     110,
+     -10
+    ],
+    [
+     "💸",
+     940,
+     690,
+     110,
+     10
+    ]
+   ],
+   "title": "Le Monopoly a été\ninventé par une femme.\n*Elle a touché 500 $.*",
+   "fs": 76,
+   "ty": 830,
+   "lh": 1.08,
+   "sub": "L'histoire de Lizzie Magie 👇",
+   "sy": 1210
+  },
+  {
+   "type": "text",
+   "theme": "dark",
+   "tag": "01 · Elle",
+   "num": "10 $",
+   "ns": 240,
+   "title": "par semaine,\n*comme sténographe.*",
+   "fs": 62,
+   "ty": 440,
+   "lh": 1.12,
+   "sub": "Née en 1866 dans l'Illinois, Lizzie\nMagie gagne 10 $ par semaine. Elle suit\nles idées de l'économiste Henry George\n(NWHM, Public Domain Review).",
+   "sy": 620,
+   "cards": [
+    [
+     "photos/lib/lettre-ancienne-calligraphie.jpg",
+     90,
+     960,
+     560,
+     320,
+     -5,
+     "",
+     "50% 50%"
+    ]
+   ],
+   "emoji": [
+    [
+     "⌨️",
+     780,
+     1000,
+     150,
+     10
+    ],
+    [
+     "💡",
+     880,
+     170,
+     110,
+     -8
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "theme": "light",
+   "tag": "02 · L'invention",
+   "num": "1904",
+   "ns": 240,
+   "title": "Elle brevète\n*« The Landlord's Game ».*",
+   "fs": 62,
+   "ty": 440,
+   "lh": 1.12,
+   "sub": "Brevet US 748 626, accordé en janvier\n1904 (University of Iowa Libraries).\nBut du jeu : dénoncer les monopoles\nde Carnegie ou Rockefeller (NWHM).",
+   "sy": 620,
+   "cards": [
+    [
+     "photos/lib/des-plateau-jeu.jpg",
+     90,
+     960,
+     560,
+     320,
+     -5,
+     "",
+     "50% 50%"
+    ]
+   ],
+   "emoji": [
+    [
+     "📜",
+     780,
+     1000,
+     150,
+     10
+    ],
+    [
+     "🏭",
+     880,
+     170,
+     110,
+     -8
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "theme": "dark",
+   "tag": "03 · Le bouche-à-oreille",
+   "num": "Quakers",
+   "ns": 210,
+   "title": "ajoutent les rues\n*d'Atlantic City.*",
+   "fs": 62,
+   "ty": 440,
+   "lh": 1.12,
+   "sub": "Le jeu circule de main en main : Wharton,\nHarvard, Columbia… Puis les Quakers\nd'Atlantic City y mettent les noms de\nleur quartier (NWHM).",
+   "sy": 620,
+   "cards": [
+    [
+     "photos/lib/atlantic-city-grande-roue.jpg",
+     90,
+     960,
+     560,
+     320,
+     -5,
+     "",
+     "50% 25%"
+    ]
+   ],
+   "emoji": [
+    [
+     "🎡",
+     780,
+     1000,
+     150,
+     10
+    ],
+    [
+     "🏘️",
+     880,
+     170,
+     110,
+     -8
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "theme": "light",
+   "tag": "04 · Le copieur",
+   "num": "4 $",
+   "ns": 240,
+   "title": "la toile cirée peinte\n*par Charles Darrow.*",
+   "fs": 62,
+   "ty": 440,
+   "lh": 1.12,
+   "sub": "Au chômage pendant la Grande Dépression,\nil découvre le jeu chez des amis, peint\nsa version et la vend 4 $ pièce (Public\nDomain Review, The Strong, U. of Iowa).",
+   "sy": 620,
+   "cards": [
+    [
+     "photos/lib/registre-ancien-manuscrit.jpg",
+     90,
+     960,
+     560,
+     320,
+     -5,
+     "",
+     "50% 50%"
+    ]
+   ],
+   "emoji": [
+    [
+     "🖌️",
+     780,
+     1000,
+     150,
+     10
+    ],
+    [
+     "💼",
+     880,
+     170,
+     110,
+     -8
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "theme": "dark",
+   "tag": "05 · Le deal",
+   "num": "500 $",
+   "ns": 240,
+   "title": "pour Lizzie.\n*Des millions* pour Darrow.",
+   "fs": 62,
+   "ty": 440,
+   "lh": 1.12,
+   "sub": "1935 : Parker Brothers achète le jeu\nde Darrow et rachète le brevet de Magie\npour 500 $, sans royalties (The Strong,\nU. of Iowa). Darrow devient millionnaire.",
+   "sy": 620,
+   "cards": [
+    [
+     "photos/lib/billets-un-dollar-tas.jpg",
+     90,
+     960,
+     560,
+     320,
+     -5,
+     "",
+     "50% 50%"
+    ]
+   ],
+   "emoji": [
+    [
+     "💸",
+     780,
+     1000,
+     150,
+     10
+    ],
+    [
+     "😤",
+     880,
+     170,
+     110,
+     -8
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "theme": "light",
+   "tag": "06 · La vérité",
+   "num": "1973",
+   "ns": 240,
+   "title": "un prof d'économie\n*déterre l'histoire.*",
+   "fs": 62,
+   "ty": 440,
+   "lh": 1.12,
+   "sub": "Attaqué pour son jeu « Anti-Monopoly »,\nRalph Anspach fouille les archives et\nretrouve les brevets de Lizzie Magie\n(NWHM, Public Domain Review).",
+   "sy": 620,
+   "cards": [
+    [
+     "photos/lib/livres-anciens-etageres-kraft.jpg",
+     90,
+     960,
+     560,
+     320,
+     -5,
+     "",
+     "50% 50%"
+    ]
+   ],
+   "emoji": [
+    [
+     "🔍",
+     780,
+     1000,
+     150,
+     10
+    ],
+    [
+     "⚖️",
+     880,
+     170,
+     110,
+     -8
+    ]
+   ]
+  },
+  {
+   "type": "quote",
+   "style": "min",
+   "theme": "dark",
+   "tag": "💬 Citation",
+   "title": "Il aurait bien pu s'appeler le *« Jeu de la vie »*, car il contient tous les éléments du succès et de l'échec du monde réel.",
+   "author": "Lizzie Magie\nSingle Tax Review, 1902\n(via National Women's History Museum, traduite)",
+   "ty": 330,
+   "tr": 80,
+   "fs": 72,
+   "sy": 1000
+  },
+  {
+   "type": "cta",
+   "theme": "green",
+   "tag": "💡 La leçon",
+   "title": "L'idée ne suffit pas.\n*Celui qui la vend\nbien gagne.*",
+   "fs": 78,
+   "ty": 190,
+   "sub": "Darrow n'a rien inventé. Il a emballé,\nmontré et vendu le jeu.\n\n✅ Raconte ton histoire sur ta boutique\n✅ Mets ton nom partout (marque, domaine)\n✅ Des photos qui donnent envie\n✅ Un achat simple en 3 clics\n\nAudit de ta boutique dès 49 €\nLien en bio 🔗 · Enregistre ce post 🔖",
+   "sy": 520,
+   "ss": 34,
+   "emoji": [
+    [
+     "🎲",
+     860,
+     1110,
+     150,
+     10
+    ]
+   ]
+  }
+ ]
+}
