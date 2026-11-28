@@ -613,3 +613,10 @@ Format paysage : utiliser en fond plein écran recadré ou en carte (card) dans 
 - ordinateur-vintage-sombre.jpg — Callum Mullin / Unsplash (photo-1745006485274)
 - barrette-ram-sombre.jpg — Franck V. / Unsplash (photo-1542978709)
 - bureau-annees80-ordinateur.jpg — National Cancer Institute / Unsplash (photo-1576669803361)
+
+## Ajout du 28 nov 2026 après-midi (Unsplash, licence Unsplash — créditer « Photo : [auteur] / Unsplash, modifiée »)
+- valises-vintage-deux-ries.jpg — Ries Bosch / Unsplash (photo-1762883691346)
+- valises-vintage-pile-couleurs.jpg — engin akyurt / Unsplash (photo-1768668053205) — non utilisée
+- valise-cuir-usee-sol.jpg — Kelly Sikkema / Unsplash (photo-1728939862876) — malle plate vue de dessus
+- valise-salon-retro.jpg — Sam Melchor / Unsplash (photo-1692434215747) — non utilisée (étiquette « Satchmo »)
+- homme-marche-route-foret.jpg — sarandy westfall / Unsplash (photo-1526362723002)

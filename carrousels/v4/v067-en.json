@@ -1,0 +1,29 @@
+{
+ "lang": "en",
+ "accent": "#b18cff",
+ "accent_light": "#6a35d9",
+ "slides": [
+  {"type":"min","style":"min","theme":"dark","tag":"🛍️ Black Friday 2026","huge":"$13.1B","hy":200,"hs":300,"hc":"#b18cff",
+   "title":"spent online in the US\n*in a single day.*","ty":560,"fs":84,
+   "sub":"A new all-time record, yesterday.\nWhat it means for your store 👇","sy":960,"ss":42},
+  {"type":"min","style":"min","theme":"light","tag":"01 · The growth","huge":"+11%","hy":210,"hs":320,"hc":"#6a35d9",
+   "title":"vs Black Friday 2025.\n*Above Adobe's own forecast.*","ty":560,"fs":66,
+   "sub":"2025: $11.8B. Adobe had forecast about\n$12.9B for 2026. Final number: $13.1B\n(Adobe Analytics, via Reuters, Nov 28).","sy":840,"ss":36},
+  {"type":"min","style":"min","theme":"dark","tag":"02 · Despite prices","huge":"3.8%","hy":210,"hs":320,"hc":"#b18cff",
+   "title":"inflation.\n*People bought anyway.*","ty":560,"fs":72,
+   "sub":"Deals on apparel and appliances led.\nElectronics and gaming sold strongly.\nAnd essentials: cleaning, pet care,\nhygiene (Reuters).","sy":820,"ss":36},
+  {"type":"min","style":"min","theme":"light","tag":"03 · The stores","huge":"−2.2%","hy":210,"hs":300,"hc":"#6a35d9",
+   "title":"foot traffic in physical\nstores. *Online kept growing.*","ty":560,"fs":64,
+   "sub":"Nearly 930 million store visits on\nBlack Friday, down from last year\n(PassBy, via Reuters). The money\nmoved to screens.","sy":840,"ss":36},
+  {"type":"min","style":"min","theme":"dark","tag":"04 · The AI shopper","huge":"+68%","hy":210,"hs":320,"hc":"#b18cff",
+   "title":"better conversion from\n*AI chatbots & browsers.*","ty":560,"fs":68,
+   "sub":"Compared with a year earlier (Adobe).\nThey show up already convinced.\nIf your product page is vague,\nthe AI recommends someone else.","sy":820,"ss":36},
+  {"type":"quote","style":"min","theme":"light","tag":"💬 Quote","title":"These marquee days still have *a lot of staying power.*",
+   "author":"Vivek Pandya\nDirector, Adobe Digital Insights\n(The Center Square, Nov 25, 2026)","ty":360,"tr":80,"fs":86,"sy":900},
+  {"type":"min","style":"min","theme":"dark","tag":"05 · Not over yet","huge":"$15.1B","hy":210,"hs":290,"hc":"#b18cff",
+   "title":"expected on *Cyber Monday*\n(Nov 30, +6.2%).","ty":560,"fs":70,
+   "sub":"About $47.5B across the 5 days from\nThanksgiving to Cyber Monday\n(Adobe forecast). You still have\n48 hours to fix your store.","sy":820,"ss":36},
+  {"type":"cta","style":"min","theme":"green","tag":"💡 The lesson","title":"The buyers are online.\n*Is your store ready?*","ty":210,"fs":80,
+   "sub":"✅ Offer clear in 3 seconds on mobile\n✅ Detailed product pages (sizes,\n     materials, delivery): AI reads them\n✅ Reviews, shipping, returns visible\n✅ Checkout in a few taps\n\nStore audit from €49\nLink in bio 🔗 · Save this post 🔖","sy":520,"ss":38}
+ ]
+}
