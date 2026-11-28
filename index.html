@@ -1,215 +1,288 @@
-<!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>StoreScore</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StoreScore – Visibilité Google et ChatGPT pour marques Made in France</title>
+<meta name="description" content="StoreScore aide les marques artisanales Made in France à être trouvées sur Google et recommandées par ChatGPT. Testez gratuitement votre score de visibilité.">
+<link rel="canonical" href="https://getstorescore.shop/">
+<link rel="alternate" hreflang="en" href="https://getstorescore.shop/en.html">
+<meta property="og:title" content="StoreScore – Visible sur Google et ChatGPT">
+<meta property="og:description" content="Votre score de visibilité Google et IA en 3 minutes, et les corrections prêtes à coller.">
+<meta property="og:image" content="https://getstorescore.shop/assets/site/telephone-google-main.jpg">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=boska@400,401,500&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"StoreScore","url":"https://getstorescore.shop/","description":"Audits et visibilité Google et IA pour les marques artisanales Made in France sur Shopify.","email":"neil@getstorescore.shop","sameAs":["https://www.instagram.com/storescore.audit/"]}</script>
 <style>
-/* Layout: an audit report — left-aligned thesis, a live score sheet beside it, then process, pricing, FAQ */
-:root{
-  --paper:#f3f4f7; --card:#ffffff; --ink:#14171f; --muted:#5b6170; --line:#dcdfe6;
-  --accent:#2f45ff; --accent-ink:#ffffff; --mark:#ffe14d; --good:#1e9e62; --warn:#d98a00; --bad:#d6453d;
-  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
-  --body:"Instrument Sans",ui-sans-serif,system-ui,sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
-}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --paper:#0f1117; --card:#171a23; --ink:#eef0f5; --muted:#9aa1b2; --line:#2a2f3c;
-  --accent:#7b8bff; --accent-ink:#0f1117; --mark:#e8c93a; --good:#3cc489; --warn:#f0a929; --bad:#f06a61; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --paper:#0f1117; --card:#171a23; --ink:#eef0f5; --muted:#9aa1b2; --line:#2a2f3c;
-  --accent:#7b8bff; --accent-ink:#0f1117; --mark:#e8c93a; --good:#3cc489; --warn:#f0a929; --bad:#f06a61; color-scheme:dark}
-*{box-sizing:border-box}
-body{background:var(--paper);color:var(--ink);font:16px/1.6 var(--body);
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1080px;margin:0 auto}
+:root{--bg:#1423b8;--surface:#1220a6;--ink:#fff;--muted:#c9cff5;--accent:#1fc27a;--accent-ink:#0a0a0a;--black:#000;--yellow:#f7dd47;--pink:#e9479f;
+--step-small:clamp(.8125rem,.79rem + .1vw,.875rem);--step-body:clamp(1.0625rem,1rem + .25vw,1.1875rem);--step-lead:clamp(1.25rem,1.1rem + .7vw,1.625rem);--step-head:clamp(2rem,1.3rem + 3.2vw,4rem);--step-display:clamp(3.4rem,7.4vw,8.6rem);
+--m:clamp(20px,2.6vw,40px);--axis:34%;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--step-body)/1.5 Boska,Georgia,serif;letter-spacing:.005em;overflow-x:clip}
 a{color:inherit}
-h1,h2,h3{font-family:var(--display);line-height:1.08;text-wrap:balance;margin:0}
-.eyebrow{font:600 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-nav{display:flex;justify-content:space-between;align-items:center;padding-block:22px}
-.logo{font:800 22px/1 var(--display);letter-spacing:-.02em}
-.logo b{color:var(--accent)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:10px;
-  background:var(--accent);color:var(--accent-ink);font:600 16px/1 var(--body);text-decoration:none;border:0;cursor:pointer}
-.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
-.btn:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
-.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center;padding-block:32px 72px}
-.hero>*{min-width:0}
-.hero h1{font-size:clamp(40px,6vw,68px);font-weight:800;letter-spacing:-.03em;margin-block:14px 20px}
-.hero h1 mark{background:linear-gradient(transparent 58%,var(--mark) 58%);color:inherit;padding:0 .05em}
-.lede{font-size:19px;color:var(--muted);max-width:34ch;margin:0 0 28px}
-.ctas{display:flex;flex-wrap:wrap;gap:12px}
-.fine{font-size:14px;color:var(--muted);margin-top:14px}
-/* score sheet */
-.sheet{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 20px 50px -30px rgba(20,23,31,.35)}
-.sheet-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:18px}
-.store{font:600 15px/1.3 var(--body)} .store small{display:block;color:var(--muted);font:400 13px var(--mono)}
-.score{font:800 64px/0.9 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
-.score span{font-size:20px;color:var(--muted);letter-spacing:0}
-.row{display:grid;grid-template-columns:1fr auto;gap:6px 12px;padding-block:10px;border-top:1px solid var(--line);font-size:14px}
-.row b{font:600 13px var(--mono);font-variant-numeric:tabular-nums}
-.bar{grid-column:1/-1;height:6px;background:var(--line);border-radius:3px;overflow:hidden}
-.bar i{display:block;height:100%;border-radius:3px}
-.fix{margin-top:16px;padding:14px;border-radius:10px;background:var(--paper);font-size:14px}
-.fix strong{display:block;font:600 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--bad);margin-bottom:4px}
-.tag{font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:4px 8px;white-space:nowrap}
-section{padding-block:64px;border-top:1px solid var(--line)}
-section h2{font-size:clamp(30px,4vw,44px);font-weight:700;letter-spacing:-.02em;margin:10px 0 32px;max-width:20ch}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;list-style:none;padding:0;margin:0;counter-reset:s}
-.steps li{counter-increment:s;min-width:0}
-.steps li::before{content:"Step " counter(s);display:block;font:600 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
-.steps h3{font-size:22px;margin-bottom:8px}
-.steps p{margin:0;color:var(--muted)}
-.checks{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
-.check{min-width:0}
-.check b{display:block;font:800 34px/1 var(--display);font-variant-numeric:tabular-nums}
-.check span{font-size:14px;color:var(--muted)}
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
-.plan{display:flex;flex-direction:column;gap:14px;padding:26px;border:1px solid var(--line);border-radius:16px;background:var(--card);min-width:0}
-.plan.pick{border:2px solid var(--accent)}
-.plan h3{font-size:22px}
-.price{font:800 44px/1 var(--display);letter-spacing:-.03em}
-.price small{font:500 15px var(--body);color:var(--muted);letter-spacing:0}
-.plan ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px;display:grid;gap:6px;flex:1}
-.plan .btn{width:100%}
-.faq{display:grid;gap:0;max-width:760px}
-details{border-top:1px solid var(--line);padding-block:18px}
-details:last-child{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;font:600 18px var(--body);list-style:none}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";float:right;color:var(--muted)}
-details[open] summary::after{content:"–"}
-details p{color:var(--muted);margin:10px 0 0}
-.contact{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:8px}
-.addr{font:600 16px var(--mono);padding:12px 16px;border:1.5px dashed var(--line);border-radius:10px;user-select:all;overflow-wrap:anywhere}
-footer{padding-block:40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
-@media (max-width:860px){
-  .hero{grid-template-columns:1fr;gap:36px}
-  .steps,.plans{grid-template-columns:1fr}
-  .checks{grid-template-columns:repeat(2,1fr)}
-}
-@media (prefers-reduced-motion:no-preference){
-  .bar i{animation:fill 1.1s cubic-bezier(.2,.7,.2,1) both}
-  @keyframes fill{from{width:0}}
+img{display:block;max-width:100%}
+h1,h2,h3,p{margin:0}
+h1,h2{font-weight:400;letter-spacing:-.02em;line-height:.95;text-wrap:balance}
+em{font-style:italic}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;background:var(--accent);color:var(--accent-ink);font:500 var(--step-body)/1 Boska,serif;text-decoration:none;border:0;cursor:pointer;transition:transform .25s var(--ease),background .25s}
+.btn:hover{transform:translateY(-2px);background:#2ad98a}.btn:active{transform:translateY(0)}
+.btn.ink{background:var(--black);color:#fff}.btn.ink:hover{background:#222}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.wrap{padding-inline:var(--m)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}
+
+/* hero */
+.hero{min-height:100svh;display:grid;grid-template-columns:var(--axis) 1fr;column-gap:24px;padding:28px var(--m) 0;overflow:hidden}
+.hero .left{display:flex;flex-direction:column}
+.word{font-size:var(--step-lead);text-decoration:none;font-weight:500}
+.hero .talk{margin-top:28vh;max-width:24ch;font-size:var(--step-lead);line-height:1.35}
+.hero .talk+.btn{margin-top:32px;align-self:flex-start}
+.nav{display:flex;gap:28px;flex-wrap:wrap;font-size:var(--step-small)}
+.nav a{text-decoration:none;font-size:15px;padding:6px 0}.nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.hero h1{font-size:var(--step-display);line-height:.92;letter-spacing:-.03em;margin-top:12vh}
+.mask{display:block;overflow:hidden;padding-bottom:.06em}.mask>span{display:block}
+.hero .pic{position:relative;margin-top:7vh}
+.hero .pic img{width:100%;height:46vh;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+.stamp{position:relative;z-index:2;width:280px;background:var(--yellow);color:#000;padding:20px 22px;margin-bottom:-56px;font-size:var(--step-small);line-height:1.35}
+.stamp b{display:block;font-size:40px;font-weight:500;line-height:1;margin-bottom:6px}
+
+/* mosaic */
+.mosaic{padding:12px;background:var(--black)}
+.board{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.tile{aspect-ratio:1;overflow:hidden;position:relative}
+.tile i{position:absolute;inset:0;background-image:url(assets/site/atelier-etabli-outils.jpg);background-size:600% 400%;filter:grayscale(1) contrast(1.05);transition:transform .6s var(--ease)}
+.tile:hover i{transform:scale(1.08)}
+.tile.c{padding:16px;display:flex;flex-direction:column;justify-content:space-between;font-size:18px;line-height:1.3}
+.tile.c h2{font-size:2.6vw;line-height:1}
+.c.y{background:var(--yellow);color:#000}.c.b{background:var(--bg)}.c.p{background:var(--pink);color:#000}.c.g{background:var(--accent);color:#000;text-decoration:none}
+.c.g:hover{background:#2ad98a}
+.c small{font-size:var(--step-small)}
+
+/* live score */
+.live{background:var(--yellow);color:#000;padding:clamp(80px,10vw,160px) var(--m)}
+.live .grid{align-items:start}
+.live h2{grid-column:1/6;font-size:var(--step-head)}
+.live .intro{grid-column:1/6;margin-top:24px;max-width:36ch}
+.qs{grid-column:7/13;grid-row:1/span 3;display:grid;gap:10px}
+.q{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;background:#f1d43a;padding:14px 16px}
+.q span{font-size:var(--step-body)}
+.yn{display:flex}.yn button{min-width:64px;min-height:44px;border:0;background:#fff;color:#000;font:500 16px Boska,serif;cursor:pointer;transition:background .2s}
+.yn button[aria-pressed=true]{background:#000;color:#fff}
+.result{grid-column:1/6;grid-row:3;margin-top:48px;display:flex;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.result .n{font-size:clamp(6rem,14vw,13rem);line-height:.8;letter-spacing:-.04em}
+.result p{max-width:26ch;font-size:var(--step-body);padding-bottom:10px}
+
+/* steps */
+.steps{background:var(--black);padding:clamp(100px,12vw,200px) var(--m)}
+.st{margin-bottom:56px}.st:last-child{margin-bottom:0}
+.st h2,.st h3{font-size:clamp(2.2rem,4.6vw,4.75rem);line-height:1;font-weight:400;letter-spacing:-.02em}
+.st p{margin-top:12px;max-width:34ch;color:var(--muted)}
+.st:nth-child(1){grid-column:1/13}.st:nth-child(2){grid-column:3/13}.st:nth-child(3){grid-column:5/13}.st:nth-child(4){grid-column:7/13}
+.st:nth-child(4) h3{color:var(--accent)}
+
+/* checks list */
+.list{padding:clamp(100px,10vw,160px) var(--m)}
+.list h2{grid-column:1/4;font-size:clamp(1.75rem,2.2vw,2rem);line-height:1.05}
+.cols{grid-column:5/13;columns:4;column-gap:32px;font-size:clamp(1.0625rem,1.2vw,1.375rem);line-height:1.5}
+.cols span{display:block;break-inside:avoid}.cols .k{color:var(--muted);break-before:column}.cols .k:first-child{break-before:auto}
+.list .pics{grid-column:1/13;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:80px}
+.pics figure{margin:0}.pics img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+.pics figcaption{font-size:var(--step-small);color:var(--muted);margin-top:8px}
+
+/* pricing */
+.price{background:var(--surface);padding:clamp(100px,10vw,160px) var(--m)}
+table{width:100%;border-collapse:collapse;font-size:clamp(1.0625rem,1.3vw,1.375rem)}
+th,td{text-align:left;vertical-align:top;padding:20px 16px}
+thead th{font-weight:500;font-size:clamp(1.5rem,2.4vw,2.6rem);line-height:1.05;letter-spacing:-.02em}
+thead th span{display:block;font-weight:400;margin-top:6px}thead th small{font-size:16px}
+thead th:first-child{font-size:clamp(1.75rem,2.2vw,2rem)}
+tbody tr:nth-child(odd){background:#1a2ac2}
+.rec{background:var(--accent)!important;color:#000}
+tbody td:first-child{color:var(--muted);width:30%}
+.mob{display:none}
+
+/* faq */
+.faq{padding:clamp(100px,10vw,160px) var(--m)}
+.faq h2{grid-column:1/4;font-size:clamp(1.75rem,2.2vw,2rem);line-height:1.05}
+.faq .txt{grid-column:5/13;columns:2;column-gap:56px}
+.faq .txt p{break-inside:avoid;margin-bottom:20px;max-width:36ch}.faq .txt b{font-weight:500}
+
+/* cta + footer */
+.cta{background:#fff;color:var(--bg);min-height:auto;row-gap:clamp(64px,8vw,140px);padding:clamp(80px,10vw,140px) var(--m) 40px;display:grid;grid-template-rows:1fr auto}
+.cta h2{font-size:clamp(3.4rem,9.5vw,10rem);line-height:.9;letter-spacing:-.03em}
+.cta .row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.cta .row p{max-width:40ch;font-size:20px;color:#0b157a}
+footer{background:var(--black);min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;padding:40px var(--m) 20px}
+footer .grid>div{grid-column:span 3;font-size:16px;line-height:1.6;color:#bbb}footer .grid>div b{display:block;color:#fff;font-weight:500}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.mark{font-size:18.5vw;line-height:.8;letter-spacing:-.05em;white-space:nowrap;margin-left:-.04em}
+.legal{font-size:13px;color:#999;margin-top:20px;max-width:70ch}
+
+/* motion */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.mask>span{transform:translateY(105%);animation:up .9s var(--ease) forwards}
+.mask:nth-child(2)>span{animation-delay:.11s}
+.fade{opacity:0;animation:fd .8s var(--ease) .55s forwards}
+@keyframes up{to{transform:none}}@keyframes fd{to{opacity:1}}
+.hero .pic img{animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.06)}}
+.no-js .rv{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv,.mask>span,.fade{opacity:1;transform:none;animation:none;transition:none}.hero .pic img{animation:none}html{scroll-behavior:auto}}
+
+@media(max-width:900px){
+.hero{grid-template-columns:1fr;padding-top:20px;min-height:auto}
+.hero .left{display:contents}.word{order:1}.nav{order:2;margin-top:8px}.hero h1{order:3;margin-top:48px;font-size:10.6vw;line-height:.9}
+.hero .talk{order:4;margin-top:24px;font-size:18px;max-width:none}.hero .talk+.btn{order:5;width:100%;margin-top:24px}
+.hero .right{display:contents}.hero .pic{order:6;margin:56px calc(var(--m)*-1) 0}.hero .pic img{height:auto;aspect-ratio:4/3}.stamp{width:60%;margin-left:var(--m)}
+.board{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.tile i{background-size:300% 600%}.tile.c{font-size:15px}.tile.c h2{font-size:6vw}.tile.hide{display:none}.tile.c.span{grid-column:span 2;aspect-ratio:auto}
+.live h2,.live .intro,.qs,.result{grid-column:1/13;grid-row:auto}.qs{margin-top:40px}
+.st:nth-child(n){grid-column:1/13}.st:nth-child(2){padding-left:6vw}.st:nth-child(3){padding-left:12vw}.st:nth-child(4){padding-left:18vw}.st h2,.st h3{font-size:8.4vw}
+.list h2,.cols,.faq h2,.faq .txt{grid-column:1/13}.cols{columns:2;column-gap:20px;margin-top:28px}.cols .k{break-before:auto;margin-top:16px}.list .pics{grid-template-columns:1fr;margin-top:48px}
+.faq .txt{columns:1;margin-top:28px}
+table.desk{display:none}.mob{display:grid;gap:48px}.plan{padding:24px 20px;background:#1a2ac2}.plan.rec{background:var(--accent)}.plan .pt{font-size:9vw;font-weight:500;line-height:1}.plan dl{margin:16px 0 20px}.plan dt{color:var(--muted);font-size:16px}.plan.rec dt{color:#000}.plan dd{margin:0 0 12px;font-size:17px}.plan .btn{width:100%}
+.cta{min-height:auto;gap:48px}.cta h2{font-size:10.4vw}.cta .btn{width:100%}
+footer{min-height:auto}footer>div:nth-child(2){height:12vh}footer .grid>div{grid-column:span 6;margin-bottom:32px}.tile:nth-child(n+13):not(.g){display:none}.mark{font-size:21vw}
 }
 </style>
-
-<link rel="canonical" href="https://getstorescore.shop/">
-<link rel="alternate" hreflang="fr" href="https://getstorescore.shop/">
-<link rel="alternate" hreflang="en" href="https://getstorescore.shop/en.html">
-</head><body>
-<div class="wrap">
-  <nav>
-    <div class="logo">Store<b>Score</b></div>
-    <span><a class="btn ghost" href="outil/">Testez votre score Google et IA</a> <a class="btn ghost" href="#pricing">Tarifs</a> <a class="btn ghost" href="en.html" hreflang="en" title="English">EN</a></span>
-  </nav>
-
-  <header class="hero">
-    <div>
-      <div class="eyebrow">Audits de boutiques Shopify · livrés en 24 h</div>
-      <h1>Découvrez pourquoi vos visiteurs <mark>partent sans acheter.</mark></h1>
-      <p class="lede">Nous passons votre boutique au crible de 40 points de conversion, nous la notons sur 100 et nous vous remettons les corrections, de la plus rentable à la moins urgente.</p>
-      <div class="ctas">
-        <a class="btn" href="outil/">Calculer mon score Google et IA</a>
-        <a class="btn ghost" href="#free">Obtenir ma note gratuite</a>
-        <a class="btn ghost" href="#pricing">Audit complet · 49 €</a>
-      </div>
-      <p class="fine">Aucune application à installer. Aucun accès à votre back-office. Nous regardons uniquement ce que voient vos clients.</p>
+</head>
+<body class="no-js">
+<header class="hero">
+  <div class="left">
+    <a class="word" href="/">StoreScore</a>
+    <p class="talk fade">J'aide les marques artisanales Made in France à être trouvées sur Google et recommandées par ChatGPT.</p>
+    <a class="btn fade" href="outil/">Calculer mon score gratuit</a>
+  </div>
+  <div class="right">
+    <nav class="nav" aria-label="Navigation principale"><a href="#score">Score express</a><a href="#methode">Méthode</a><a href="#tarifs">Tarifs</a><a href="#questions">Questions</a><a href="en.html" hreflang="en">EN</a></nav>
+    <h1><span class="mask"><span>Visible sur Google</span></span><span class="mask"><span>et sur ChatGPT.</span></span></h1>
+    <div class="pic">
+      <div class="stamp"><b>79 %</b>des visiteurs de Marques de France offrent des cadeaux Made in France. Encore faut-il qu'ils vous trouvent.</div>
+      <img src="assets/site/telephone-google-main.jpg" width="1800" height="1200" alt="Une main tient un téléphone ouvert sur la page de recherche Google">
     </div>
+  </div>
+</header>
 
-    <aside class="sheet" aria-label="Exemple d’audit">
-      <div class="sheet-head">
-        <div class="store">Nova Candle Co.<small>novacandle.myshopify.com</small></div>
-        <span class="tag">Exemple de rapport</span>
-      </div>
-      <div class="score">58<span>/100</span></div>
-      <div class="row">Première impression et confiance<b>14 / 22</b><div class="bar"><i style="width:64%;background:var(--warn)"></i></div></div>
-      <div class="row">Fiches produits<b>12 / 25</b><div class="bar"><i style="width:48%;background:var(--bad)"></i></div></div>
-      <div class="row">Parcours de paiement<b>13 / 20</b><div class="bar"><i style="width:65%;background:var(--warn)"></i></div></div>
-      <div class="row">Mobile et vitesse<b>11 / 18</b><div class="bar"><i style="width:61%;background:var(--warn)"></i></div></div>
-      <div class="row">SEO et fidélisation<b>8 / 15</b><div class="bar"><i style="width:53%;background:var(--bad)"></i></div></div>
-      <div class="fix"><strong>À corriger en premier</strong>Les fiches produits n’affichent ni délai de livraison ni politique de retour au-dessus du bouton « Ajouter au panier ».</div>
-    </aside>
-  </header>
+<main>
+<section class="mosaic" aria-labelledby="t-constat">
+  <div class="board" id="board"></div>
+</section>
 
-  <section>
-    <div class="eyebrow">Comment ça marche</div>
-    <h2>Du lien de votre boutique à une liste de corrections classées, en une journée.</h2>
-    <ol class="steps">
-      <li><h3>Envoyez le lien de votre boutique</h3><p>C’est tout ce qu’il nous faut. Nous parcourons la boutique comme un client qui la découvre, sur mobile et sur ordinateur.</p></li>
-      <li><h3>Nous notons 40 points</h3><p>Signaux de confiance, fiches produits, panier et paiement, vitesse mobile, SEO et collecte d’emails. Chaque point est pondéré selon son impact sur les ventes.</p></li>
-      <li><h3>Vous recevez le rapport</h3><p>Une note sur 100 et chaque correction classée par effort et par gain, avec le texte exact ou le réglage à modifier.</p></li>
-    </ol>
-  </section>
+<section class="live" id="score" aria-labelledby="t-score">
+  <div class="grid">
+    <h2 id="t-score" class="rv">Votre score express</h2>
+    <p class="intro rv">Six questions sur votre site, une réponse en direct. Le test complet en compte vingt, avec vos corrections prêtes à coller.</p>
+    <div class="qs rv" id="qs"></div>
+    <div class="result rv" aria-live="polite"><span class="n" id="n">0</span><p id="msg">Répondez aux questions pour voir votre score sur 100.</p></div>
+  </div>
+</section>
 
-  <section>
-    <div class="eyebrow">Ce que nous vérifions</div>
-    <h2>Cinq domaines, 100 points.</h2>
-    <div class="checks">
-      <div class="check"><b>22</b><span>Première impression et confiance</span></div>
-      <div class="check"><b>25</b><span>Fiches produits</span></div>
-      <div class="check"><b>20</b><span>Panier et paiement</span></div>
-      <div class="check"><b>18</b><span>Mobile et vitesse</span></div>
-      <div class="check"><b>15</b><span>SEO et fidélisation</span></div>
+<section class="steps" id="methode" aria-labelledby="t-m">
+  <div class="grid">
+    <div class="st rv"><h2 id="t-m">D'abord, vous testez votre site.</h2><p>Trois minutes, gratuitement, avec l'outil de score. Vous voyez ce qui vous cache.</p></div>
+    <div class="st rv"><h3>Puis on en parle quinze minutes.</h3><p>En visio, je vous montre vos trois freins principaux, sur votre propre boutique.</p></div>
+    <div class="st rv"><h3>Ensuite, on corrige ensemble.</h3><p>Titres, fiches produits, avis, Google Shopping, canaux IA de Shopify. Rien ne part sans votre accord.</p></div>
+    <div class="st rv"><h3>Et l'on vous trouve enfin.</h3><p>Un point chaque mois : vos positions, vos visites, et ce que répond ChatGPT à votre sujet.</p></div>
+  </div>
+</section>
+
+<section class="list" aria-labelledby="t-ctrl">
+  <div class="grid">
+    <h2 id="t-ctrl" class="rv">Ce que je contrôle</h2>
+    <div class="cols rv">
+      <span class="k">Sur Google</span><span>Titre de la page d'accueil</span><span>Description Google</span><span>Search Console</span><span>Pages en erreur</span><span>Adresses des produits</span><span>Données structurées</span>
+      <span class="k">Sur vos fiches</span><span>Dimensions et matières</span><span>Questions-réponses</span><span>Texte des photos</span><span>Textes de collection</span><span>Produits associés</span>
+      <span class="k">Pour la confiance</span><span>Avis clients</span><span>Livraison et retours</span><span>Page À propos</span><span>Page presse</span>
+      <span class="k">Pour les IA</span><span>Description de marque</span><span>Google Merchant Center</span><span>Canaux IA de Shopify</span><span>Articles de fond</span><span>Pinterest</span>
     </div>
-  </section>
-
-  <section id="pricing">
-    <div class="eyebrow">Tarifs</div>
-    <h2>Paiement unique. Sans abonnement.</h2>
-    <div class="plans">
-      <div class="plan">
-        <h3>Note express</h3>
-        <div class="price">Gratuit</div>
-        <ul><li>Votre note sur 100</li><li>Vos 3 plus gros problèmes</li><li>Envoyé sous 24 h</li></ul>
-        <a class="btn ghost" href="#free">La demander</a>
-      </div>
-      <div class="plan pick">
-        <h3>Audit complet</h3>
-        <div class="price">49 € <small>paiement unique</small></div>
-        <ul><li>Les 40 points, notés et expliqués</li><li>Corrections classées par gain et par effort</li><li>Textes exacts à copier-coller</li><li>Livré en 24 h</li></ul>
-        <a class="btn" href="https://buy.stripe.com/aFa6oJ5OigBa66N6FC3gk00">Commander l’audit complet</a>
-      </div>
-      <div class="plan">
-        <h3>Audit + réécriture</h3>
-        <div class="price">119 € <small>paiement unique</small></div>
-        <ul><li>Tout l’audit complet</li><li>Descriptions réécrites pour 25 produits maximum</li><li>Nouveau titre de page d’accueil et section de réassurance</li><li>Livré en 48 h</li></ul>
-        <a class="btn ghost" href="https://buy.stripe.com/7sY4gBfoS3Oo0Mt3tq3gk01">Commander audit + réécriture</a>
-      </div>
+    <div class="pics">
+      <figure class="rv"><img src="assets/site/cordonnier-mains.jpg" width="1200" height="1800" loading="lazy" alt="Mains d'un artisan cordonnier au travail sur une pièce de cuir"><figcaption>Le savoir-faire existe. Il doit se voir en ligne.</figcaption></figure>
+      <figure class="rv"><img src="assets/site/couture-mains-machine.jpg" width="1800" height="1200" loading="lazy" alt="Mains guidant un tissu sous une machine à coudre"><figcaption>Chaque fiche produit raconte ce geste.</figcaption></figure>
+      <figure class="rv"><img src="assets/site/creme-pot-mains-peignoir.jpg" width="1800" height="1200" loading="lazy" alt="Mains ouvrant un pot de crème cosmétique"><figcaption>Cosmétiques, cuir, bijoux, textile, bougies.</figcaption></figure>
     </div>
-    <p class="fine">Paiement sécurisé par carte via Stripe. Indiquez l’adresse de votre boutique au paiement (et le code partenaire si vous en avez un) : rapport livré sous 24 h. S’il trouve moins de 5 corrections utiles, vous êtes remboursé.</p>
-  </section>
+  </div>
+</section>
 
-  <section id="free">
-    <div class="eyebrow">Note express gratuite</div>
-    <h2>Envoyez-nous le lien de votre boutique.</h2>
-    <p style="color:var(--muted);max-width:56ch;margin:0 0 18px">Écrivez « note » et l’adresse de votre boutique. Vous recevez votre note et vos trois plus gros problèmes sous 24 heures.</p>
-    <div class="contact">
-      <span class="addr" id="addr">storescoreaudit@gmail.com</span>
-      <button class="btn ghost" id="copy" type="button">Copier l’adresse</button>
+<section class="price" id="tarifs" aria-labelledby="t-p">
+  <table class="desk">
+    <thead><tr><th id="t-p">Tarifs clairs</th><th>Score<span>37 €<small> une fois</small></span></th><th class="rec">Audit<span>49 €<small> une fois</small></span></th><th>Réécriture<span>119 €<small> une fois</small></span></th><th>Sur-mesure<span>Sur devis</span></th></tr></thead>
+    <tbody>
+      <tr><td>Ce que vous recevez</td><td>Score sur 100, 5 priorités, 9 textes à coller</td><td class="rec">Rapport sur 40 points, corrections classées</td><td>Le rapport et vos fiches réécrites</td><td>Plan sur-mesure, mise en place, suivi</td></tr>
+      <tr><td>Délai</td><td>Immédiat</td><td class="rec">48 heures</td><td>5 jours</td><td>Selon le plan</td></tr>
+      <tr><td>Échange en visio</td><td>Non</td><td class="rec">Sur demande</td><td>Inclus</td><td>Chaque mois</td></tr>
+      <tr><td>Pour qui</td><td>Vous corrigez seule</td><td class="rec">Vous voulez un regard expert</td><td>Vous voulez gagner du temps</td><td>Vous voulez qu'on le fasse avec vous</td></tr>
+      <tr><td></td><td><a class="btn ink" href="https://buy.stripe.com/28E00lekO2Kk7aR6FC3gk05">Débloquer</a></td><td class="rec"><a class="btn ink" href="https://buy.stripe.com/aFa6oJ5OigBa66N6FC3gk00">Commander</a></td><td><a class="btn ink" href="https://buy.stripe.com/7sY4gBfoS3Oo0Mt3tq3gk01">Commander</a></td><td><a class="btn ink" href="mailto:neil@getstorescore.shop?subject=Accompagnement%20visibilit%C3%A9">En parler</a></td></tr>
+    </tbody>
+  </table>
+  <div class="mob">
+    <h2 style="font-size:26px">Tarifs clairs</h2>
+    <div class="plan"><p class="pt">Score Google et IA · 37 €</p><dl><dt>Ce que vous recevez</dt><dd>Score sur 100, 5 priorités, 9 textes à coller</dd><dt>Délai</dt><dd>Immédiat</dd></dl><a class="btn ink" href="https://buy.stripe.com/28E00lekO2Kk7aR6FC3gk05">Débloquer</a></div>
+    <div class="plan rec"><p class="pt">Audit complet · 49 €</p><dl><dt>Ce que vous recevez</dt><dd>Rapport sur 40 points, corrections classées</dd><dt>Délai</dt><dd>48 heures</dd></dl><a class="btn ink" href="https://buy.stripe.com/aFa6oJ5OigBa66N6FC3gk00">Commander</a></div>
+    <div class="plan"><p class="pt">Audit et réécriture · 119 €</p><dl><dt>Ce que vous recevez</dt><dd>Le rapport et vos fiches réécrites</dd><dt>Délai</dt><dd>5 jours, visio incluse</dd></dl><a class="btn ink" href="https://buy.stripe.com/7sY4gBfoS3Oo0Mt3tq3gk01">Commander</a></div>
+    <div class="plan"><p class="pt">Accompagnement · sur devis</p><dl><dt>Ce que vous recevez</dt><dd>Plan sur-mesure, mise en place, suivi mensuel</dd></dl><a class="btn ink" href="mailto:neil@getstorescore.shop?subject=Accompagnement%20visibilit%C3%A9">En parler</a></div>
+  </div>
+</section>
+
+<section class="faq" id="questions" aria-labelledby="t-f">
+  <div class="grid">
+    <h2 id="t-f" class="rv">Vos questions</h2>
+    <div class="txt rv">
+      <p><b>Pour quelles boutiques ?</b> Les marques artisanales qui vendent en ligne, surtout sur Shopify : maroquinerie, cosmétiques, bijoux, textile, bougies, déco.</p>
+      <p><b>Faut-il savoir coder ?</b> Non. Chaque correction est expliquée pas à pas, et les textes sont prêts à coller dans Shopify.</p>
+      <p><b>Que veut dire être recommandée par ChatGPT ?</b> Les assistants IA citent les marques décrites clairement, de la même façon, sur plusieurs sources fiables. On travaille ces points un par un.</p>
+      <p><b>Vous garantissez la première place ?</b> Non, personne ne le peut honnêtement. Je garantis un travail mesuré et expliqué chaque mois.</p>
+      <p><b>En combien de temps voit-on un effet ?</b> Souvent quatre à six semaines sur votre nom, trois à six mois sur des recherches plus larges.</p>
+      <p><b>Comment se passe le paiement ?</b> Par lien sécurisé Stripe, avec facture. Le score à 37 € se débloque aussitôt après paiement.</p>
+      <p><b>Mes accès restent-ils à moi ?</b> Oui. Je travaille avec un accès collaborateur Shopify, que vous pouvez retirer à tout moment.</p>
+      <p><b>Vous faites aussi des sites ?</b> Oui, pour les commerces qui n'en ont pas encore. Écrivez-moi pour un devis.</p>
+      <p><b>Qui êtes-vous ?</b> Neil, fondateur de StoreScore. Je réponds moi-même à chaque message, en général dans la journée.</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section>
-    <div class="eyebrow">Questions fréquentes</div>
-    <h2>Avant d’envoyer votre lien.</h2>
-    <div class="faq">
-      <details><summary>Avez-vous besoin d’accéder à mon back-office Shopify ?</summary><p>Non. Nous analysons uniquement votre boutique publique, les mêmes pages que vos clients.</p></details>
-      <details><summary>Est-ce fait avec l’IA ?</summary><p>Nous utilisons l’IA pour vérifier chaque page rapidement, et chaque rapport est relu avant d’être envoyé.</p></details>
-      <details><summary>Ma boutique est récente et n’a pas de ventes. Ça vaut le coup ?</summary><p>Oui. Les boutiques récentes perdent surtout sur la confiance et les fiches produits, et ce sont les points les moins chers à corriger.</p></details>
-      <details><summary>Comment payer ?</summary><p>Après réception du rapport, par carte via un lien de paiement sécurisé. Vous payez une seule fois, sans abonnement.</p></details>
-    </div>
-  </section>
+<section class="cta" aria-labelledby="t-c">
+  <h2 id="t-c" class="rv">Qu'on vous trouve, enfin.</h2>
+  <div class="row"><p>Trois minutes pour savoir ce qui vous cache sur Google et ChatGPT. C'est gratuit.</p><a class="btn" href="outil/">Calculer mon score gratuit</a></div>
+</section>
+</main>
 
-  <footer>StoreScore · Audits indépendants de boutiques en ligne. Non affilié à Shopify. · <a href="https://www.instagram.com/storescore.audit/" style="color:inherit">Instagram @storescore.audit</a> · <a href="mailto:storescoreaudit@gmail.com" style="color:inherit">storescoreaudit@gmail.com</a></footer>
-</div>
+<footer>
+  <div class="grid">
+    <div><b>Contact</b>neil@getstorescore.shop</div>
+    <div><b>Pages</b><a href="outil/">Score Google et IA</a><br><a href="#tarifs">Tarifs</a><br><a href="en.html">English</a></div>
+    <div><b>Réseaux</b><a href="https://www.instagram.com/storescore.audit/">Instagram @storescore.audit</a></div>
+    <div><b>Réponse</b>Dans la journée, du lundi au samedi</div>
+  </div>
+  <div></div>
+  <div>
+    <div class="mark" aria-hidden="true">StoreScore</div>
+    <p class="legal">© 2026 StoreScore. Photos Unsplash : Solen Feyissa, Daniel Khilchenko, Raoul Ortega, Alexander Grey, Poko Skincare. Chiffre : étude Marques de France, janvier 2026.</p>
+  </div>
+</footer>
 
 <script>
-document.getElementById('copy').addEventListener('click', async e => {
-  const t = document.getElementById('addr').textContent.trim();
-  try { await navigator.clipboard.writeText(t); e.target.textContent = 'Copiée'; }
-  catch { const r = document.createRange(); r.selectNodeContents(document.getElementById('addr'));
-    const s = getSelection(); s.removeAllRanges(); s.addRange(r); e.target.textContent = 'Selected, press copy'; }
-});
+{
+document.body.classList.remove("no-js");
+const T=[["c y span","<h2 id='t-constat'>Le constat</h2><small>Sur les boutiques que j'analyse</small>"],[0],[0],["c b","Le titre Google de l'accueil n'est souvent que le nom de la marque."],[0],[0],
+[0],["c p","Aucun avis client n'est visible sur les fiches."],[0],[0],[0],["c y hide","Les photos n'ont pas de description lisible par Google."],
+[0],[0],[0],["c b hide","La marque est décrite différemment selon les sites."],[0],[0],
+[0],[0],["c g","<span>Testez votre site</span><small>Gratuit, 3 minutes →</small>","a"],[0],[0],[0]];
+const b=document.getElementById("board");
+b.innerHTML=T.map((t,i)=>{const c=i%6,r=Math.floor(i/6);if(t[0]===0)return`<div class="tile" aria-hidden="true"><i style="background-position:${c*20}% ${r*33.333}%"></i></div>`;const tag=t[2]?"a":"div";return`<${tag} class="tile ${t[0]}"${t[2]?' href="outil/"':""}>${t[1]}</${tag}>`}).join("");
+const Q=["Le titre Google de votre accueil dit ce que vous vendez.","Vos fiches indiquent dimensions, matière et entretien.","Vos photos ont un texte descriptif.","Des avis clients s'affichent sur vos fiches.","Votre site est déclaré dans Google Search Console.","Vos produits apparaissent dans Google Shopping."];
+const W=[22,20,12,18,16,12],st=Q.map(()=>null);
+const qs=document.getElementById("qs");
+qs.innerHTML=Q.map((q,i)=>`<div class="q"><span id="q${i}">${q}</span><div class="yn" role="group" aria-labelledby="q${i}"><button data-i="${i}" data-v="1" aria-pressed="false">Oui</button><button data-i="${i}" data-v="0" aria-pressed="false">Non</button></div></div>`).join("");
+const n=document.getElementById("n"),m=document.getElementById("msg");
+qs.addEventListener("click",e=>{const x=e.target.closest("button");if(!x)return;const i=+x.dataset.i;st[i]=+x.dataset.v;
+x.parentNode.querySelectorAll("button").forEach(y=>y.setAttribute("aria-pressed",y===x));
+const s=st.reduce((a,v,j)=>a+(v===1?W[j]:0),0);n.textContent=s;const done=st.every(v=>v!==null);
+m.innerHTML=!done?"Continuez, votre score se met à jour.":s<50?"Google passe à côté de vous. <a href='outil/'>Le test complet</a> vous dit quoi corriger en premier.":s<80?"De bonnes bases. <a href='outil/'>Le test complet</a> trouve ce qui manque encore.":"Très bonne base. <a href='outil/'>Le test complet</a> vérifie les 14 autres points."});
+const io="IntersectionObserver"in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15}):null;
+document.querySelectorAll(".rv").forEach((el,k)=>{el.style.transitionDelay=(k%4)*75+"ms";io?io.observe(el):el.classList.add("in")});
+}
 </script>
-
-</body></html>
+</body>
+</html>
