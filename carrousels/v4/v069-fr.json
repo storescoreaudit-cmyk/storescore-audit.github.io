@@ -1,0 +1,29 @@
+{
+ "lang": "fr",
+ "accent": "#ff7a45",
+ "accent_light": "#d1431a",
+ "slides": [
+  {"type":"min","style":"min","theme":"dark","tag":"🎄 Noël 2026","huge":"27 %","hy":190,"hs":330,"hc":"#ff7a45",
+   "title":"des Français comptaient\nfaire l'essentiel de leurs\ncadeaux *au Black Friday.*","ty":560,"fs":76,
+   "sub":"Un record. Noël ne se joue plus\nen décembre 👇","sy":960,"ss":42},
+  {"type":"min","style":"min","theme":"light","tag":"01 · La bascule","huge":"12 %","hy":210,"hs":320,"hc":"#d1431a",
+   "title":"en 2021. 21 % en 2025.\n*27 % cette année.*","ty":560,"fs":76,
+   "sub":"Plus du double en 5 ans.\nBaromètre Havas Market réalisé par\nYouGov, 1 004 Français qui fêtent Noël,\n6-7 octobre 2026 (E-Commerce Nation).","sy":820,"ss":36},
+  {"type":"min","style":"min","theme":"dark","tag":"02 · Le calendrier","huge":"55 %","hy":210,"hs":320,"hc":"#ff7a45",
+   "title":"prévoient de concentrer\nleurs achats *en novembre.*","ty":560,"fs":70,
+   "sub":"Pas en décembre. En novembre.\nSi ta boutique se réveille le 15 décembre,\nla moitié des cadeaux est déjà achetée\n(Havas Market / YouGov).","sy":820,"ss":36},
+  {"type":"min","style":"min","theme":"light","tag":"03 · En ligne","huge":"74 %","hy":210,"hs":320,"hc":"#d1431a",
+   "title":"achèteront au moins une\npartie *de leurs cadeaux en ligne.*","ty":560,"fs":64,
+   "sub":"Et 47 % d'entre eux iront sur les sites\ndes enseignes : +12 points en un an.\nLes plateformes restent devant (75 %)\n(Havas Market / YouGov).","sy":840,"ss":36},
+  {"type":"min","style":"min","theme":"dark","tag":"04 · Le portefeuille","huge":"30 %","hy":210,"hs":320,"hc":"#ff7a45",
+   "title":"envisagent de payer\n*en plusieurs fois.*","ty":560,"fs":74,
+   "sub":"Contre 23 % en 2025. Budget cadeaux\nmoyen : 252 € (245 € l'an dernier),\nquasi stable avec l'inflation\n(Havas Market / YouGov).","sy":820,"ss":36},
+  {"type":"min","style":"min","theme":"light","tag":"05 · L'IA","huge":"39 %","hy":210,"hs":320,"hc":"#d1431a",
+   "title":"utilisent ou comptent utiliser\n*l'IA pour leurs achats de Noël.*","ty":560,"fs":62,
+   "sub":"Près d'1 sur 2 s'en sert pour trouver\nles meilleures offres et les meilleurs prix\n(Havas Market / YouGov). Si ta fiche\nproduit est floue, l'IA ne te cite pas.","sy":840,"ss":36},
+  {"type":"quote","style":"min","theme":"dark","tag":"💬 Citation","title":"Le chiffre qui me paraît le plus important pour les e-commerçants n'est finalement ni celui du budget ni celui de l'IA. *C'est le 27 % du Black Friday.*",
+   "author":"Lilian Grandrie-Kalinowski\nCOO d'E-Commerce Nation (29 oct. 2026)","ty":330,"tr":80,"fs":66,"sy":1000},
+  {"type":"cta","style":"min","theme":"green","tag":"💡 La leçon","title":"Noël se gagne\n*en novembre.*","ty":210,"fs":92,
+   "sub":"Cyber Monday, c'est demain.\n\n✅ Offre claire en 3 s sur mobile\n✅ Fiches produits précises (tailles,\n     matières, délais) : l'IA les lit\n✅ Paiement en plusieurs fois visible\n✅ Date limite de livraison pour Noël\n\nAudit de boutique dès 49 €\nLien en bio 🔗 · Enregistre ce post 🔖","sy":470,"ss":38}
+ ]
+}
