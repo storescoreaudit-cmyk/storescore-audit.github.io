@@ -1,0 +1,33 @@
+{
+ "lang": "fr",
+ "accent": "#e3b341",
+ "accent_fg": "#111111",
+ "accent_light": "#9a6b00",
+ "slides": [
+  {"type":"photo","theme":"dark","tag":"📖 Histoire vraie","photo":"photos/lib/nageur-sous-eau-montre.jpg","pos":"45% 50%","fh":70,"mag":"La Manche · 1927",
+   "title":"Pour vendre sa\nmontre, il l'a fait\n*nager* dans\nla Manche.","ty":300,"fs":90,"lh":1.04,"sub":"Hans Wilsdorf, fondateur de Rolex 👇"},
+  {"type":"photo","theme":"dark","tag":"01 · Le départ","photo":"photos/lib/montre-gousset-bois-sombre.jpg","pos":"60% 50%","fh":86,"huge":"12 ans","hb":690,"hs":260,"hc":"#f3d77a",
+   "title":"*orphelin.*\nIl part de zéro.","ty":400,"fs":62,"lh":1.08,
+   "sub":"Né en 1881 à Kulmbach (Bavière).\nEn 1900, il écrit les lettres d'un\nexportateur de montres suisse,\npour 80 francs par mois (Wikipedia)."},
+  {"type":"photo","theme":"dark","tag":"02 · Le pari","photo":"photos/lib/montres-gousset-suspendues.jpg","pos":"50% 50%","fh":86,"huge":"1905","hb":690,"hs":300,"hc":"#f3d77a",
+   "title":"À 24 ans, il parie contre\nla *montre de poche.*","ty":400,"fs":62,"lh":1.08,
+   "sub":"Il fonde Wilsdorf & Davis à Londres.\nÀ l'époque, une montre au poignet,\nc'est pour les femmes ou une blague\n(The Jewellery Editor, Bob's Watches)."},
+  {"type":"photo","theme":"dark","tag":"03 · Le nom","photo":"photos/lib/londres-oxford-circus-bus.jpg","pos":"50% 40%","fh":86,"huge":"1908","hb":690,"hs":300,"hc":"#f3d77a",
+   "title":"il invente un nom\nde 5 lettres : *Rolex.*","ty":400,"fs":62,"lh":1.08,
+   "sub":"Court, facile à dire dans toutes les\nlangues, assez petit pour le cadran.\nAu début, il n'ose l'inscrire que sur\n1 montre sur 6 (Bob's Watches)."},
+  {"type":"photo","theme":"dark","tag":"04 · Le produit","photo":"photos/lib/montre-bleue.jpg","pos":"45% 50%","fh":86,"huge":"1926","hb":690,"hs":300,"hc":"#f3d77a",
+   "title":"l'*Oyster*, sa première\nmontre étanche.","ty":400,"fs":62,"lh":1.08,
+   "sub":"Le nom vient de l'huître : comme elle,\nla montre peut rester sous l'eau\nsans abîmer son mécanisme, explique\nWilsdorf (Rolex)."},
+  {"type":"photo","theme":"dark","tag":"05 · La preuve","photo":"photos/lib/falaises-douvres-manche.jpg","pos":"50% 45%","fh":86,"huge":"10 h","hb":690,"hs":300,"hc":"#f3d77a",
+   "title":"dans l'eau glacée\nde *la Manche.*","ty":400,"fs":62,"lh":1.08,
+   "sub":"1927 : la nageuse Mercedes Gleitze\nporte une Oyster. Plus de 10 heures\nplus tard, la montre marche toujours\n(Rolex, The Jewellery Editor)."},
+  {"type":"photo","theme":"dark","tag":"06 · Le coup de com'","photo":"photos/lib/poissons-rouges-aquarium-noir.jpg","pos":"50% 55%","fh":86,"huge":"La Une","hb":690,"hs":250,"hc":"#f3d77a",
+   "title":"du *Daily Mail*\npour le raconter.","ty":400,"fs":62,"lh":1.08,
+   "sub":"Rolex s'offre la première page.\nPuis les vitrines des horlogers\nmontrent une Oyster plongée dans\nun aquarium (Rolex, Wikipedia)."},
+  {"type":"quote","style":"min","theme":"dark","tag":"💬 Hans Wilsdorf","title":"À l'époque, une montre-bracelet était considérée comme *une plaisanterie.*",
+   "author":"Hans Wilsdorf, The Story of Rolex (1948)\ncité par Bob's Watches (traduit)","ty":420,"tr":80,"fs":80,"sy":980},
+  {"type":"cta","theme":"green","tag":"💡 La leçon","title":"Il ne disait pas\n« étanche ».\n*Il le prouvait.*","fs":80,"ty":190,
+   "sub":"Tes clients ne peuvent pas toucher ton produit.\nAlors montre-leur la preuve.\n\n✅ Une vidéo du produit en action\n✅ Des tests, des mesures, du concret\n✅ Des avis clients avec photos\n✅ Garantie et retours écrits clairement\n\nAudit de boutique dès 49 €\nLien en bio 🔗 · Enregistre ce post 🔖","sy":560,"ss":32,
+   "emoji":[["⌚",860,1110,150,10]]}
+ ]
+}
