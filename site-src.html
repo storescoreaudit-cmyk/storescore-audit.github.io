@@ -61,6 +61,19 @@ nav.top .wrap{display:flex;align-items:center;gap:28px;min-height:72px}
 .diag ul{margin:0;padding-left:1.1em}.diag li{margin-bottom:6px}
 .okbox{background:#fff;border-radius:20px;padding:20px}.okbox h3{color:var(--ok)}
 
+
+.tiny{font-size:13px;color:var(--mut)}
+.ld{position:relative;width:150px;height:150px;margin:6px auto 0}.ring{width:150px;height:150px;transform:rotate(-90deg)}.rb{fill:none;stroke:var(--soft2);stroke-width:10}.rf{fill:none;stroke:var(--acc);stroke-width:10;stroke-linecap:round;transition:stroke-dashoffset .1s linear}
+.pc{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:800;letter-spacing:-.04em}
+.step{text-align:center;font-weight:600;color:var(--ink)!important;min-height:2.6em}
+.chk{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:14px;color:var(--mut)}.chk li::before{content:"✓ ";color:var(--ok);font-weight:800}
+.rep{background:#fff;border-radius:20px;padding:22px;display:grid;gap:10px}
+.lst{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px}.lst b{display:inline-block;width:1.2em}.lst .g b{color:var(--ok)}.lst .r b{color:#d43}.lst span{color:var(--mut);font-size:14px;padding-left:1.2em;display:inline-block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.two .ghost{background:#fff}
+.upsell{background:var(--ink);color:#fff;border-radius:20px;padding:22px;display:grid;gap:10px}.upsell p{color:#c8ccd6}.upsell .tiny{color:#9aa0ac}
+@media(max-width:560px){.two{grid-template-columns:1fr}}
+@media print{body *{visibility:hidden}#rep,#rep *{visibility:visible}#rep{position:absolute;inset:0;padding:40px;border-radius:0}nav,footer{display:none}}
+
 /* before/after */
 .cmp{position:relative;margin-top:48px;border-radius:28px;background:var(--soft);padding:clamp(16px,3vw,32px);user-select:none}
 .serp{position:relative;background:#fff;border-radius:20px;min-height:230px;overflow:hidden;font-family:Arial,Helvetica,sans-serif}
@@ -196,18 +209,29 @@ const L=__I18N__;
 const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const Q=L.q, D={url:"",a:[],step:0}, stage=$("stage"), prog=$("prog"), P=p=>{prog.style.width=p+"%"};
-function start(){P(4);stage.innerHTML=`<h3>${L.s0}</h3><p>${L.s0p} <b>${L.free}</b></p><form id="f0"><label class="sr" for="u">URL</label><input id="u" type="url" inputmode="url" placeholder="https://..." required value="${esc(D.url)}"><button class="btn" type="submit">${L.go}</button></form>`;
+function start(){P(4);stage.innerHTML=`<h3>${L.s0}</h3><p>${L.s0p} <b>${L.free}</b></p><form id="f0"><label class="sr" for="u">URL</label><input id="u" type="text" inputmode="url" autocapitalize="off" spellcheck="false" placeholder="votre-boutique.fr" required value="${esc(D.url)}"><button class="btn" type="submit">${L.go}</button></form>`;
 $("f0").addEventListener("submit",e=>{e.preventDefault();let v=$("u").value.trim();if(!/^https?:\/\//.test(v))v="https://"+v;D.url=v;D.step=0;D.a=[];q()})}
 function q(){const i=D.step,x=Q[i];P(12+i*14);stage.innerHTML=`<h3>${x[0]}</h3><p class="k">${L.qn.replace("{n}",i+1)}</p><p>${x[1]}</p><div class="yn"><button data-v="1">${L.yes}</button><button data-v="0">${L.no}</button><button data-v="0">${L.dk}</button></div><button class="back" type="button" id="bk">${L.back}</button>`;
 stage.querySelector(".yn").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;D.a[i]=+b.dataset.v;D.step++;D.step<6?q():res()});
 $("bk").addEventListener("click",()=>{if(D.step>0){D.step--;q()}else start()})}
-function res(){P(95);const s=D.a.reduce((t,v,j)=>t+(v?Q[j][2]:0),0),todo=Q.filter((x,j)=>!D.a[j]).sort((m,n)=>n[2]-m[2]).slice(0,3),host=D.url.replace(/^https?:\/\//,"");
-stage.innerHTML=`<div class="count"><span id="cnt">0</span><small>/100</small></div><h3>${s<50?L.v1:s<80?L.v2:L.v3}</h3><p class="k">${L.scoreof} ${esc(host)}</p>${todo.length?`<ul>${todo.map(x=>`<li>${x[3]}</li>`).join("")}</ul>`:""}<p>${L.offer}</p><form id="f1"><div class="row2"><div><label class="sr" for="pn">${L.name}</label><input id="pn" type="text" placeholder="${L.name}" autocomplete="given-name" required></div><div><label class="sr" for="em">Email</label><input id="em" type="email" placeholder="Email" autocomplete="email" required></div></div><button class="btn" type="submit">${L.send}</button></form>`;
-let c=0;const el=$("cnt"),t=setInterval(()=>{c=Math.min(s,c+2);el.textContent=c;if(c>=s)clearInterval(t)},16);
-$("f1").addEventListener("submit",async e=>{e.preventDefault();const b=e.target.querySelector("button");b.textContent="…";b.disabled=true;
-const body={_subject:"Nouveau diagnostic StoreScore ("+L.code+") : "+D.url,site:D.url,score:s,langue:L.code,prenom:$("pn").value,email:$("em").value,reponses:Q.map((x,j)=>x[0]+" "+(D.a[j]?"OUI":"NON")).join(" | "),_template:"table",_captcha:"false"};
-try{const r=await fetch("https://formsubmit.co/ajax/neil@getstorescore.shop",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(body)});if(!r.ok)throw 0;P(100);stage.innerHTML=`<div class="okbox fadein"><h3>${L.thx.replace("{p}",esc(body.prenom))}</h3><p>${L.thx2.replace("{s}",esc(host)).replace("{e}",esc(body.email))}</p></div>`}
-catch(err){stage.innerHTML=`<h3>${L.err}</h3><p>neil@getstorescore.shop</p>`}})}
+function res(){P(80);const host=D.url.replace(/^https?:\/\//,"").replace(/\/$/,"");
+stage.innerHTML=`<h3>${L.cap}</h3><p>${L.capp.replace("{s}",esc(host))}</p><form id="f1"><div class="row2"><div><label class="sr" for="pn">${L.name}</label><input id="pn" type="text" placeholder="${L.name}" autocomplete="given-name" required></div><div><label class="sr" for="em">Email</label><input id="em" type="email" placeholder="Email" autocomplete="email" required></div></div><button class="btn" type="submit">${L.send}</button><p class="tiny">${L.priv}</p></form>`;
+$("f1").addEventListener("submit",e=>{e.preventDefault();D.p=$("pn").value.trim();D.e=$("em").value.trim();load(host)})}
+function lead(s,host,tag){const body={_subject:"Nouveau diagnostic StoreScore ("+L.code+") "+tag+" : "+D.url,site:D.url,score:s,langue:L.code,prenom:D.p,email:D.e,choix:tag,reponses:Q.map((x,j)=>x[0]+" "+(D.a[j]?"OUI":"NON")).join(" | "),_template:"table",_captcha:"false"};
+return fetch("https://formsubmit.co/ajax/neil@getstorescore.shop",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(body)}).catch(()=>{})}
+function load(host){const s=D.a.reduce((t,v,j)=>t+(v?Q[j][2]:0),0);lead(s,host,"[lead]");P(90);
+stage.innerHTML=`<div class="ld"><svg viewBox="0 0 120 120" class="ring" aria-hidden="true"><circle cx="60" cy="60" r="52" class="rb"/><circle cx="60" cy="60" r="52" class="rf" id="rf"/></svg><div class="pc"><span id="pct">0</span>%</div></div><p class="step" id="stp">${L.steps2[0]}</p><ul class="chk" id="chk"></ul>`;
+const rf=$("rf"),C=2*Math.PI*52;rf.style.strokeDasharray=C;rf.style.strokeDashoffset=C;let p=0,k=-1;
+const t=setInterval(()=>{p=Math.min(100,p+1);$("pct").textContent=p;rf.style.strokeDashoffset=C*(1-p/100);const n=Math.min(L.steps2.length-1,Math.floor(p/(100/L.steps2.length)));if(n!==k){if(k>=0)$("chk").insertAdjacentHTML("beforeend",`<li>${L.steps2[k]}</li>`);k=n;$("stp").textContent=L.steps2[n]}if(p>=100){clearInterval(t);setTimeout(()=>report(s,host),450)}},55)}
+function report(s,host){P(100);const items=Q.map((x,j)=>({ok:!!D.a[j],q:x[0],fix:x[3],w:x[2]}));const bad=items.filter(i=>!i.ok).sort((m,n)=>n.w-m.w);const date=new Date().toLocaleDateString(L.code==="FR"?"fr-FR":"en-GB");
+stage.innerHTML=`<div class="okbox fadein"><h3>${L.bravo.replace("{p}",esc(D.p))}</h3><p>${L.ready}</p></div>
+<div id="rep" class="rep"><p class="k">${L.scoreof} ${esc(host)} · ${date}</p><div class="count">${s}<small>/100</small></div><h3>${s<50?L.v1:s<80?L.v2:L.v3}</h3>
+<ul class="lst">${items.map(i=>`<li class="${i.ok?"g":"r"}"><b>${i.ok?"✓":"✗"}</b> ${i.q}${i.ok?"":`<br><span>${L.todo} ${i.fix}</span>`}</li>`).join("")}</ul>
+${bad.length?`<p><b>${L.prio}</b> ${bad[0].fix}</p>`:""}<p class="tiny">${L.lim}</p></div>
+<div class="two"><button class="btn" id="bm" type="button">${L.bymail}</button><button class="btn ghost" id="bp" type="button">${L.bypdf}</button></div>
+<div class="upsell"><h3>${L.upt}</h3><p>${L.upp}</p><a class="btn" href="https://buy.stripe.com/aFa6oJ5OigBa66N6FC3gk00">${L.upb}</a><p class="tiny">${L.upc}</p></div>`;
+$("bm").addEventListener("click",async ev=>{ev.target.disabled=true;ev.target.textContent="…";await lead(s,host,"[envoi par email demandé]");ev.target.textContent=L.sent.replace("{e}",D.e)});
+$("bp").addEventListener("click",()=>{lead(s,host,"[PDF téléchargé]");document.body.classList.add("printing");window.print();setTimeout(()=>document.body.classList.remove("printing"),500)});}
 start();
 const sl=$("sl"),af=$("after"),kn=$("knob"),set=v=>{af.style.clipPath=`inset(0 0 0 ${v}%)`;kn.style.left=v+"%"};sl.addEventListener("input",()=>set(sl.value));
 let dir=1,v=50,auto=setInterval(()=>{v+=dir*0.6;if(v>78||v<22)dir*=-1;sl.value=v;set(v)},30);["pointerdown","focus","touchstart"].forEach(ev=>sl.addEventListener(ev,()=>clearInterval(auto),{once:true}));
