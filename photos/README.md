@@ -654,3 +654,4 @@ Format paysage : utiliser en fond plein écran recadré ou en carte (card) dans 
 - falaises-douvres-manche.jpg — Vilmantas Bekesius / Unsplash (photo-1681503629582)
 - poissons-rouges-aquarium-noir.jpg — Adly Hakim / Unsplash (photo-1720001586147)
 - nageuse-mer-calme.jpg — Ottr Dan / Unsplash (photo-1665071728154)
+- poulet-frit-barquettes-pince.jpg — Brian Chan / Unsplash (photo-1426869981800) (poulet frit en barquettes papier, sans marque ni visage)

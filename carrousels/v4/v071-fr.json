@@ -1,0 +1,349 @@
+{
+ "lang": "fr",
+ "accent": "#7c5cff",
+ "accent_fg": "#ffffff",
+ "accent_light": "#5a36e0",
+ "slides": [
+  {
+   "type": "text",
+   "theme": "light",
+   "tag": "🤖 Étude du mois",
+   "cards": [
+    [
+     "photos/lib/main-telephone-chatgpt-recommandations.jpg",
+     40,
+     170,
+     520,
+     600,
+     -7,
+     "",
+     "50% 40%"
+    ],
+    [
+     "photos/lib/sacs-shopping-main-couleurs.jpg",
+     560,
+     240,
+     470,
+     540,
+     6,
+     "",
+     "45% 50%"
+    ]
+   ],
+   "emoji": [
+    [
+     "😱",
+     470,
+     110,
+     140,
+     12
+    ],
+    [
+     "🤖",
+     10,
+     650,
+     140,
+     -12
+    ],
+    [
+     "🛍️",
+     920,
+     150,
+     110,
+     -10
+    ],
+    [
+     "🔄",
+     940,
+     690,
+     110,
+     10
+    ]
+   ],
+   "title": "Une IA leur a conseillé\nune autre marque.\n*54 % ont suivi.*",
+   "fs": 82,
+   "ty": 810,
+   "lh": 1.08,
+   "sub": "Ce que dit l'étude Havas Market 👇",
+   "sy": 1170
+  },
+  {
+   "type": "text",
+   "theme": "dark",
+   "tag": "01 · L'adoption",
+   "num": "+18 pts",
+   "ns": 210,
+   "title": "en 18 mois.\n*L'IA est partout.*",
+   "fs": 62,
+   "ty": 440,
+   "lh": 1.12,
+   "sub": "77 % des Français utilisent l'IA générative\nen octobre 2026, contre 59 % en avril 2025\n(Havas Market, 2 095 personnes, panel\nToluna, via CB News).",
+   "sy": 620,
+   "cards": [
+    [
+     "photos/lib/metro-voyageurs-telephones.jpg",
+     90,
+     960,
+     560,
+     320,
+     -5,
+     "",
+     "50% 45%"
+    ]
+   ],
+   "emoji": [
+    [
+     "📱",
+     780,
+     1000,
+     150,
+     10
+    ],
+    [
+     "🚀",
+     880,
+     170,
+     110,
+     -8
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "theme": "light",
+   "tag": "02 · Le réflexe",
+   "num": "77 %",
+   "ns": 240,
+   "title": "des utilisateurs demandent\n*à l'IA avant d'acheter.*",
+   "fs": 62,
+   "ty": 440,
+   "lh": 1.12,
+   "sub": "Pour préparer un achat ou obtenir une\nrecommandation. 89 % chez les 18-34 ans\n(Havas Market, via CB News et\nSiècle Digital).",
+   "sy": 620,
+   "cards": [
+    [
+     "photos/lib/telephone-chatgpt-ask-anything.jpg",
+     90,
+     960,
+     560,
+     320,
+     -5,
+     "",
+     "50% 50%"
+    ]
+   ],
+   "emoji": [
+    [
+     "💬",
+     780,
+     1000,
+     150,
+     10
+    ],
+    [
+     "🤔",
+     880,
+     170,
+     110,
+     -8
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "theme": "dark",
+   "tag": "03 · L'achat",
+   "num": "53 %",
+   "ns": 240,
+   "title": "achètent ensuite.\n*En ligne ou en magasin.*",
+   "fs": 62,
+   "ty": 440,
+   "lh": 1.12,
+   "sub": "Après avoir consulté une IA : 34 % ont\nacheté en ligne le produit recommandé,\n28 % sont allés en magasin (Havas\nMarket, via CB News).",
+   "sy": 620,
+   "cards": [
+    [
+     "photos/lib/paiement-telephone-carte.jpg",
+     90,
+     960,
+     560,
+     320,
+     -5,
+     "",
+     "60% 40%"
+    ]
+   ],
+   "emoji": [
+    [
+     "💳",
+     780,
+     1000,
+     150,
+     10
+    ],
+    [
+     "✅",
+     880,
+     170,
+     110,
+     -8
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "theme": "light",
+   "tag": "04 · Le choc",
+   "num": "72 %",
+   "ns": 240,
+   "title": "des 18-34 ans ont déjà\n*changé de marque.*",
+   "fs": 62,
+   "ty": 440,
+   "lh": 1.12,
+   "sub": "À cause d'une recommandation d'IA.\n54 % chez tous les utilisateurs (17 %\nsouvent, 37 % parfois). Si l'IA ne te cite\npas, le client part ailleurs.",
+   "sy": 620,
+   "cards": [
+    [
+     "photos/lib/sacs-shopping-main-couleurs.jpg",
+     90,
+     960,
+     560,
+     320,
+     -5,
+     "",
+     "45% 50%"
+    ]
+   ],
+   "emoji": [
+    [
+     "🔄",
+     780,
+     1000,
+     150,
+     10
+    ],
+    [
+     "😬",
+     880,
+     170,
+     110,
+     -8
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "theme": "dark",
+   "tag": "05 · La suite",
+   "num": "63 %",
+   "ns": 240,
+   "title": "laisseraient l'IA\n*comparer et acheter.*",
+   "fs": 62,
+   "ty": 440,
+   "lh": 1.12,
+   "sub": "Le moins cher d'un produit déjà choisi.\nMais seulement 50 % la laisseraient\nchoisir un nouveau produit à leur place\n(Havas Market, via CB News).",
+   "sy": 620,
+   "cards": [
+    [
+     "photos/lib/telephone-chatgpt-what-can-i-help.jpg",
+     90,
+     960,
+     560,
+     320,
+     -5,
+     "",
+     "50% 50%"
+    ]
+   ],
+   "emoji": [
+    [
+     "🤖",
+     780,
+     1000,
+     150,
+     10
+    ],
+    [
+     "🛒",
+     880,
+     170,
+     110,
+     -8
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "theme": "light",
+   "tag": "06 · Le frein",
+   "num": "50 %",
+   "ns": 240,
+   "title": "ont peur pour\n*la sécurité du paiement.*",
+   "fs": 62,
+   "ty": 440,
+   "lh": 1.12,
+   "sub": "1er frein, devant les données perso (45 %)\net la peur de perdre le contrôle (45 %).\nLa confiance reste ton meilleur argument\n(Havas Market, via CB News).",
+   "sy": 620,
+   "cards": [
+    [
+     "photos/lib/carte-credit-noire.jpg",
+     90,
+     960,
+     560,
+     320,
+     -5,
+     "",
+     "50% 50%"
+    ]
+   ],
+   "emoji": [
+    [
+     "🔒",
+     780,
+     1000,
+     150,
+     10
+    ],
+    [
+     "⚠️",
+     880,
+     170,
+     110,
+     -8
+    ]
+   ]
+  },
+  {
+   "type": "quote",
+   "style": "min",
+   "theme": "dark",
+   "tag": "💬 Citation",
+   "title": "Celui qui gagnera l'agent personnel, c'est ça le gros enjeu, car *vous n'irez plus jamais* sur un site de recherche… ni sur Amazon.",
+   "author": "Bill Gates\nGoldman Sachs × SV Angel, San Francisco,\n22 mai 2023 (via CNBC, traduite)",
+   "ty": 300,
+   "tr": 80,
+   "fs": 66,
+   "sy": 1000
+  },
+  {
+   "type": "cta",
+   "theme": "green",
+   "tag": "💡 La leçon",
+   "title": "L'IA lit ta boutique.\n*Elle doit tout\ncomprendre.*",
+   "fs": 78,
+   "ty": 190,
+   "sub": "Sinon, elle recommande ton concurrent.\n\n✅ Fiches produits détaillées (tailles,\n     matières, délais, usages)\n✅ Avis clients visibles\n✅ Livraison et retours clairs\n✅ Paiement sécurisé bien affiché\n\nAudit de ta boutique dès 49 €\nLien en bio 🔗 · Enregistre ce post 🔖",
+   "sy": 520,
+   "ss": 34,
+   "emoji": [
+    [
+     "🤖",
+     860,
+     1110,
+     150,
+     10
+    ]
+   ]
+  }
+ ]
+}
