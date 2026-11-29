@@ -1,0 +1,2290 @@
+{
+ "url": "index.html",
+ "at": "2026-11-28T14:59:46.195Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    0.34,
+    0.5,
+    0.66,
+    0.66,
+    0.46,
+    0.26
+   ],
+   "motion": {
+    "elements": 28,
+    "css": 2,
+    "transitions": 25,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 5287,
+     "screens": 5.9,
+     "words": 460,
+     "img": 4,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 4,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "cordonnier-mains.jpg",
+      "creme-pot-mains-peignoir.jpg",
+      "sac-cuir-noir-main.jpg",
+      "telephone-google-main.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Qu'est-ce qui vous cache sur Google ?",
+     "words": 7,
+     "chars": 37,
+     "lines": 2,
+     "size": 77.8,
+     "vw": 5.4,
+     "font": "Plus Jakarta Sans",
+     "weight": 800,
+     "tracking": -0.045,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.67,
+     "top": 168,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Qu'est-ce qui vous cache sur Google ?",
+     "words": 7,
+     "lines": 2,
+     "size": 77.8,
+     "font": "Plus Jakarta Sans"
+    },
+    "headings": [
+     {
+      "text": "Qu'est-ce qui vous cache sur Google ?",
+      "words": 7,
+      "chars": 37,
+      "lines": 2,
+      "size": 77.8,
+      "vw": 5.4,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.67,
+      "top": 168,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Collez l'adresse de votre boutique",
+      "words": 5,
+      "chars": 34,
+      "lines": 2,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Plus Jakarta Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.29,
+      "top": 431,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "79 %",
+      "words": 2,
+      "chars": 4,
+      "lines": 2,
+      "size": 34,
+      "vw": 2.4,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.03,
+      "top": 594,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "Le même site, vu par Google",
+      "words": 6,
+      "chars": 27,
+      "lines": 1,
+      "size": 54.4,
+      "vw": 3.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.74,
+      "top": 1526,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Simple, en trois temps",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 54.4,
+      "vw": 3.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.74,
+      "top": 2359,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Vous voyez ce qui vous cache",
+      "words": 6,
+      "chars": 28,
+      "lines": 2,
+      "size": 37.4,
+      "vw": 2.6,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.35,
+      "top": 2719,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Des tarifs clairs",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 54.4,
+      "vw": 3.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.74,
+      "top": 3313,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "37 € une fois",
+      "words": 4,
+      "chars": 13,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 3572,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "49 € une fois",
+      "words": 4,
+      "chars": 13,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 3572,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "119 € une fois",
+      "words": 4,
+      "chars": 14,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.14,
+      "top": 3572,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Sur devis",
+      "words": 2,
+      "chars": 9,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.14,
+      "top": 3572,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Vos questions",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 54.4,
+      "vw": 3.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.27,
+      "top": 4064,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Qu'on vous trouve, enfin.",
+      "words": 4,
+      "chars": 25,
+      "lines": 1,
+      "size": 76.8,
+      "vw": 5.3,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.74,
+      "top": 4757,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 1,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Plus Jakarta Sans",
+       "share": 0.88,
+       "mono": false
+      },
+      {
+       "family": "Arial",
+       "share": 0.12,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      17,
+      20,
+      22,
+      28,
+      34,
+      37,
+      40,
+      54,
+      77,
+      78
+     ],
+     "sizeCount": 13,
+     "notLoaded": [],
+     "body": {
+      "font": "Plus Jakarta Sans",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 10.3
+     },
+     "measureChars": 49,
+     "max": {
+      "size": 77.8,
+      "vw": 5.4,
+      "font": "Plus Jakarta Sans",
+      "text": "Qu'est-ce qui vous cache sur Google ?"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.05,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#0b0c10",
+       "top": 2200,
+       "hsl": {
+        "h": 228,
+        "s": 0.19,
+        "l": 0.05
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#4a505c",
+       "share": 0.53
+      },
+      {
+       "color": "#0b0c10",
+       "share": 0.21
+      },
+      {
+       "color": "#4d5156",
+       "share": 0.09
+      },
+      {
+       "color": "#b8bcc8",
+       "share": 0.06
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.06
+      }
+     ],
+     "button": {
+      "bg": "#f4f5f7",
+      "hsl": {
+       "h": 220,
+       "s": 0.16,
+       "l": 0.96
+      },
+      "fg": "#0b0c10"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 9,
+     "inHero": 1,
+     "radius": "pill",
+     "height": 54,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Commencer le diagnostic"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 8,
+     "boxRadius": 28,
+     "squareMedia": 0,
+     "roundedMedia": 4,
+     "mediaRadius": 24,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 3499
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 7,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 5287,
+    "margins": {
+     "left": 186,
+     "right": 186
+    },
+    "sections": [
+     {
+      "sel": "header.hero",
+      "tag": "header",
+      "top": 72,
+      "height": 795,
+      "words": 80,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Qu'est-ce qui vous cache sur Google ?",
+       "size": 78,
+       "tag": "h1"
+      },
+      "left": 186,
+      "right": 226,
+      "textLeft": 186,
+      "textRight": 247,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.strip",
+      "tag": "section",
+      "top": 867,
+      "height": 660,
+      "words": 18,
+      "media": 3,
+      "middle": 14,
+      "heading": null,
+      "left": 186,
+      "right": 186,
+      "textLeft": 186,
+      "textRight": 611,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#avant-apres.sec",
+      "tag": "section",
+      "top": 1526,
+      "height": 674,
+      "words": 104,
+      "media": 0,
+      "middle": 65,
+      "heading": null,
+      "left": 186,
+      "right": 218,
+      "textLeft": 186,
+      "textRight": 218,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#methode.sec.how",
+      "tag": "section",
+      "top": 2200,
+      "height": 954,
+      "words": 56,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Simple, en trois temps",
+       "size": 54,
+       "tag": "h2"
+      },
+      "left": 186,
+      "right": 186,
+      "textLeft": 186,
+      "textRight": 615,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#tarifs.sec",
+      "tag": "section",
+      "top": 3155,
+      "height": 909,
+      "words": 104,
+      "media": 0,
+      "middle": 100,
+      "heading": {
+       "text": "Des tarifs clairs",
+       "size": 54,
+       "tag": "h2"
+      },
+      "left": 186,
+      "right": 251,
+      "textLeft": 186,
+      "textRight": 251,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#faq.sec",
+      "tag": "section",
+      "top": 4064,
+      "height": 693,
+      "words": 179,
+      "media": 0,
+      "middle": 129,
+      "heading": null,
+      "left": 186,
+      "right": 216,
+      "textLeft": 186,
+      "textRight": 216,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.sec.end",
+      "tag": "section",
+      "top": 4757,
+      "height": 374,
+      "words": 16,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 392,
+      "right": 392,
+      "textLeft": 392,
+      "textRight": 392,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 5131,
+      "height": 157,
+      "words": 23,
+      "media": 0,
+      "middle": 76,
+      "heading": null,
+      "left": 186,
+      "right": 186,
+      "textLeft": 186,
+      "textRight": 186,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Qu'est-ce qui vous cache sur Google ?",
+      "size": 78,
+      "top": 168,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 186,
+      "n": 13
+     },
+     {
+      "x": 665,
+      "n": 7
+     },
+     {
+      "x": 210,
+      "n": 1
+     },
+     {
+      "x": 238,
+      "n": 1
+     },
+     {
+      "x": 481,
+      "n": 1
+     },
+     {
+      "x": 751,
+      "n": 1
+     },
+     {
+      "x": 796,
+      "n": 1
+     },
+     {
+      "x": 1022,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 26,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.13,
+    "voidBox": {
+     "x": 0,
+     "y": 720,
+     "w": 1440,
+     "h": 120
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    0.48,
+    0.44,
+    0.98,
+    0.79,
+    0.6,
+    0.57
+   ],
+   "motion": {
+    "elements": 28,
+    "css": 2,
+    "transitions": 25,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 5343,
+     "screens": 5.2,
+     "words": 454,
+     "img": 4,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 4,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "cordonnier-mains.jpg",
+      "creme-pot-mains-peignoir.jpg",
+      "sac-cuir-noir-main.jpg",
+      "telephone-google-main.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Qu'est-ce qui vous cache sur Google ?",
+     "words": 7,
+     "chars": 37,
+     "lines": 2,
+     "size": 41.5,
+     "vw": 5.4,
+     "font": "Plus Jakarta Sans",
+     "weight": 800,
+     "tracking": -0.045,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.67,
+     "top": 126,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Qu'est-ce qui vous cache sur Google ?",
+     "words": 7,
+     "lines": 2,
+     "size": 41.5,
+     "font": "Plus Jakarta Sans"
+    },
+    "headings": [
+     {
+      "text": "Qu'est-ce qui vous cache sur Google ?",
+      "words": 7,
+      "chars": 37,
+      "lines": 2,
+      "size": 41.5,
+      "vw": 5.4,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.67,
+      "top": 126,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "79 %",
+      "words": 2,
+      "chars": 4,
+      "lines": 2,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.05,
+      "top": 385,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "Le même site, vu par Google",
+      "words": 6,
+      "chars": 27,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1429,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Simple, en trois temps",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 2070,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Des tarifs clairs",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3135,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "37 € une fois",
+      "words": 4,
+      "chars": 13,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 3362,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "49 € une fois",
+      "words": 4,
+      "chars": 13,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.39,
+      "top": 3362,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "119 € une fois",
+      "words": 4,
+      "chars": 14,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 3759,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Sur devis",
+      "words": 2,
+      "chars": 9,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.39,
+      "top": 3759,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Vos questions",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4157,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Qu'on vous trouve, enfin.",
+      "words": 4,
+      "chars": 25,
+      "lines": 1,
+      "size": 41.5,
+      "vw": 5.4,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4923,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 11,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 1,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Plus Jakarta Sans",
+       "share": 0.88,
+       "mono": false
+      },
+      {
+       "family": "Arial",
+       "share": 0.12,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      17,
+      18,
+      20,
+      22,
+      26,
+      32,
+      34,
+      40,
+      42
+     ],
+     "sizeCount": 12,
+     "notLoaded": [],
+     "body": {
+      "font": "Plus Jakarta Sans",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 8.1
+     },
+     "measureChars": 66,
+     "max": {
+      "size": 41.5,
+      "vw": 5.4,
+      "font": "Plus Jakarta Sans",
+      "text": "Qu'est-ce qui vous cache sur Google ?"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.05,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#f4f5f7",
+       "top": 529,
+       "hsl": {
+        "h": 220,
+        "s": 0.16,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#0b0c10",
+       "top": 1982,
+       "hsl": {
+        "h": 228,
+        "s": 0.19,
+        "l": 0.05
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#4a505c",
+       "share": 0.53
+      },
+      {
+       "color": "#0b0c10",
+       "share": 0.21
+      },
+      {
+       "color": "#4d5156",
+       "share": 0.09
+      },
+      {
+       "color": "#b8bcc8",
+       "share": 0.06
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.06
+      }
+     ],
+     "button": {
+      "bg": "#f4f5f7",
+      "hsl": {
+       "h": 220,
+       "s": 0.16,
+       "l": 0.96
+      },
+      "fg": "#0b0c10"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 9,
+     "inHero": 1,
+     "radius": "pill",
+     "height": 54,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Commencer le diagnostic"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 8,
+     "boxRadius": 28,
+     "squareMedia": 0,
+     "roundedMedia": 4,
+     "mediaRadius": 24,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 3289
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 3,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 5343,
+    "margins": {
+     "left": 31,
+     "right": 42
+    },
+    "sections": [
+     {
+      "sel": "header.hero",
+      "tag": "header",
+      "top": 72,
+      "height": 909,
+      "words": 80,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Qu'est-ce qui vous cache sur Google ?",
+       "size": 41,
+       "tag": "h1"
+      },
+      "left": 31,
+      "right": 55,
+      "textLeft": 31,
+      "textRight": 100,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.strip",
+      "tag": "section",
+      "top": 981,
+      "height": 447,
+      "words": 18,
+      "media": 3,
+      "middle": 0,
+      "heading": null,
+      "left": 31,
+      "right": 31,
+      "textLeft": 31,
+      "textRight": 195,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#avant-apres.sec",
+      "tag": "section",
+      "top": 1429,
+      "height": 553,
+      "words": 104,
+      "media": 0,
+      "middle": 24,
+      "heading": null,
+      "left": 31,
+      "right": 54,
+      "textLeft": 31,
+      "textRight": 54,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#methode.sec.how",
+      "tag": "section",
+      "top": 1982,
+      "height": 1066,
+      "words": 56,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Simple, en trois temps",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 42,
+      "right": 42,
+      "textLeft": 42,
+      "textRight": 187,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#tarifs.sec",
+      "tag": "section",
+      "top": 3047,
+      "height": 1110,
+      "words": 104,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "37 €",
+       "size": 40,
+       "tag": "div"
+      },
+      "left": 31,
+      "right": 155,
+      "textLeft": 31,
+      "textRight": 155,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#faq.sec",
+      "tag": "section",
+      "top": 4157,
+      "height": 766,
+      "words": 179,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 31,
+      "right": 110,
+      "textLeft": 31,
+      "textRight": 110,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.sec.end",
+      "tag": "section",
+      "top": 4923,
+      "height": 263,
+      "words": 16,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 108,
+      "right": 108,
+      "textLeft": 108,
+      "textRight": 108,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 5186,
+      "height": 157,
+      "words": 23,
+      "media": 0,
+      "middle": 9,
+      "heading": null,
+      "left": 31,
+      "right": 31,
+      "textLeft": 31,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Qu'est-ce qui vous cache sur Google ?",
+      "size": 41,
+      "top": 126,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 55,
+      "n": 10
+     },
+     {
+      "x": 31,
+      "n": 9
+     },
+     {
+      "x": 42,
+      "n": 4
+     },
+     {
+      "x": 415,
+      "n": 2
+     },
+     {
+      "x": 82,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 26,
+    "bodySize": 17,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 8,
+   "filled": [
+    0.56,
+    0.57,
+    0.81,
+    0.73,
+    0.82,
+    0.75,
+    0.79,
+    0.51
+   ],
+   "motion": {
+    "elements": 27,
+    "css": 2,
+    "transitions": 24,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 6253,
+     "screens": 7.4,
+     "words": 454,
+     "img": 4,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 3,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "cordonnier-mains.jpg",
+      "creme-pot-mains-peignoir.jpg",
+      "telephone-google-main.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Qu'est-ce qui vous cache sur Google ?",
+     "words": 7,
+     "chars": 37,
+     "lines": 2,
+     "size": 38.4,
+     "vw": 9.8,
+     "font": "Plus Jakarta Sans",
+     "weight": 800,
+     "tracking": -0.045,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 120,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Qu'est-ce qui vous cache sur Google ?",
+     "words": 7,
+     "lines": 2,
+     "size": 38.4,
+     "font": "Plus Jakarta Sans"
+    },
+    "headings": [
+     {
+      "text": "Qu'est-ce qui vous cache sur Google ?",
+      "words": 7,
+      "chars": 37,
+      "lines": 2,
+      "size": 38.4,
+      "vw": 9.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 120,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "79 %",
+      "words": 2,
+      "chars": 4,
+      "lines": 2,
+      "size": 34,
+      "vw": 8.7,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.08,
+      "top": 426,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "Le même site, vu par Google",
+      "words": 6,
+      "chars": 27,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1416,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Simple, en trois temps",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 2102,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Vous voyez ce qui vous cache",
+      "words": 6,
+      "chars": 28,
+      "lines": 2,
+      "size": 25.6,
+      "vw": 6.6,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 2412,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Des tarifs clairs",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3038,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "37 € une fois",
+      "words": 4,
+      "chars": 13,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 3265,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "49 € une fois",
+      "words": 4,
+      "chars": 13,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 3662,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "119 € une fois",
+      "words": 4,
+      "chars": 14,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 4059,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Sur devis",
+      "words": 2,
+      "chars": 9,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 4456,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Vos questions",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4855,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Qu'on vous trouve, enfin.",
+      "words": 4,
+      "chars": 25,
+      "lines": 2,
+      "size": 38.4,
+      "vw": 9.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5712,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 12,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 1,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Plus Jakarta Sans",
+       "share": 0.88,
+       "mono": false
+      },
+      {
+       "family": "Arial",
+       "share": 0.12,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      17,
+      18,
+      20,
+      22,
+      26,
+      32,
+      34,
+      38,
+      40
+     ],
+     "sizeCount": 12,
+     "notLoaded": [],
+     "body": {
+      "font": "Plus Jakarta Sans",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 8.1
+     },
+     "measureChars": 41,
+     "max": {
+      "size": 40,
+      "vw": 10.3,
+      "font": "Plus Jakarta Sans",
+      "text": "37 €"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.05,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#f4f5f7",
+       "top": 563,
+       "hsl": {
+        "h": 220,
+        "s": 0.16,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#0b0c10",
+       "top": 2014,
+       "hsl": {
+        "h": 228,
+        "s": 0.19,
+        "l": 0.05
+       }
+      },
+      {
+       "color": "#2b3bff",
+       "top": 3589,
+       "hsl": {
+        "h": 235,
+        "s": 1,
+        "l": 0.58
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#4a505c",
+       "share": 0.53
+      },
+      {
+       "color": "#0b0c10",
+       "share": 0.21
+      },
+      {
+       "color": "#4d5156",
+       "share": 0.09
+      },
+      {
+       "color": "#b8bcc8",
+       "share": 0.06
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.06
+      }
+     ],
+     "button": {
+      "bg": "#f4f5f7",
+      "hsl": {
+       "h": 220,
+       "s": 0.16,
+       "l": 0.96
+      },
+      "fg": "#0b0c10"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 9,
+     "inHero": 1,
+     "radius": "pill",
+     "height": 54,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Commencer le diagnostic"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 12,
+     "boxRadius": 28,
+     "squareMedia": 0,
+     "roundedMedia": 1,
+     "mediaRadius": 24,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 3192
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 5060
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 3,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 6253,
+    "margins": {
+     "left": 20,
+     "right": 28
+    },
+    "sections": [
+     {
+      "sel": "header.hero",
+      "tag": "header",
+      "top": 72,
+      "height": 943,
+      "words": 80,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Qu'est-ce qui vous cache sur Google ?",
+       "size": 38,
+       "tag": "h1"
+      },
+      "left": 20,
+      "right": 40,
+      "textLeft": 20,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.strip",
+      "tag": "section",
+      "top": 1015,
+      "height": 401,
+      "words": 18,
+      "media": 2,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#avant-apres.sec",
+      "tag": "section",
+      "top": 1416,
+      "height": 598,
+      "words": 104,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 30,
+      "textLeft": 20,
+      "textRight": 30,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#methode.sec.how",
+      "tag": "section",
+      "top": 2014,
+      "height": 936,
+      "words": 56,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Simple, en trois temps",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 28,
+      "right": 28,
+      "textLeft": 28,
+      "textRight": 36,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#tarifs.sec",
+      "tag": "section",
+      "top": 2950,
+      "height": 1904,
+      "words": 104,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "37 €",
+       "size": 40,
+       "tag": "div"
+      },
+      "left": 20,
+      "right": 72,
+      "textLeft": 20,
+      "textRight": 72,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#faq.sec",
+      "tag": "section",
+      "top": 4855,
+      "height": 857,
+      "words": 179,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 52,
+      "textLeft": 20,
+      "textRight": 52,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.sec.end",
+      "tag": "section",
+      "top": 5712,
+      "height": 325,
+      "words": 16,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 44,
+      "right": 44,
+      "textLeft": 44,
+      "textRight": 44,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 6037,
+      "height": 216,
+      "words": 23,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Qu'est-ce qui vous cache sur Google ?",
+      "size": 38,
+      "top": 120,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 13
+     },
+     {
+      "x": 44,
+      "n": 12
+     },
+     {
+      "x": 66,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 26,
+    "bodySize": 17,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "13 different font sizes (13, 14, 15, 17, 20, 22, 28, 34, 37, 40, 54, 77, 78).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "font-not-dealt",
+   "width": 1440,
+   "message": "The sheet dealt Boska and Boska, but the page renders Plus Jakarta Sans, Arial.",
+   "fix": "Load the dealt face (the link on the sheet) and put it first in font-family. A build that falls back to a default face lands on the default look."
+  },
+  {
+   "level": "WARN",
+   "id": "card-rows",
+   "width": 390,
+   "message": "2 rows of identical boxed cards.",
+   "fix": "Vary the composition; not every section is a card grid."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/home/claude/storescore-audit.github.io/.taste-skill/v4-index.html/desktop-fold.jpg",
+   "pages": [
+    "/home/claude/storescore-audit.github.io/.taste-skill/v4-index.html/desktop-page-01.jpg",
+    "/home/claude/storescore-audit.github.io/.taste-skill/v4-index.html/desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/home/claude/storescore-audit.github.io/.taste-skill/v4-index.html/tablet-fold.jpg",
+   "pages": [
+    "/home/claude/storescore-audit.github.io/.taste-skill/v4-index.html/tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/home/claude/storescore-audit.github.io/.taste-skill/v4-index.html/mobile-fold.jpg",
+   "pages": [
+    "/home/claude/storescore-audit.github.io/.taste-skill/v4-index.html/mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

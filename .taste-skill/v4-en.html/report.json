@@ -1,0 +1,2277 @@
+{
+ "url": "en.html",
+ "at": "2026-11-28T15:00:11.160Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    0.33,
+    0.49,
+    0.66,
+    0.59,
+    0.49,
+    0.24
+   ],
+   "motion": {
+    "elements": 29,
+    "css": 2,
+    "transitions": 26,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 5273,
+     "screens": 5.9,
+     "words": 419,
+     "img": 4,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 4,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "cordonnier-mains.jpg",
+      "creme-pot-mains-peignoir.jpg",
+      "sac-cuir-noir-main.jpg",
+      "telephone-google-main.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "What's hiding your store on Google?",
+     "words": 6,
+     "chars": 35,
+     "lines": 2,
+     "size": 77.8,
+     "vw": 5.4,
+     "font": "Plus Jakarta Sans",
+     "weight": 800,
+     "tracking": -0.045,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.67,
+     "top": 168,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "What's hiding your store on Google?",
+     "words": 6,
+     "lines": 2,
+     "size": 77.8,
+     "font": "Plus Jakarta Sans"
+    },
+    "headings": [
+     {
+      "text": "What's hiding your store on Google?",
+      "words": 6,
+      "chars": 35,
+      "lines": 2,
+      "size": 77.8,
+      "vw": 5.4,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.67,
+      "top": 168,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Paste your store's address",
+      "words": 4,
+      "chars": 26,
+      "lines": 1,
+      "size": 28,
+      "vw": 1.9,
+      "font": "Plus Jakarta Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.29,
+      "top": 431,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "79 %",
+      "words": 2,
+      "chars": 4,
+      "lines": 2,
+      "size": 34,
+      "vw": 2.4,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.03,
+      "top": 594,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "The same site, seen by Google",
+      "words": 6,
+      "chars": 29,
+      "lines": 1,
+      "size": 54.4,
+      "vw": 3.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.74,
+      "top": 1526,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Simple, in three steps",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 54.4,
+      "vw": 3.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.74,
+      "top": 2359,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "See what's hiding you",
+      "words": 4,
+      "chars": 21,
+      "lines": 1,
+      "size": 37.4,
+      "vw": 2.6,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.35,
+      "top": 2721,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Clear pricing",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 54.4,
+      "vw": 3.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.74,
+      "top": 3282,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "€37 one-off",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 3541,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "€49 one-off",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 3541,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "€119 one-off",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.14,
+      "top": 3541,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Custom quote",
+      "words": 2,
+      "chars": 12,
+      "lines": 2,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.14,
+      "top": 3541,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Questions",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 54.4,
+      "vw": 3.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.27,
+      "top": 4049,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Get found, at last.",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 76.8,
+      "vw": 5.3,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.74,
+      "top": 4742,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 1,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Plus Jakarta Sans",
+       "share": 0.87,
+       "mono": false
+      },
+      {
+       "family": "Arial",
+       "share": 0.13,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      17,
+      20,
+      22,
+      28,
+      34,
+      37,
+      40,
+      54,
+      77,
+      78
+     ],
+     "sizeCount": 13,
+     "notLoaded": [],
+     "body": {
+      "font": "Plus Jakarta Sans",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 10.3
+     },
+     "measureChars": 49,
+     "max": {
+      "size": 77.8,
+      "vw": 5.4,
+      "font": "Plus Jakarta Sans",
+      "text": "What's hiding your store on Google?"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.05,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#0b0c10",
+       "top": 2200,
+       "hsl": {
+        "h": 228,
+        "s": 0.19,
+        "l": 0.05
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#4a505c",
+       "share": 0.53
+      },
+      {
+       "color": "#0b0c10",
+       "share": 0.22
+      },
+      {
+       "color": "#4d5156",
+       "share": 0.09
+      },
+      {
+       "color": "#b8bcc8",
+       "share": 0.06
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.05
+      }
+     ],
+     "button": {
+      "bg": "#f4f5f7",
+      "hsl": {
+       "h": 220,
+       "s": 0.16,
+       "l": 0.96
+      },
+      "fg": "#0b0c10"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 9,
+     "inHero": 1,
+     "radius": "pill",
+     "height": 54,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Start the diagnosis"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 8,
+     "boxRadius": 28,
+     "squareMedia": 0,
+     "roundedMedia": 4,
+     "mediaRadius": 24,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 3468
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 7,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 5273,
+    "margins": {
+     "left": 186,
+     "right": 186
+    },
+    "sections": [
+     {
+      "sel": "header.hero",
+      "tag": "header",
+      "top": 72,
+      "height": 795,
+      "words": 69,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "What's hiding your store on Google?",
+       "size": 78,
+       "tag": "h1"
+      },
+      "left": 186,
+      "right": 226,
+      "textLeft": 186,
+      "textRight": 250,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.strip",
+      "tag": "section",
+      "top": 867,
+      "height": 660,
+      "words": 17,
+      "media": 3,
+      "middle": 14,
+      "heading": null,
+      "left": 186,
+      "right": 186,
+      "textLeft": 186,
+      "textRight": 643,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#avant-apres.sec",
+      "tag": "section",
+      "top": 1526,
+      "height": 674,
+      "words": 88,
+      "media": 0,
+      "middle": 171,
+      "heading": null,
+      "left": 186,
+      "right": 218,
+      "textLeft": 186,
+      "textRight": 218,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#methode.sec.how",
+      "tag": "section",
+      "top": 2200,
+      "height": 923,
+      "words": 50,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Simple, in three steps",
+       "size": 54,
+       "tag": "h2"
+      },
+      "left": 186,
+      "right": 186,
+      "textLeft": 186,
+      "textRight": 624,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#tarifs.sec",
+      "tag": "section",
+      "top": 3123,
+      "height": 926,
+      "words": 95,
+      "media": 0,
+      "middle": 84,
+      "heading": {
+       "text": "Clear pricing",
+       "size": 54,
+       "tag": "h2"
+      },
+      "left": 186,
+      "right": 273,
+      "textLeft": 186,
+      "textRight": 273,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#faq.sec",
+      "tag": "section",
+      "top": 4049,
+      "height": 693,
+      "words": 167,
+      "media": 0,
+      "middle": 138,
+      "heading": null,
+      "left": 186,
+      "right": 221,
+      "textLeft": 186,
+      "textRight": 221,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.sec.end",
+      "tag": "section",
+      "top": 4742,
+      "height": 374,
+      "words": 14,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 431,
+      "right": 431,
+      "textLeft": 431,
+      "textRight": 431,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 5116,
+      "height": 157,
+      "words": 20,
+      "media": 0,
+      "middle": 117,
+      "heading": null,
+      "left": 186,
+      "right": 186,
+      "textLeft": 186,
+      "textRight": 186,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "What's hiding your store on Google?",
+      "size": 78,
+      "top": 168,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 186,
+      "n": 13
+     },
+     {
+      "x": 665,
+      "n": 6
+     },
+     {
+      "x": 210,
+      "n": 1
+     },
+     {
+      "x": 242,
+      "n": 1
+     },
+     {
+      "x": 481,
+      "n": 1
+     },
+     {
+      "x": 751,
+      "n": 1
+     },
+     {
+      "x": 796,
+      "n": 1
+     },
+     {
+      "x": 1022,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 25,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.13,
+    "voidBox": {
+     "x": 0,
+     "y": 720,
+     "w": 1440,
+     "h": 120
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    0.43,
+    0.44,
+    0.93,
+    0.78,
+    0.56,
+    0.55
+   ],
+   "motion": {
+    "elements": 28,
+    "css": 2,
+    "transitions": 25,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 5264,
+     "screens": 5.1,
+     "words": 411,
+     "img": 4,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 4,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "cordonnier-mains.jpg",
+      "creme-pot-mains-peignoir.jpg",
+      "sac-cuir-noir-main.jpg",
+      "telephone-google-main.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "What's hiding your store on Google?",
+     "words": 6,
+     "chars": 35,
+     "lines": 2,
+     "size": 41.5,
+     "vw": 5.4,
+     "font": "Plus Jakarta Sans",
+     "weight": 800,
+     "tracking": -0.045,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.67,
+     "top": 126,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "What's hiding your store on Google?",
+     "words": 6,
+     "lines": 2,
+     "size": 41.5,
+     "font": "Plus Jakarta Sans"
+    },
+    "headings": [
+     {
+      "text": "What's hiding your store on Google?",
+      "words": 6,
+      "chars": 35,
+      "lines": 2,
+      "size": 41.5,
+      "vw": 5.4,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.67,
+      "top": 126,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "79 %",
+      "words": 2,
+      "chars": 4,
+      "lines": 2,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.05,
+      "top": 385,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "The same site, seen by Google",
+      "words": 6,
+      "chars": 29,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1429,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Simple, in three steps",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 2070,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Clear pricing",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3083,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "€37 one-off",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 3309,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "€49 one-off",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.39,
+      "top": 3309,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "€119 one-off",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 3706,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Custom quote",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.39,
+      "top": 3706,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Questions",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4105,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Get found, at last.",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 41.5,
+      "vw": 5.4,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4844,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 11,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 1,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Plus Jakarta Sans",
+       "share": 0.87,
+       "mono": false
+      },
+      {
+       "family": "Arial",
+       "share": 0.13,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      17,
+      18,
+      20,
+      22,
+      26,
+      32,
+      34,
+      40,
+      42
+     ],
+     "sizeCount": 12,
+     "notLoaded": [],
+     "body": {
+      "font": "Plus Jakarta Sans",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 8.1
+     },
+     "measureChars": 66,
+     "max": {
+      "size": 41.5,
+      "vw": 5.4,
+      "font": "Plus Jakarta Sans",
+      "text": "What's hiding your store on Google?"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.05,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#f4f5f7",
+       "top": 529,
+       "hsl": {
+        "h": 220,
+        "s": 0.16,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#0b0c10",
+       "top": 1982,
+       "hsl": {
+        "h": 228,
+        "s": 0.19,
+        "l": 0.05
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#4a505c",
+       "share": 0.52
+      },
+      {
+       "color": "#0b0c10",
+       "share": 0.22
+      },
+      {
+       "color": "#4d5156",
+       "share": 0.09
+      },
+      {
+       "color": "#b8bcc8",
+       "share": 0.06
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.05
+      }
+     ],
+     "button": {
+      "bg": "#f4f5f7",
+      "hsl": {
+       "h": 220,
+       "s": 0.16,
+       "l": 0.96
+      },
+      "fg": "#0b0c10"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 9,
+     "inHero": 1,
+     "radius": "pill",
+     "height": 54,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Start the diagnosis"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 8,
+     "boxRadius": 28,
+     "squareMedia": 0,
+     "roundedMedia": 4,
+     "mediaRadius": 24,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 3236
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 3,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 5264,
+    "margins": {
+     "left": 31,
+     "right": 42
+    },
+    "sections": [
+     {
+      "sel": "header.hero",
+      "tag": "header",
+      "top": 72,
+      "height": 909,
+      "words": 69,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "What's hiding your store on Google?",
+       "size": 41,
+       "tag": "h1"
+      },
+      "left": 31,
+      "right": 55,
+      "textLeft": 31,
+      "textRight": 98,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.strip",
+      "tag": "section",
+      "top": 981,
+      "height": 447,
+      "words": 17,
+      "media": 3,
+      "middle": 0,
+      "heading": null,
+      "left": 31,
+      "right": 31,
+      "textLeft": 31,
+      "textRight": 222,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#avant-apres.sec",
+      "tag": "section",
+      "top": 1429,
+      "height": 553,
+      "words": 88,
+      "media": 0,
+      "middle": 20,
+      "heading": null,
+      "left": 31,
+      "right": 54,
+      "textLeft": 31,
+      "textRight": 54,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#methode.sec.how",
+      "tag": "section",
+      "top": 1982,
+      "height": 1013,
+      "words": 50,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Simple, in three steps",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 42,
+      "right": 42,
+      "textLeft": 42,
+      "textRight": 194,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#tarifs.sec",
+      "tag": "section",
+      "top": 2995,
+      "height": 1110,
+      "words": 95,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "€37",
+       "size": 40,
+       "tag": "div"
+      },
+      "left": 31,
+      "right": 99,
+      "textLeft": 31,
+      "textRight": 99,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#faq.sec",
+      "tag": "section",
+      "top": 4105,
+      "height": 740,
+      "words": 167,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 31,
+      "right": 102,
+      "textLeft": 31,
+      "textRight": 102,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.sec.end",
+      "tag": "section",
+      "top": 4844,
+      "height": 263,
+      "words": 14,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 140,
+      "right": 140,
+      "textLeft": 140,
+      "textRight": 140,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 5107,
+      "height": 157,
+      "words": 20,
+      "media": 0,
+      "middle": 32,
+      "heading": null,
+      "left": 31,
+      "right": 31,
+      "textLeft": 31,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "What's hiding your store on Google?",
+      "size": 41,
+      "top": 126,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 31,
+      "n": 9
+     },
+     {
+      "x": 55,
+      "n": 9
+     },
+     {
+      "x": 42,
+      "n": 4
+     },
+     {
+      "x": 415,
+      "n": 2
+     },
+     {
+      "x": 86,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 25,
+    "bodySize": 17,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 8,
+   "filled": [
+    0.58,
+    0.46,
+    0.84,
+    0.73,
+    0.86,
+    0.73,
+    0.52,
+    0.5
+   ],
+   "motion": {
+    "elements": 27,
+    "css": 2,
+    "transitions": 24,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 6001,
+     "screens": 7.1,
+     "words": 411,
+     "img": 4,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 3,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "cordonnier-mains.jpg",
+      "creme-pot-mains-peignoir.jpg",
+      "telephone-google-main.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "What's hiding your store on Google?",
+     "words": 6,
+     "chars": 35,
+     "lines": 2,
+     "size": 38.4,
+     "vw": 9.8,
+     "font": "Plus Jakarta Sans",
+     "weight": 800,
+     "tracking": -0.045,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 120,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "What's hiding your store on Google?",
+     "words": 6,
+     "lines": 2,
+     "size": 38.4,
+     "font": "Plus Jakarta Sans"
+    },
+    "headings": [
+     {
+      "text": "What's hiding your store on Google?",
+      "words": 6,
+      "chars": 35,
+      "lines": 2,
+      "size": 38.4,
+      "vw": 9.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 120,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "79 %",
+      "words": 2,
+      "chars": 4,
+      "lines": 2,
+      "size": 34,
+      "vw": 8.7,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 1.55,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.09,
+      "top": 400,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "The same site, seen by Google",
+      "words": 6,
+      "chars": 29,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1390,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Simple, in three steps",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 2050,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "See what's hiding you",
+      "words": 4,
+      "chars": 21,
+      "lines": 1,
+      "size": 25.6,
+      "vw": 6.6,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 2333,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Clear pricing",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2905,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "€37 one-off",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 3131,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "€49 one-off",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 3528,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "€119 one-off",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 3926,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Custom quote",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 4323,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Questions",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4721,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Get found, at last.",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 9.8,
+      "font": "Plus Jakarta Sans",
+      "weight": 800,
+      "tracking": -0.045,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5499,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 12,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 1,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Plus Jakarta Sans",
+       "share": 0.87,
+       "mono": false
+      },
+      {
+       "family": "Arial",
+       "share": 0.13,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      17,
+      18,
+      20,
+      22,
+      26,
+      32,
+      34,
+      38,
+      40
+     ],
+     "sizeCount": 12,
+     "notLoaded": [],
+     "body": {
+      "font": "Plus Jakarta Sans",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 8.1
+     },
+     "measureChars": 41,
+     "max": {
+      "size": 40,
+      "vw": 10.3,
+      "font": "Plus Jakarta Sans",
+      "text": "€37"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.05,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#f4f5f7",
+       "top": 537,
+       "hsl": {
+        "h": 220,
+        "s": 0.16,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#0b0c10",
+       "top": 1962,
+       "hsl": {
+        "h": 228,
+        "s": 0.19,
+        "l": 0.05
+       }
+      },
+      {
+       "color": "#2b3bff",
+       "top": 3455,
+       "hsl": {
+        "h": 235,
+        "s": 1,
+        "l": 0.58
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#4a505c",
+       "share": 0.52
+      },
+      {
+       "color": "#0b0c10",
+       "share": 0.22
+      },
+      {
+       "color": "#4d5156",
+       "share": 0.09
+      },
+      {
+       "color": "#b8bcc8",
+       "share": 0.06
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.05
+      }
+     ],
+     "button": {
+      "bg": "#f4f5f7",
+      "hsl": {
+       "h": 220,
+       "s": 0.16,
+       "l": 0.96
+      },
+      "fg": "#0b0c10"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 9,
+     "inHero": 1,
+     "radius": "pill",
+     "height": 54,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Start the diagnosis"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 9,
+     "boxRadius": 28,
+     "squareMedia": 0,
+     "roundedMedia": 1,
+     "mediaRadius": 24,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 3058
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 3,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 6001,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "header.hero",
+      "tag": "header",
+      "top": 72,
+      "height": 917,
+      "words": 69,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "What's hiding your store on Google?",
+       "size": 38,
+       "tag": "h1"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.strip",
+      "tag": "section",
+      "top": 989,
+      "height": 401,
+      "words": 17,
+      "media": 2,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 44,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#avant-apres.sec",
+      "tag": "section",
+      "top": 1390,
+      "height": 572,
+      "words": 88,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 36,
+      "textLeft": 20,
+      "textRight": 36,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#methode.sec.how",
+      "tag": "section",
+      "top": 1962,
+      "height": 855,
+      "words": 50,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Simple, in three steps",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 28,
+      "right": 28,
+      "textLeft": 28,
+      "textRight": 53,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#tarifs.sec",
+      "tag": "section",
+      "top": 2817,
+      "height": 1904,
+      "words": 95,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "€37",
+       "size": 40,
+       "tag": "div"
+      },
+      "left": 20,
+      "right": 81,
+      "textLeft": 20,
+      "textRight": 81,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#faq.sec",
+      "tag": "section",
+      "top": 4721,
+      "height": 778,
+      "words": 167,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 45,
+      "textLeft": 20,
+      "textRight": 45,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.sec.end",
+      "tag": "section",
+      "top": 5499,
+      "height": 286,
+      "words": 14,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 24,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 5785,
+      "height": 216,
+      "words": 20,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "What's hiding your store on Google?",
+      "size": 38,
+      "top": 120,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 13
+     },
+     {
+      "x": 44,
+      "n": 11
+     },
+     {
+      "x": 69,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 25,
+    "bodySize": 17,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "13 different font sizes (13, 14, 15, 17, 20, 22, 28, 34, 37, 40, 54, 77, 78).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "font-not-dealt",
+   "width": 1440,
+   "message": "The sheet dealt Boska and Boska, but the page renders Plus Jakarta Sans, Arial.",
+   "fix": "Load the dealt face (the link on the sheet) and put it first in font-family. A build that falls back to a default face lands on the default look."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/home/claude/storescore-audit.github.io/.taste-skill/v4-en.html/desktop-fold.jpg",
+   "pages": [
+    "/home/claude/storescore-audit.github.io/.taste-skill/v4-en.html/desktop-page-01.jpg",
+    "/home/claude/storescore-audit.github.io/.taste-skill/v4-en.html/desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/home/claude/storescore-audit.github.io/.taste-skill/v4-en.html/tablet-fold.jpg",
+   "pages": [
+    "/home/claude/storescore-audit.github.io/.taste-skill/v4-en.html/tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/home/claude/storescore-audit.github.io/.taste-skill/v4-en.html/mobile-fold.jpg",
+   "pages": [
+    "/home/claude/storescore-audit.github.io/.taste-skill/v4-en.html/mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

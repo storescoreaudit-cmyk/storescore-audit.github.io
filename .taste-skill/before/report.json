@@ -1,0 +1,3118 @@
+{
+ "url": "index.html",
+ "at": "2026-11-28T12:10:46.129Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 4,
+   "filled": [
+    0.37,
+    0.2,
+    0.45,
+    0.17
+   ],
+   "motion": {
+    "elements": 5,
+    "css": 5,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 3358,
+     "screens": 3.7,
+     "words": 486,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Découvrez pourquoi vos visiteurs partent sans acheter.",
+     "words": 7,
+     "chars": 54,
+     "lines": 4,
+     "size": 68,
+     "vw": 4.7,
+     "font": "Bricolage Grotesque",
+     "weight": 800,
+     "tracking": -0.03,
+     "leading": 1.08,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.38,
+     "top": 156,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Découvrez pourquoi vos visiteurs partent sans acheter.",
+     "words": 7,
+     "lines": 4,
+     "size": 68,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "Découvrez pourquoi vos visiteurs partent sans acheter.",
+      "words": 7,
+      "chars": 54,
+      "lines": 4,
+      "size": 68,
+      "vw": 4.7,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 156,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "58/100",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.3,
+      "top": 257,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Du lien de votre boutique à une liste de corrections classées, en une journée.",
+      "words": 14,
+      "chars": 78,
+      "lines": 3,
+      "size": 44,
+      "vw": 3.1,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 955,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Cinq domaines, 100 points.",
+      "words": 4,
+      "chars": 26,
+      "lines": 1,
+      "size": 44,
+      "vw": 3.1,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 1439,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "22",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 34,
+      "vw": 2.4,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 1518,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "25",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 34,
+      "vw": 2.4,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 1518,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "20",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 34,
+      "vw": 2.4,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.14,
+      "top": 1518,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "18",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 34,
+      "vw": 2.4,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.14,
+      "top": 1518,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "15",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 34,
+      "vw": 2.4,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.14,
+      "top": 1518,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "Paiement unique. Sans abonnement.",
+      "words": 4,
+      "chars": 33,
+      "lines": 2,
+      "size": 44,
+      "vw": 3.1,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 1754,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Gratuit",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 44,
+      "vw": 3.1,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.2,
+      "top": 1946,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "119 € paiement unique",
+      "words": 4,
+      "chars": 21,
+      "lines": 1,
+      "size": 44,
+      "vw": 3.1,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.2,
+      "top": 1946,
+      "mixedFonts": [
+       "Bricolage Grotesque",
+       "Instrument Sans"
+      ],
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "49 € paiement unique",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 44,
+      "vw": 3.1,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.2,
+      "top": 1947,
+      "mixedFonts": [
+       "Bricolage Grotesque",
+       "Instrument Sans"
+      ],
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Envoyez-nous le lien de votre boutique.",
+      "words": 6,
+      "chars": 39,
+      "lines": 2,
+      "size": 44,
+      "vw": 3.1,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 2477,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Avant d’envoyer votre lien.",
+      "words": 4,
+      "chars": 27,
+      "lines": 1,
+      "size": 44,
+      "vw": 3.1,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 2870,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 15,
+     "maxLines": 4,
+     "over2Lines": 2,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 2
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Instrument Sans",
+       "share": 0.8,
+       "mono": false
+      },
+      {
+       "family": "Bricolage Grotesque",
+       "share": 0.13,
+       "mono": false
+      },
+      {
+       "family": "JetBrains Mono",
+       "share": 0.08,
+       "mono": false
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      22,
+      34,
+      44,
+      64,
+      68
+     ],
+     "sizeCount": 14,
+     "notLoaded": [],
+     "body": {
+      "font": "Instrument Sans",
+      "size": 16,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 5.6
+     },
+     "measureChars": 154,
+     "max": {
+      "size": 68,
+      "vw": 4.7,
+      "font": "Bricolage Grotesque",
+      "text": "Découvrez pourquoi vos visiteurs"
+     },
+     "monoShare": 0.08,
+     "monoProseShare": 0.08,
+     "monoFamilies": [
+      "JetBrains Mono"
+     ],
+     "monoSamples": [
+      "Audits de boutiques Shopify · livrés en ",
+      "novacandle.myshopify.com",
+      "Exemple de rapport",
+      "14 / 22",
+      "12 / 25",
+      "13 / 20"
+     ],
+     "microLabels": 8,
+     "microLabelShare": 0.051,
+     "microSamples": [
+      "Audits de boutiques Shopify · livrés en ",
+      "Exemple de rapport",
+      "À corriger en premier",
+      "Comment ça marche",
+      "Ce que nous vérifions",
+      "Tarifs"
+     ],
+     "upperShare": 0.05,
+     "centerShare": 0,
+     "smallText": 7
+    },
+    "eyebrows": [
+     {
+      "text": "Audits de boutiques Shopify · livrés en 24 h",
+      "above": "Découvrez pourquoi vos visiteurs partent",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 130
+     },
+     {
+      "text": "Nova Candle Co.",
+      "above": "58/100",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 205
+     },
+     {
+      "text": "Comment ça marche",
+      "above": "Du lien de votre boutique à une liste de",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 933
+     },
+     {
+      "text": "Ce que nous vérifions",
+      "above": "Cinq domaines, 100 points.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 1417
+     },
+     {
+      "text": "Tarifs",
+      "above": "Paiement unique. Sans abonnement.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 1732
+     },
+     {
+      "text": "Note express gratuite",
+      "above": "Envoyez-nous le lien de votre boutique.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 2455
+     },
+     {
+      "text": "Questions fréquentes",
+      "above": "Avant d’envoyer votre lien.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 2848
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f4f7",
+     "bodyBgHsl": {
+      "h": 225,
+      "s": 0.2,
+      "l": 0.96
+     },
+     "dark": false,
+     "sectionBgs": [],
+     "textColors": [
+      {
+       "color": "#5b6170",
+       "share": 0.67
+      },
+      {
+       "color": "#14171f",
+       "share": 0.3
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.02
+      },
+      {
+       "color": "#d6453d",
+       "share": 0.01
+      },
+      {
+       "color": "#2f45ff",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#2f45ff",
+      "hsl": {
+       "h": 234,
+       "s": 1,
+       "l": 0.59
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": [
+      {
+       "text": "À corriger en premier",
+       "ratio": 4,
+       "need": 4.5,
+       "size": 12,
+       "fg": "#d6453d",
+       "bg": "#f3f4f7"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 10,
+     "inHero": 6,
+     "radius": 10,
+     "height": 46,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Testez votre score Google et IA",
+      "Tarifs",
+      "EN",
+      "Calculer mon score Google et IA",
+      "Obtenir ma note gratuite"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 1,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "aside.sheet → rgba(20, 23, 31, 0.35) 0px 20px 50px -30px"
+     ],
+     "gradients": 1,
+     "scrims": 0,
+     "gradientSamples": [
+      "mark → linear-gradient(rgba(0, 0, 0, 0) 58%, rgb(255, 225, 77) 58%)"
+     ],
+     "gradientText": 0,
+     "hairlines": 15,
+     "hairlineSamples": [
+      "div.row 430px",
+      "div.row 430px",
+      "div.row 430px",
+      "div.row 430px",
+      "div.row 430px"
+     ],
+     "outlinedBoxes": 3,
+     "dashed": 1,
+     "blurred": 0,
+     "roundedBoxes": 5,
+     "boxRadius": 16,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 868
+      },
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 1882
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 3,
+     "fixed": false,
+     "height": 90,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 3358,
+    "margins": {
+     "left": 180,
+     "right": 205
+    },
+    "sections": [
+     {
+      "sel": "header.hero",
+      "tag": "header",
+      "top": 98,
+      "height": 770,
+      "words": 142,
+      "media": 0,
+      "middle": 94,
+      "heading": {
+       "text": "Découvrez pourquoi vos visiteurs",
+       "size": 68,
+       "tag": "h1"
+      },
+      "left": 180,
+      "right": 205,
+      "textLeft": 180,
+      "textRight": 205,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section",
+      "tag": "section",
+      "top": 868,
+      "height": 484,
+      "words": 101,
+      "media": 0,
+      "middle": 39,
+      "heading": {
+       "text": "Du lien de votre boutique à une liste de correctio",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 180,
+      "right": 199,
+      "textLeft": 180,
+      "textRight": 199,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section",
+      "tag": "section",
+      "top": 1352,
+      "height": 316,
+      "words": 28,
+      "media": 0,
+      "middle": 107,
+      "heading": {
+       "text": "Cinq domaines, 100 points.",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 180,
+      "right": 263,
+      "textLeft": 180,
+      "textRight": 263,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#pricing",
+      "tag": "section",
+      "top": 1667,
+      "height": 723,
+      "words": 124,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Paiement unique. Sans abonnement.",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 180,
+      "right": 210,
+      "textLeft": 180,
+      "textRight": 210,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#free",
+      "tag": "section",
+      "top": 2390,
+      "height": 393,
+      "words": 34,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Envoyez-nous le lien de votre boutique.",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 180,
+      "right": 699,
+      "textLeft": 180,
+      "textRight": 699,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section",
+      "tag": "section",
+      "top": 2783,
+      "height": 464,
+      "words": 108,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Avant d’envoyer votre lien.",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 180,
+      "right": 519,
+      "textLeft": 180,
+      "textRight": 519,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Découvrez pourquoi vos visiteurs partent sans acheter.",
+      "size": 68,
+      "top": 156,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 180,
+      "n": 15
+     },
+     {
+      "x": 207,
+      "n": 1
+     },
+     {
+      "x": 575,
+      "n": 1
+     },
+     {
+      "x": 940,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 18,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.13,
+    "voidBox": {
+     "x": 0,
+     "y": 780,
+     "w": 1440,
+     "h": 120
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 5,
+   "filled": [
+    0.59,
+    0.34,
+    0.49,
+    0.38,
+    0.26
+   ],
+   "motion": {
+    "elements": 5,
+    "css": 5,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 4613,
+     "screens": 4.5,
+     "words": 486,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "58/100",
+     "words": 1,
+     "chars": 6,
+     "lines": 1,
+     "size": 64,
+     "vw": 8.3,
+     "font": "Bricolage Grotesque",
+     "weight": 800,
+     "tracking": -0.04,
+     "leading": 0.9,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.87,
+     "top": 715,
+     "tag": "div",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Découvrez pourquoi vos visiteurs partent sans acheter.",
+     "words": 7,
+     "lines": 2,
+     "size": 46.1,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "Découvrez pourquoi vos visiteurs partent sans acheter.",
+      "words": 7,
+      "chars": 54,
+      "lines": 2,
+      "size": 46.1,
+      "vw": 6,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 156,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "58/100",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 64,
+      "vw": 8.3,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.87,
+      "top": 715,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Du lien de votre boutique à une liste de corrections classées, en une journée.",
+      "words": 14,
+      "chars": 78,
+      "lines": 3,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.54,
+      "top": 1341,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Cinq domaines, 100 points.",
+      "words": 4,
+      "chars": 26,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.54,
+      "top": 2000,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "22",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 2065,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "25",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.46,
+      "top": 2065,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "20",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 2141,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "18",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.46,
+      "top": 2141,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "15",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 2216,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "Paiement unique. Sans abonnement.",
+      "words": 4,
+      "chars": 33,
+      "lines": 2,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.54,
+      "top": 2427,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Gratuit",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 44,
+      "vw": 5.7,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.87,
+      "top": 2590,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "49 € paiement unique",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 44,
+      "vw": 5.7,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 2905,
+      "mixedFonts": [
+       "Bricolage Grotesque",
+       "Instrument Sans"
+      ],
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "119 € paiement unique",
+      "words": 4,
+      "chars": 21,
+      "lines": 1,
+      "size": 44,
+      "vw": 5.7,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.87,
+      "top": 3248,
+      "mixedFonts": [
+       "Bricolage Grotesque",
+       "Instrument Sans"
+      ],
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Envoyez-nous le lien de votre boutique.",
+      "words": 6,
+      "chars": 39,
+      "lines": 2,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.54,
+      "top": 3753,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Avant d’envoyer votre lien.",
+      "words": 4,
+      "chars": 27,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.54,
+      "top": 4117,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 15,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 2
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Instrument Sans",
+       "share": 0.8,
+       "mono": false
+      },
+      {
+       "family": "Bricolage Grotesque",
+       "share": 0.13,
+       "mono": false
+      },
+      {
+       "family": "JetBrains Mono",
+       "share": 0.08,
+       "mono": false
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      22,
+      31,
+      34,
+      44,
+      46,
+      64
+     ],
+     "sizeCount": 15,
+     "notLoaded": [],
+     "body": {
+      "font": "Instrument Sans",
+      "size": 16,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 5.6
+     },
+     "measureChars": 103,
+     "max": {
+      "size": 64,
+      "vw": 8.3,
+      "font": "Bricolage Grotesque",
+      "text": "58"
+     },
+     "monoShare": 0.08,
+     "monoProseShare": 0.08,
+     "monoFamilies": [
+      "JetBrains Mono"
+     ],
+     "monoSamples": [
+      "Audits de boutiques Shopify · livrés en ",
+      "novacandle.myshopify.com",
+      "Exemple de rapport",
+      "14 / 22",
+      "12 / 25",
+      "13 / 20"
+     ],
+     "microLabels": 8,
+     "microLabelShare": 0.051,
+     "microSamples": [
+      "Audits de boutiques Shopify · livrés en ",
+      "Exemple de rapport",
+      "À corriger en premier",
+      "Comment ça marche",
+      "Ce que nous vérifions",
+      "Tarifs"
+     ],
+     "upperShare": 0.05,
+     "centerShare": 0,
+     "smallText": 7
+    },
+    "eyebrows": [
+     {
+      "text": "Audits de boutiques Shopify · livrés en 24 h",
+      "above": "Découvrez pourquoi vos visiteurs partent",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 130
+     },
+     {
+      "text": "Nova Candle Co.",
+      "above": "58/100",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 663
+     },
+     {
+      "text": "Comment ça marche",
+      "above": "Du lien de votre boutique à une liste de",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 1319
+     },
+     {
+      "text": "Ce que nous vérifions",
+      "above": "Cinq domaines, 100 points.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 1978
+     },
+     {
+      "text": "Tarifs",
+      "above": "Paiement unique. Sans abonnement.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 2405
+     },
+     {
+      "text": "Note express gratuite",
+      "above": "Envoyez-nous le lien de votre boutique.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 3731
+     },
+     {
+      "text": "Questions fréquentes",
+      "above": "Avant d’envoyer votre lien.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 4095
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f4f7",
+     "bodyBgHsl": {
+      "h": 225,
+      "s": 0.2,
+      "l": 0.96
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 638,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#5b6170",
+       "share": 0.67
+      },
+      {
+       "color": "#14171f",
+       "share": 0.3
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.02
+      },
+      {
+       "color": "#d6453d",
+       "share": 0.01
+      },
+      {
+       "color": "#2f45ff",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#2f45ff",
+      "hsl": {
+       "h": 234,
+       "s": 1,
+       "l": 0.59
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": [
+      {
+       "text": "À corriger en premier",
+       "ratio": 4,
+       "need": 4.5,
+       "size": 12,
+       "fg": "#d6453d",
+       "bg": "#f3f4f7"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 10,
+     "inHero": 6,
+     "radius": 10,
+     "height": 46,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Testez votre score Google et IA",
+      "Tarifs",
+      "EN",
+      "Calculer mon score Google et IA",
+      "Obtenir ma note gratuite"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 1,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "aside.sheet → rgba(20, 23, 31, 0.35) 0px 20px 50px -30px"
+     ],
+     "gradients": 1,
+     "scrims": 0,
+     "gradientSamples": [
+      "mark → linear-gradient(rgba(0, 0, 0, 0) 58%, rgb(255, 225, 77) 58%)"
+     ],
+     "gradientText": 0,
+     "hairlines": 15,
+     "hairlineSamples": [
+      "div.row 670px",
+      "div.row 670px",
+      "div.row 670px",
+      "div.row 670px",
+      "div.row 670px"
+     ],
+     "outlinedBoxes": 3,
+     "dashed": 1,
+     "blurred": 0,
+     "roundedBoxes": 5,
+     "boxRadius": 16,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 3,
+     "fixed": false,
+     "height": 90,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 4613,
+    "margins": {
+     "left": 24,
+     "right": 38
+    },
+    "sections": [
+     {
+      "sel": "header.hero",
+      "tag": "header",
+      "top": 98,
+      "height": 1156,
+      "words": 142,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Découvrez pourquoi vos visiteurs",
+       "size": 46,
+       "tag": "h1"
+      },
+      "left": 24,
+      "right": 38,
+      "textLeft": 24,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section",
+      "tag": "section",
+      "top": 1254,
+      "height": 659,
+      "words": 101,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Du lien de votre boutique à une liste de correctio",
+       "size": 31,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 27,
+      "textLeft": 24,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section",
+      "tag": "section",
+      "top": 1913,
+      "height": 427,
+      "words": 28,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "22",
+       "size": 34,
+       "tag": "b"
+      },
+      "left": 24,
+      "right": 264,
+      "textLeft": 24,
+      "textRight": 264,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#pricing",
+      "tag": "section",
+      "top": 2340,
+      "height": 1326,
+      "words": 124,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Gratuit",
+       "size": 44,
+       "tag": "div"
+      },
+      "left": 24,
+      "right": 44,
+      "textLeft": 24,
+      "textRight": 44,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#free",
+      "tag": "section",
+      "top": 3666,
+      "height": 365,
+      "words": 34,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Envoyez-nous le lien de votre boutique.",
+       "size": 31,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 183,
+      "textLeft": 24,
+      "textRight": 183,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section",
+      "tag": "section",
+      "top": 4030,
+      "height": 449,
+      "words": 108,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Avant d’envoyer votre lien.",
+       "size": 31,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 40,
+      "textLeft": 24,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 4479,
+      "height": 126,
+      "words": 16,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 24,
+      "right": 29,
+      "textLeft": 24,
+      "textRight": 29,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Découvrez pourquoi vos visiteurs partent sans acheter.",
+      "size": 46,
+      "top": 156,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 24,
+      "n": 14
+     },
+     {
+      "x": 51,
+      "n": 3
+     },
+     {
+      "x": 223,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 18,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    0.53,
+    0.58,
+    0.41,
+    0.54,
+    0.74,
+    0.36,
+    0.34
+   ],
+   "motion": {
+    "elements": 5,
+    "css": 5,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 410,
+     "h": 888
+    },
+    "page": {
+     "height": 5397,
+     "screens": 6.1,
+     "words": 486,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Découvrez pourquoi vos visiteurs partent sans acheter.",
+     "words": 7,
+     "chars": 54,
+     "lines": 4,
+     "size": 40,
+     "vw": 9.8,
+     "font": "Bricolage Grotesque",
+     "weight": 800,
+     "tracking": -0.03,
+     "leading": 1.08,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.83,
+     "top": 230,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Découvrez pourquoi vos visiteurs partent sans acheter.",
+     "words": 7,
+     "lines": 4,
+     "size": 40,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "StoreScore",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.4,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.29,
+      "top": 73,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Découvrez pourquoi vos visiteurs partent sans acheter.",
+      "words": 7,
+      "chars": 54,
+      "lines": 4,
+      "size": 40,
+      "vw": 9.8,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 230,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "58/100",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 64,
+      "vw": 15.6,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": -0.04,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.71,
+      "top": 971,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Du lien de votre boutique à une liste de corrections classées, en une journée.",
+      "words": 14,
+      "chars": 78,
+      "lines": 4,
+      "size": 30,
+      "vw": 7.3,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 1619,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Envoyez le lien de votre boutique",
+      "words": 6,
+      "chars": 33,
+      "lines": 2,
+      "size": 22,
+      "vw": 5.4,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 1805,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Nous notons 40 points",
+      "words": 4,
+      "chars": 21,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.4,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 1989,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Vous recevez le rapport",
+      "words": 4,
+      "chars": 23,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.4,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 2175,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Cinq domaines, 100 points.",
+      "words": 4,
+      "chars": 26,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.3,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 2435,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "22",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 34,
+      "vw": 8.3,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.4,
+      "top": 2531,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "25",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 34,
+      "vw": 8.3,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.4,
+      "top": 2531,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "20",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 34,
+      "vw": 8.3,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.4,
+      "top": 2633,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "18",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 34,
+      "vw": 8.3,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.4,
+      "top": 2633,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "15",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 34,
+      "vw": 8.3,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.4,
+      "top": 2708,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "Paiement unique. Sans abonnement.",
+      "words": 4,
+      "chars": 33,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.3,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 2919,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Note express",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.4,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.7,
+      "top": 3043,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Gratuit",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 44,
+      "vw": 10.7,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.7,
+      "top": 3080,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Audit complet",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.4,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.7,
+      "top": 3357,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "49 € paiement unique",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 44,
+      "vw": 10.7,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.7,
+      "top": 3395,
+      "mixedFonts": [
+       "Bricolage Grotesque",
+       "Instrument Sans"
+      ],
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Audit + réécriture",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.4,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.7,
+      "top": 3724,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "119 € paiement unique",
+      "words": 4,
+      "chars": 21,
+      "lines": 1,
+      "size": 44,
+      "vw": 10.7,
+      "font": "Bricolage Grotesque",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.7,
+      "top": 3762,
+      "mixedFonts": [
+       "Bricolage Grotesque",
+       "Instrument Sans"
+      ],
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Envoyez-nous le lien de votre boutique.",
+      "words": 6,
+      "chars": 39,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.3,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 4360,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Avant d’envoyer votre lien.",
+      "words": 4,
+      "chars": 27,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.3,
+      "font": "Bricolage Grotesque",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 4805,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 22,
+     "maxLines": 4,
+     "over2Lines": 2,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 2
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Instrument Sans",
+       "share": 0.8,
+       "mono": false
+      },
+      {
+       "family": "Bricolage Grotesque",
+       "share": 0.13,
+       "mono": false
+      },
+      {
+       "family": "JetBrains Mono",
+       "share": 0.08,
+       "mono": false
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      22,
+      30,
+      34,
+      40,
+      44,
+      64
+     ],
+     "sizeCount": 15,
+     "notLoaded": [],
+     "body": {
+      "font": "Instrument Sans",
+      "size": 16,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 5.6
+     },
+     "measureChars": 49,
+     "max": {
+      "size": 64,
+      "vw": 15.6,
+      "font": "Bricolage Grotesque",
+      "text": "58"
+     },
+     "monoShare": 0.08,
+     "monoProseShare": 0.08,
+     "monoFamilies": [
+      "JetBrains Mono"
+     ],
+     "monoSamples": [
+      "Audits de boutiques Shopify · livrés en ",
+      "novacandle.myshopify.com",
+      "Exemple de rapport",
+      "14 / 22",
+      "12 / 25",
+      "13 / 20"
+     ],
+     "microLabels": 8,
+     "microLabelShare": 0.051,
+     "microSamples": [
+      "Audits de boutiques Shopify · livrés en ",
+      "Exemple de rapport",
+      "À corriger en premier",
+      "Comment ça marche",
+      "Ce que nous vérifions",
+      "Tarifs"
+     ],
+     "upperShare": 0.05,
+     "centerShare": 0,
+     "smallText": 7
+    },
+    "eyebrows": [
+     {
+      "text": "Audits de boutiques Shopify · livrés en 24 h",
+      "above": "Découvrez pourquoi vos visiteurs partent",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 192
+     },
+     {
+      "text": "Nova Candle Co.",
+      "above": "58/100",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 919
+     },
+     {
+      "text": "Comment ça marche",
+      "above": "Du lien de votre boutique à une liste de",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 1597
+     },
+     {
+      "text": "Ce que nous vérifions",
+      "above": "Cinq domaines, 100 points.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 2413
+     },
+     {
+      "text": "Tarifs",
+      "above": "Paiement unique. Sans abonnement.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 2897
+     },
+     {
+      "text": "Note express gratuite",
+      "above": "Envoyez-nous le lien de votre boutique.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 4338
+     },
+     {
+      "text": "Questions fréquentes",
+      "above": "Avant d’envoyer votre lien.",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 12,
+      "top": 4783
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f4f7",
+     "bodyBgHsl": {
+      "h": 225,
+      "s": 0.2,
+      "l": 0.96
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 894,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#5b6170",
+       "share": 0.67
+      },
+      {
+       "color": "#14171f",
+       "share": 0.3
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.02
+      },
+      {
+       "color": "#d6453d",
+       "share": 0.01
+      },
+      {
+       "color": "#2f45ff",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#2f45ff",
+      "hsl": {
+       "h": 234,
+       "s": 1,
+       "l": 0.59
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": [
+      {
+       "text": "À corriger en premier",
+       "ratio": 4,
+       "need": 4.5,
+       "size": 12,
+       "fg": "#d6453d",
+       "bg": "#f3f4f7"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 10,
+     "inHero": 6,
+     "radius": 10,
+     "height": 46,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Testez votre score Google et IA",
+      "Tarifs",
+      "EN",
+      "Calculer mon score Google et IA",
+      "Obtenir ma note gratuite"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 1,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "aside.sheet → rgba(20, 23, 31, 0.35) 0px 20px 50px -30px"
+     ],
+     "gradients": 1,
+     "scrims": 0,
+     "gradientSamples": [
+      "mark → linear-gradient(rgba(0, 0, 0, 0) 58%, rgb(255, 225, 77) 58%)"
+     ],
+     "gradientText": 0,
+     "hairlines": 15,
+     "hairlineSamples": [
+      "div.row 292px",
+      "div.row 292px",
+      "div.row 292px",
+      "div.row 292px",
+      "div.row 292px"
+     ],
+     "outlinedBoxes": 3,
+     "dashed": 1,
+     "blurred": 0,
+     "roundedBoxes": 5,
+     "boxRadius": 16,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 1532
+      },
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 3016
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 3,
+     "fixed": false,
+     "height": 152,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 410,
+     "h": 888
+    },
+    "pageH": 5397,
+    "margins": {
+     "left": 24,
+     "right": 47
+    },
+    "sections": [
+     {
+      "sel": "nav",
+      "tag": "nav",
+      "top": 8,
+      "height": 152,
+      "words": 10,
+      "media": 0,
+      "middle": 23,
+      "heading": {
+       "text": "Store",
+       "size": 22,
+       "tag": "div"
+      },
+      "left": 24,
+      "right": 103,
+      "textLeft": 24,
+      "textRight": 103,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "header.hero",
+      "tag": "header",
+      "top": 160,
+      "height": 1372,
+      "words": 142,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Découvrez pourquoi vos visiteurs",
+       "size": 40,
+       "tag": "h1"
+      },
+      "left": 24,
+      "right": 9,
+      "textLeft": 24,
+      "textRight": 9,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section",
+      "tag": "section",
+      "top": 1532,
+      "height": 816,
+      "words": 101,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Du lien de votre boutique à une liste de correctio",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 44,
+      "textLeft": 24,
+      "textRight": 44,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section",
+      "tag": "section",
+      "top": 2348,
+      "height": 484,
+      "words": 28,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "22",
+       "size": 34,
+       "tag": "b"
+      },
+      "left": 24,
+      "right": 95,
+      "textLeft": 24,
+      "textRight": 95,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#pricing",
+      "tag": "section",
+      "top": 2832,
+      "height": 1441,
+      "words": 124,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Gratuit",
+       "size": 44,
+       "tag": "div"
+      },
+      "left": 24,
+      "right": 47,
+      "textLeft": 24,
+      "textRight": 47,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#free",
+      "tag": "section",
+      "top": 4273,
+      "height": 446,
+      "words": 34,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Envoyez-nous le lien de votre boutique.",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 69,
+      "textLeft": 24,
+      "textRight": 69,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section",
+      "tag": "section",
+      "top": 4718,
+      "height": 523,
+      "words": 108,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Avant d’envoyer votre lien.",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 49,
+      "textLeft": 24,
+      "textRight": 49,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 5241,
+      "height": 148,
+      "words": 16,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 24,
+      "right": 54,
+      "textLeft": 24,
+      "textRight": 54,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Découvrez pourquoi vos visiteurs partent sans acheter.",
+      "size": 40,
+      "top": 230,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [
+     {
+      "text": "Exemple de rapport",
+      "side": "right",
+      "px": 9
+     }
+    ],
+    "edges": [
+     {
+      "x": 24,
+      "n": 15
+     },
+     {
+      "x": 51,
+      "n": 3
+     }
+    ],
+    "leftBlocks": 18,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 1440,
+   "message": "2 headline(s) wrap past two lines at 1440px: \"Découvrez pourquoi vos visiteurs partent sans ac\" → 4 lines (7 words, 68px); \"Du lien de votre boutique à une liste de correct\" → 3 lines (14 words, 44px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 36px or less."
+  },
+  {
+   "level": "WARN",
+   "id": "mixed-font-headline",
+   "width": 1440,
+   "message": "2 headline(s) switch typeface or to italic mid-line (the \"one italic serif word\" move).",
+   "fix": "Set the whole headline in one face. Emphasis comes from the words.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "7 eyebrow/kicker label(s) above headings: \"Audits de boutiques Shopify · livrés en 24 h\" above \"Découvrez pourquoi vos visiteurs partent\"; \"Nova Candle Co.\" above \"58/100\"; \"Comment ça marche\" above \"Du lien de votre boutique à une liste de\"; \"Ce que nous vérifions\" above \"Cinq domaines, 100 points.\"; \"Tarifs\" above \"Paiement unique. Sans abonnement.\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "mono",
+   "width": 1440,
+   "message": "Monospace type outside code: JetBrains Mono — e.g. \"Audits de boutiques Shopify · livrés en \", \"novacandle.myshopify.com\", \"Exemple de rapport\", \"14 / 22\"",
+   "fix": "Set it in the text face. Monospace is for literal code inside <pre>/<code> only.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "8 tiny uppercase letter-spaced labels (e.g. \"Audits de boutiques Shopify · livrés en \", \"Exemple de rapport\", \"À corriger en premier\", \"Comment ça marche\").",
+   "fix": "Use sentence-case text at a readable size, or delete the label.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "gradient",
+   "width": 1440,
+   "message": "1 gradient fill(s): mark → linear-gradient(rgba(0, 0, 0, 0) 58%, rgb(255, 225, 77) 58%)",
+   "fix": "Use a flat colour or a real image. The only gradient allowed by default is a neutral scrim over a photo for legibility.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "shadow",
+   "width": 1440,
+   "message": "1 box-shadow(s) on elements at rest: aside.sheet → rgba(20, 23, 31, 0.35) 0px 20px 50px -30px",
+   "fix": "Remove. Separate surfaces with a tone step or space. Shadows are for things that really float (menus, dialogs, sticky bars).",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "15 thin rule(s)/divider line(s): div.row 430px | div.row 430px | div.row 430px | div.row 430px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "3 boxes drawn with a 1px outline.",
+   "fix": "Define a surface by its fill (one tone step from the page) or leave the content unboxed.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "dashed",
+   "width": 1440,
+   "message": "1 dashed/dotted border(s).",
+   "fix": "Remove unless it is a real drop zone.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "card-rows",
+   "width": 1440,
+   "message": "2 rows of identical boxed cards.",
+   "fix": "Vary the composition; not every section is a card grid.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Low-contrast text: \"À corriger en premier\" 4:1 needs 4.5:1",
+   "fix": "Darken or lighten the text colour.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "font-count",
+   "width": 1440,
+   "message": "3 typefaces in use (Instrument Sans, Bricolage Grotesque, JetBrains Mono).",
+   "fix": "Two at most.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "14 different font sizes (11, 12, 13, 14, 15, 16, 18, 19, 20, 22, 34, 44, 64, 68).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "grey-body",
+   "width": 1440,
+   "message": "The running text is a soft grey on its ground (5.6:1).",
+   "fix": "Set body copy in the full ink (7:1 or more). Keep the muted ink for secondary notes; pages read thin and unfinished when everything is grey.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 0 picture(s) on the page (0 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "measure",
+   "width": 1440,
+   "message": "Longest paragraph runs about 154 characters per line.",
+   "fix": "Cap paragraphs at 45–75 characters (max-width: 60ch).",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "small-text",
+   "width": 1440,
+   "message": "7 text blocks under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "off-centre",
+   "width": 1440,
+   "message": "The margins differ: 180px on the left, 205px on the right, at 1440px.",
+   "fix": "Put the navigation and the content on one pair of margins; check for padding on one side only, a scrollbar gutter, or a header on another inset than the page."
+  },
+  {
+   "level": "WARN",
+   "id": "lopsided",
+   "width": 1440,
+   "message": "A section keeps its content on one side and leaves 699px of the width empty: \"Envoyez-nous le lien de votre boutique.\".",
+   "fix": "Fill the other side with what the section has (its picture, a second column, the figure), or defend the void in one sentence."
+  },
+  {
+   "level": "FAIL",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Only 5 element(s) moved while the page loaded and scrolled.",
+   "fix": "Build the motion layer (SKILL.md step 9, references/motion.md): the signature move, an entrance for the parts of every section, feedback on every control, and one moving picture. Transform and opacity only, with a reduced-motion fallback."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 768,
+   "message": "1 headline(s) wrap past two lines at 768px: \"Du lien de votre boutique à une liste de correct\" → 3 lines (14 words, 30.7px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 32px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 390,
+   "message": "2 headline(s) wrap past two lines at 390px: \"Découvrez pourquoi vos visiteurs partent sans ac\" → 4 lines (7 words, 40px); \"Du lien de votre boutique à une liste de correct\" → 4 lines (14 words, 30px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "off-centre",
+   "width": 390,
+   "message": "The page sits off-centre: its content comes to 24px from the left edge but only to 47px from the right, at 390px.",
+   "fix": "Give the page one pair of equal margins. Check the wrapper for a max-width without margin-inline: auto, a grid with an empty last column, or padding on one side only. If one side is meant to hold air, it must still be closed by something that reaches the margin (a picture, the navigation's last item, a figure)."
+  },
+  {
+   "level": "FAIL",
+   "id": "edge-text",
+   "width": 390,
+   "message": "1 text block(s) sit within 12px of the screen edge: \"Exemple de rapport\" (9px from the right)",
+   "fix": "Keep text inside the page margin (16–20px). Only display type deliberately bled past the edge may touch it."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/home/claude/storescore-audit.github.io/.taste-skill/before/desktop-fold.jpg",
+   "pages": [
+    "/home/claude/storescore-audit.github.io/.taste-skill/before/desktop-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/home/claude/storescore-audit.github.io/.taste-skill/before/tablet-fold.jpg",
+   "pages": [
+    "/home/claude/storescore-audit.github.io/.taste-skill/before/tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/home/claude/storescore-audit.github.io/.taste-skill/before/mobile-fold.jpg",
+   "pages": [
+    "/home/claude/storescore-audit.github.io/.taste-skill/before/mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

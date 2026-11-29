@@ -1,0 +1,2879 @@
+{
+ "url": "index.html",
+ "at": "2026-11-28T14:26:06.928Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    0.37,
+    0.94,
+    1,
+    1,
+    0.42,
+    0.93,
+    0.37,
+    1,
+    1
+   ],
+   "motion": {
+    "elements": 21,
+    "css": 5,
+    "transitions": 16,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 7575,
+     "screens": 8.4,
+     "words": 795,
+     "img": 3,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 1,
+     "uiAbuse": false,
+     "realPictures": 21,
+     "videoCount": 0,
+     "uiPictures": 1,
+     "pictureSamples": [
+      "cordonnier-mains.jpg",
+      "couture-mains-machine.jpg",
+      "creme-pot-mains-peignoir.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Qu'est-ce qui vous cache sur Google ?",
+     "words": 7,
+     "chars": 37,
+     "lines": 2,
+     "size": 106.6,
+     "vw": 7.4,
+     "font": "Boska",
+     "weight": 400,
+     "tracking": -0.03,
+     "leading": 0.92,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "right",
+     "widthRatio": 0.61,
+     "top": 171,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Qu'est-ce qui vous cache sur Google ?",
+     "words": 7,
+     "lines": 2,
+     "size": 106.6,
+     "font": "Boska"
+    },
+    "headings": [
+     {
+      "text": "Qu'est-ce qui vous cache sur Google ?",
+      "words": 7,
+      "chars": 37,
+      "lines": 2,
+      "size": 106.6,
+      "vw": 7.4,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.61,
+      "top": 171,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Collez l'adresse de votre boutique",
+      "words": 5,
+      "chars": 34,
+      "lines": 1,
+      "size": 31.7,
+      "vw": 2.2,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.48,
+      "top": 493,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "79 %",
+      "words": 2,
+      "chars": 4,
+      "lines": 1,
+      "size": 34,
+      "vw": 2.4,
+      "font": "Boska",
+      "weight": 500,
+      "tracking": 0.003,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.1,
+      "top": 714,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "Le constat",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 37.4,
+      "vw": 2.6,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 928,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Le même site, vu par Google",
+      "words": 6,
+      "chars": 27,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 2009,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "D'abord, vous testez votre site.",
+      "words": 5,
+      "chars": 32,
+      "lines": 1,
+      "size": 66.2,
+      "vw": 4.6,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 2659,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Puis on en parle quinze minutes.",
+      "words": 6,
+      "chars": 32,
+      "lines": 1,
+      "size": 66.2,
+      "vw": 4.6,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.79,
+      "top": 2850,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Ensuite, on corrige ensemble.",
+      "words": 4,
+      "chars": 29,
+      "lines": 1,
+      "size": 66.2,
+      "vw": 4.6,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.63,
+      "top": 3041,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Et l'on vous trouve enfin.",
+      "words": 5,
+      "chars": 26,
+      "lines": 1,
+      "size": 66.2,
+      "vw": 4.6,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.47,
+      "top": 3261,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Ce que je contrôle",
+      "words": 4,
+      "chars": 18,
+      "lines": 1,
+      "size": 31.7,
+      "vw": 2.2,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.22,
+      "top": 3742,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Score 37 € une fois",
+      "words": 5,
+      "chars": 19,
+      "lines": 2,
+      "size": 34.6,
+      "vw": 2.4,
+      "font": "Boska",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.18,
+      "top": 4657,
+      "tag": "th",
+      "kind": "heading"
+     },
+     {
+      "text": "Audit 49 € une fois",
+      "words": 5,
+      "chars": 19,
+      "lines": 2,
+      "size": 34.6,
+      "vw": 2.4,
+      "font": "Boska",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.18,
+      "top": 4657,
+      "tag": "th",
+      "kind": "heading"
+     },
+     {
+      "text": "Réécriture 119 € une fois",
+      "words": 5,
+      "chars": 25,
+      "lines": 2,
+      "size": 34.6,
+      "vw": 2.4,
+      "font": "Boska",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.16,
+      "top": 4657,
+      "tag": "th",
+      "kind": "heading"
+     },
+     {
+      "text": "Sur-mesure Sur devis",
+      "words": 3,
+      "chars": 20,
+      "lines": 2,
+      "size": 34.6,
+      "vw": 2.4,
+      "font": "Boska",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.15,
+      "top": 4657,
+      "tag": "th",
+      "kind": "heading"
+     },
+     {
+      "text": "Tarifs clairs",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 31.7,
+      "vw": 2.2,
+      "font": "Boska",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.28,
+      "top": 4657,
+      "tag": "th",
+      "kind": "heading"
+     },
+     {
+      "text": "Vos questions",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 31.7,
+      "vw": 2.2,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.22,
+      "top": 5488,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Qu'on vous trouve, enfin.",
+      "words": 4,
+      "chars": 25,
+      "lines": 1,
+      "size": 136.8,
+      "vw": 9.5,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 6337,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "StoreScore",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 266.4,
+      "vw": 18.5,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 7263,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 18,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Boska",
+       "share": 0.9,
+       "mono": false
+      },
+      {
+       "family": "Arial",
+       "share": 0.1,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      26,
+      32,
+      34,
+      35,
+      37,
+      64,
+      66,
+      107,
+      137,
+      266
+     ],
+     "sizeCount": 18,
+     "notLoaded": [],
+     "body": {
+      "font": "Boska",
+      "size": 19,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0.005,
+      "contrast": 10.5
+     },
+     "measureChars": 38,
+     "max": {
+      "size": 266.4,
+      "vw": 18.5,
+      "font": "Boska",
+      "text": "StoreScore"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#1423b8",
+     "bodyBgHsl": {
+      "h": 235,
+      "s": 0.8,
+      "l": 0.4
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#000000",
+       "top": 900,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0
+       }
+      },
+      {
+       "color": "#1220a6",
+       "top": 4513,
+       "hsl": {
+        "h": 234,
+        "s": 0.8,
+        "l": 0.36
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 6197,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#ffffff",
+       "share": 0.57
+      },
+      {
+       "color": "#c9cff5",
+       "share": 0.13
+      },
+      {
+       "color": "#000000",
+       "share": 0.09
+      },
+      {
+       "color": "#4d5156",
+       "share": 0.07
+      },
+      {
+       "color": "#999999",
+       "share": 0.04
+      }
+     ],
+     "button": {
+      "bg": "#000000",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 0
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 1,
+     "radius": 0,
+     "height": 56,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Commencer le diagnostic"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 21,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 912
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 6,
+     "fixed": false,
+     "height": 900,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 7575,
+    "margins": {
+     "left": 37,
+     "right": 65
+    },
+    "sections": [
+     {
+      "sel": "header.hero",
+      "tag": "header",
+      "top": 0,
+      "height": 900,
+      "words": 84,
+      "media": 0,
+      "middle": 181,
+      "heading": {
+       "text": "Qu'est-ce qui vous",
+       "size": 107,
+       "tag": "h1"
+      },
+      "left": 37,
+      "right": 158,
+      "textLeft": 37,
+      "textRight": 158,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.mosaic",
+      "tag": "section",
+      "top": 900,
+      "height": 965,
+      "words": 53,
+      "media": 0,
+      "middle": 285,
+      "heading": {
+       "text": "Le constat",
+       "size": 37,
+       "tag": "h2"
+      },
+      "left": 28,
+      "right": 55,
+      "textLeft": 28,
+      "textRight": 55,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#avant-apres.serp",
+      "tag": "section",
+      "top": 1865,
+      "height": 621,
+      "words": 131,
+      "media": 0,
+      "middle": 264,
+      "heading": {
+       "text": "Le même site, vu par Google",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 73,
+      "textLeft": 37,
+      "textRight": 73,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#methode.steps",
+      "tag": "section",
+      "top": 2486,
+      "height": 1112,
+      "words": 78,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "D'abord, vous testez votre site.",
+       "size": 66,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 74,
+      "textLeft": 37,
+      "textRight": 74,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.list",
+      "tag": "section",
+      "top": 3598,
+      "height": 916,
+      "words": 88,
+      "media": 3,
+      "middle": 8,
+      "heading": {
+       "text": "Ce que je contrôle",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 65,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#tarifs.price",
+      "tag": "section",
+      "top": 4513,
+      "height": 831,
+      "words": 96,
+      "media": 0,
+      "middle": 253,
+      "heading": {
+       "text": "Score",
+       "size": 35,
+       "tag": "th"
+      },
+      "left": 53,
+      "right": 69,
+      "textLeft": 53,
+      "textRight": 69,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#questions.faq",
+      "tag": "section",
+      "top": 5344,
+      "height": 853,
+      "words": 206,
+      "media": 0,
+      "middle": 297,
+      "heading": {
+       "text": "Vos questions",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 124,
+      "textLeft": 37,
+      "textRight": 124,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.cta",
+      "tag": "section",
+      "top": 6197,
+      "height": 478,
+      "words": 23,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Qu'on vous trouve, enfin.",
+       "size": 137,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 65,
+      "textLeft": 37,
+      "textRight": 65,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 6675,
+      "height": 900,
+      "words": 48,
+      "media": 0,
+      "middle": 17,
+      "heading": null,
+      "left": 27,
+      "right": 128,
+      "textLeft": 27,
+      "textRight": 128,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 2340,
+      "height": 312
+     },
+     {
+      "top": 3424,
+      "height": 316
+     },
+     {
+      "top": 4368,
+      "height": 308
+     },
+     {
+      "top": 5164,
+      "height": 320
+     },
+     {
+      "top": 6816,
+      "height": 404
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Qu'est-ce qui vous cache sur Google ?",
+      "size": 107,
+      "top": 171,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 28,
+      "n": 10
+     },
+     {
+      "x": 500,
+      "n": 6
+     },
+     {
+      "x": 980,
+      "n": 5
+     },
+     {
+      "x": 269,
+      "n": 2
+     },
+     {
+      "x": 526,
+      "n": 2
+     },
+     {
+      "x": 562,
+      "n": 2
+     },
+     {
+      "x": 732,
+      "n": 2
+     },
+     {
+      "x": 55,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 30,
+    "bodySize": 19,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.17,
+    "voidBox": {
+     "x": 240,
+     "y": 720,
+     "w": 1200,
+     "h": 180
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 11,
+   "filled": [
+    0.63,
+    0.93,
+    1,
+    1,
+    0.56,
+    0.88,
+    0.84,
+    1,
+    0.49,
+    0.59,
+    1
+   ],
+   "motion": {
+    "elements": 21,
+    "css": 5,
+    "transitions": 16,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 10830,
+     "screens": 10.6,
+     "words": 765,
+     "img": 3,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 1,
+     "uiAbuse": false,
+     "realPictures": 11,
+     "videoCount": 0,
+     "uiPictures": 1,
+     "pictureSamples": [
+      "cordonnier-mains.jpg",
+      "couture-mains-machine.jpg",
+      "creme-pot-mains-peignoir.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Qu'est-ce qui vous cache sur Google ?",
+     "words": 7,
+     "chars": 37,
+     "lines": 2,
+     "size": 81.4,
+     "vw": 10.6,
+     "font": "Boska",
+     "weight": 400,
+     "tracking": -0.03,
+     "leading": 0.9,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.95,
+     "top": 145,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Qu'est-ce qui vous cache sur Google ?",
+     "words": 7,
+     "lines": 2,
+     "size": 81.4,
+     "font": "Boska"
+    },
+    "headings": [
+     {
+      "text": "Qu'est-ce qui vous cache sur Google ?",
+      "words": 7,
+      "chars": 37,
+      "lines": 2,
+      "size": 81.4,
+      "vw": 10.6,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 145,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "79 %",
+      "words": 2,
+      "chars": 4,
+      "lines": 1,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Boska",
+      "weight": 500,
+      "tracking": 0.003,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.18,
+      "top": 786,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "Le constat",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 46.1,
+      "vw": 6,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.6,
+      "top": 1004,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Le même site, vu par Google",
+      "words": 6,
+      "chars": 27,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 2344,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "D'abord, vous testez votre site.",
+      "words": 5,
+      "chars": 32,
+      "lines": 2,
+      "size": 64.5,
+      "vw": 8.4,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 3120,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Puis on en parle quinze minutes.",
+      "words": 6,
+      "chars": 32,
+      "lines": 2,
+      "size": 64.5,
+      "vw": 8.4,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 3371,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Ensuite, on corrige ensemble.",
+      "words": 4,
+      "chars": 29,
+      "lines": 2,
+      "size": 64.5,
+      "vw": 8.4,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 3622,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Et l'on vous trouve enfin.",
+      "words": 5,
+      "chars": 26,
+      "lines": 2,
+      "size": 64.5,
+      "vw": 8.4,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.77,
+      "top": 3899,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Ce que je contrôle",
+      "words": 4,
+      "chars": 18,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 4321,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Tarifs clairs",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 6703,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Score Google et IA · 37 €",
+      "words": 7,
+      "chars": 25,
+      "lines": 2,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Boska",
+      "weight": 500,
+      "tracking": 0.001,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 6799,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Audit complet · 49 €",
+      "words": 5,
+      "chars": 20,
+      "lines": 1,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Boska",
+      "weight": 500,
+      "tracking": 0.001,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 7237,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Audit et réécriture · 119 €",
+      "words": 6,
+      "chars": 27,
+      "lines": 2,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Boska",
+      "weight": 500,
+      "tracking": 0.001,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 7605,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Accompagnement · sur devis",
+      "words": 4,
+      "chars": 26,
+      "lines": 2,
+      "size": 69.1,
+      "vw": 9,
+      "font": "Boska",
+      "weight": 500,
+      "tracking": 0.001,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 8042,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Vos questions",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8546,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Qu'on vous trouve, enfin.",
+      "words": 4,
+      "chars": 25,
+      "lines": 2,
+      "size": 79.9,
+      "vw": 10.4,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 9850,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "StoreScore",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 161.3,
+      "vw": 21,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 10602,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 17,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 5,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Boska",
+       "share": 0.9,
+       "mono": false
+      },
+      {
+       "family": "Arial",
+       "share": 0.1,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      15,
+      16,
+      17,
+      18,
+      20,
+      22,
+      23,
+      26,
+      28,
+      34,
+      45,
+      46,
+      65,
+      69,
+      80,
+      81,
+      161
+     ],
+     "sizeCount": 18,
+     "notLoaded": [],
+     "body": {
+      "font": "Boska",
+      "size": 18,
+      "leading": 1.35,
+      "weight": 400,
+      "tracking": 0.005,
+      "contrast": 10.7
+     },
+     "measureChars": 38,
+     "max": {
+      "size": 161.3,
+      "vw": 21,
+      "font": "Boska",
+      "text": "StoreScore"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#1423b8",
+     "bodyBgHsl": {
+      "h": 235,
+      "s": 0.8,
+      "l": 0.4
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 406,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#000000",
+       "top": 976,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0
+       }
+      },
+      {
+       "color": "#1220a6",
+       "top": 6603,
+       "hsl": {
+        "h": 234,
+        "s": 0.8,
+        "l": 0.36
+       }
+      },
+      {
+       "color": "#1a2ac2",
+       "top": 6775,
+       "hsl": {
+        "h": 234,
+        "s": 0.76,
+        "l": 0.43
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#ffffff",
+       "share": 0.56
+      },
+      {
+       "color": "#c9cff5",
+       "share": 0.14
+      },
+      {
+       "color": "#000000",
+       "share": 0.07
+      },
+      {
+       "color": "#4d5156",
+       "share": 0.07
+      },
+      {
+       "color": "#999999",
+       "share": 0.04
+      }
+     ],
+     "button": {
+      "bg": "#000000",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 0
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 1,
+     "radius": 0,
+     "height": 56,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Commencer le diagnostic"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 11,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 6,
+     "fixed": false,
+     "height": 976,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 10830,
+    "margins": {
+     "left": 20,
+     "right": 35
+    },
+    "sections": [
+     {
+      "sel": "header.hero",
+      "tag": "header",
+      "top": 0,
+      "height": 976,
+      "words": 84,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Qu'est-ce qui vous",
+       "size": 81,
+       "tag": "h1"
+      },
+      "left": 20,
+      "right": 43,
+      "textLeft": 20,
+      "textRight": 61,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.mosaic",
+      "tag": "section",
+      "top": 976,
+      "height": 1268,
+      "words": 35,
+      "media": 0,
+      "middle": 69,
+      "heading": {
+       "text": "Le constat",
+       "size": 46,
+       "tag": "h2"
+      },
+      "left": 28,
+      "right": 35,
+      "textLeft": 28,
+      "textRight": 35,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#avant-apres.serp",
+      "tag": "section",
+      "top": 2244,
+      "height": 776,
+      "words": 131,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Le même site, vu par Google",
+       "size": 45,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 56,
+      "textLeft": 20,
+      "textRight": 56,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#methode.steps",
+      "tag": "section",
+      "top": 3020,
+      "height": 1201,
+      "words": 78,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "D'abord, vous testez votre site.",
+       "size": 65,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 130,
+      "textLeft": 20,
+      "textRight": 130,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.list",
+      "tag": "section",
+      "top": 4221,
+      "height": 2382,
+      "words": 88,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "Ce que je contrôle",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 203,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#tarifs.price",
+      "tag": "section",
+      "top": 6603,
+      "height": 1843,
+      "words": 83,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Score Google et IA · 37 €",
+       "size": 69,
+       "tag": "p"
+      },
+      "left": 20,
+      "right": 61,
+      "textLeft": 20,
+      "textRight": 61,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#questions.faq",
+      "tag": "section",
+      "top": 8446,
+      "height": 1324,
+      "words": 206,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Vos questions",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 431,
+      "textLeft": 20,
+      "textRight": 431,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.cta",
+      "tag": "section",
+      "top": 9770,
+      "height": 452,
+      "words": 23,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Qu'on vous trouve, enfin.",
+       "size": 80,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 285,
+      "textLeft": 20,
+      "textRight": 285,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 10222,
+      "height": 608,
+      "words": 48,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "StoreScore",
+       "size": 161,
+       "tag": "div"
+      },
+      "left": 14,
+      "right": 127,
+      "textLeft": 14,
+      "textRight": 127,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 1544,
+      "height": 460
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Qu'est-ce qui vous cache sur Google ?",
+      "size": 81,
+      "top": 145,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 22
+     },
+     {
+      "x": 43,
+      "n": 2
+     },
+     {
+      "x": 66,
+      "n": 2
+     },
+     {
+      "x": 112,
+      "n": 2
+     },
+     {
+      "x": 158,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 30,
+    "bodySize": 18,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 11,
+   "filled": [
+    0.69,
+    0.84,
+    1,
+    1,
+    0.59,
+    0.85,
+    1,
+    0.76,
+    0.49,
+    0.78,
+    1
+   ],
+   "motion": {
+    "elements": 21,
+    "css": 5,
+    "transitions": 16,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 8786,
+     "screens": 10.4,
+     "words": 765,
+     "img": 3,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 1,
+     "uiAbuse": false,
+     "realPictures": 3,
+     "videoCount": 0,
+     "uiPictures": 1,
+     "pictureSamples": [
+      "cordonnier-mains.jpg",
+      "couture-mains-machine.jpg",
+      "creme-pot-mains-peignoir.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Qu'est-ce qui vous cache sur Google ?",
+     "words": 7,
+     "chars": 37,
+     "lines": 2,
+     "size": 41.3,
+     "vw": 10.6,
+     "font": "Boska",
+     "weight": 400,
+     "tracking": -0.03,
+     "leading": 0.9,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 203,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Qu'est-ce qui vous cache sur Google ?",
+     "words": 7,
+     "lines": 2,
+     "size": 41.3,
+     "font": "Boska"
+    },
+    "headings": [
+     {
+      "text": "Qu'est-ce qui vous cache sur Google ?",
+      "words": 7,
+      "chars": 37,
+      "lines": 2,
+      "size": 41.3,
+      "vw": 10.6,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 203,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Collez l'adresse de votre boutique",
+      "words": 5,
+      "chars": 34,
+      "lines": 1,
+      "size": 22.4,
+      "vw": 5.7,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.01,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 480,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "79 %",
+      "words": 2,
+      "chars": 4,
+      "lines": 1,
+      "size": 34,
+      "vw": 8.7,
+      "font": "Boska",
+      "weight": 500,
+      "tracking": 0.003,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.34,
+      "top": 816,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "Le constat",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 23.4,
+      "vw": 6,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.54,
+      "top": 1031,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Le même site, vu par Google",
+      "words": 6,
+      "chars": 27,
+      "lines": 2,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1741,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "D'abord, vous testez votre site.",
+      "words": 5,
+      "chars": 32,
+      "lines": 2,
+      "size": 32.8,
+      "vw": 8.4,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2529,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Puis on en parle quinze minutes.",
+      "words": 6,
+      "chars": 32,
+      "lines": 2,
+      "size": 32.8,
+      "vw": 8.4,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.84,
+      "top": 2714,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Ensuite, on corrige ensemble.",
+      "words": 4,
+      "chars": 29,
+      "lines": 2,
+      "size": 32.8,
+      "vw": 8.4,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.78,
+      "top": 2898,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Et l'on vous trouve enfin.",
+      "words": 5,
+      "chars": 26,
+      "lines": 2,
+      "size": 32.8,
+      "vw": 8.4,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.72,
+      "top": 3109,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Ce que je contrôle",
+      "words": 4,
+      "chars": 18,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3463,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Tarifs clairs",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5018,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Score Google et IA · 37 €",
+      "words": 7,
+      "chars": 25,
+      "lines": 2,
+      "size": 35.1,
+      "vw": 9,
+      "font": "Boska",
+      "weight": 500,
+      "tracking": 0.002,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 5114,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Audit complet · 49 €",
+      "words": 5,
+      "chars": 20,
+      "lines": 1,
+      "size": 35.1,
+      "vw": 9,
+      "font": "Boska",
+      "weight": 500,
+      "tracking": 0.002,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 5483,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Audit et réécriture · 119 €",
+      "words": 6,
+      "chars": 27,
+      "lines": 2,
+      "size": 35.1,
+      "vw": 9,
+      "font": "Boska",
+      "weight": 500,
+      "tracking": 0.002,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 5818,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Accompagnement · sur devis",
+      "words": 4,
+      "chars": 26,
+      "lines": 2,
+      "size": 35.1,
+      "vw": 9,
+      "font": "Boska",
+      "weight": 500,
+      "tracking": 0.002,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 6187,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Vos questions",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 6648,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Qu'on vous trouve, enfin.",
+      "words": 4,
+      "chars": 25,
+      "lines": 2,
+      "size": 40.6,
+      "vw": 10.4,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 7907,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "StoreScore",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 81.9,
+      "vw": 21,
+      "font": "Boska",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 8622,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 18,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 5,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Boska",
+       "share": 0.9,
+       "mono": false
+      },
+      {
+       "family": "Arial",
+       "share": 0.1,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      15,
+      16,
+      17,
+      18,
+      20,
+      22,
+      23,
+      26,
+      28,
+      33,
+      34,
+      35,
+      41,
+      82
+     ],
+     "sizeCount": 15,
+     "notLoaded": [],
+     "body": {
+      "font": "Boska",
+      "size": 17,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0.005,
+      "contrast": 10.5
+     },
+     "measureChars": 38,
+     "max": {
+      "size": 81.9,
+      "vw": 21,
+      "font": "Boska",
+      "text": "StoreScore"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#1423b8",
+     "bodyBgHsl": {
+      "h": 235,
+      "s": 0.8,
+      "l": 0.4
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 436,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#000000",
+       "top": 1003,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0
+       }
+      },
+      {
+       "color": "#1220a6",
+       "top": 4918,
+       "hsl": {
+        "h": 234,
+        "s": 0.8,
+        "l": 0.36
+       }
+      },
+      {
+       "color": "#1a2ac2",
+       "top": 5090,
+       "hsl": {
+        "h": 234,
+        "s": 0.76,
+        "l": 0.43
+       }
+      },
+      {
+       "color": "#1fc27a",
+       "top": 5459,
+       "hsl": {
+        "h": 153,
+        "s": 0.72,
+        "l": 0.44
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#ffffff",
+       "share": 0.56
+      },
+      {
+       "color": "#c9cff5",
+       "share": 0.14
+      },
+      {
+       "color": "#000000",
+       "share": 0.07
+      },
+      {
+       "color": "#4d5156",
+       "share": 0.07
+      },
+      {
+       "color": "#999999",
+       "share": 0.04
+      }
+     ],
+     "button": {
+      "bg": "#000000",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 0
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 1,
+     "radius": 0,
+     "height": 56,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Commencer le diagnostic"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 3,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 5090
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 6,
+     "fixed": false,
+     "height": 1003,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 8786,
+    "margins": {
+     "left": 20,
+     "right": 25
+    },
+    "sections": [
+     {
+      "sel": "header.hero",
+      "tag": "header",
+      "top": 0,
+      "height": 1003,
+      "words": 84,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Qu'est-ce qui vous",
+       "size": 41,
+       "tag": "h1"
+      },
+      "left": 20,
+      "right": 25,
+      "textLeft": 20,
+      "textRight": 25,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.mosaic",
+      "tag": "section",
+      "top": 1003,
+      "height": 638,
+      "words": 35,
+      "media": 0,
+      "middle": 43,
+      "heading": {
+       "text": "Le constat",
+       "size": 23,
+       "tag": "h2"
+      },
+      "left": 28,
+      "right": 30,
+      "textLeft": 28,
+      "textRight": 30,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#avant-apres.serp",
+      "tag": "section",
+      "top": 1641,
+      "height": 788,
+      "words": 131,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Le même site, vu par Google",
+       "size": 33,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 45,
+      "textLeft": 20,
+      "textRight": 45,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#methode.steps",
+      "tag": "section",
+      "top": 2429,
+      "height": 933,
+      "words": 78,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "D'abord, vous testez votre site.",
+       "size": 33,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 25,
+      "textLeft": 20,
+      "textRight": 25,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.list",
+      "tag": "section",
+      "top": 3363,
+      "height": 1555,
+      "words": 88,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "Ce que je contrôle",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 28,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#tarifs.price",
+      "tag": "section",
+      "top": 4918,
+      "height": 1630,
+      "words": 83,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Score Google et IA · 37 €",
+       "size": 35,
+       "tag": "p"
+      },
+      "left": 20,
+      "right": 56,
+      "textLeft": 20,
+      "textRight": 56,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#questions.faq",
+      "tag": "section",
+      "top": 6548,
+      "height": 1279,
+      "words": 206,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Vos questions",
+       "size": 28,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 69,
+      "textLeft": 20,
+      "textRight": 69,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.cta",
+      "tag": "section",
+      "top": 7827,
+      "height": 411,
+      "words": 23,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Qu'on vous trouve, enfin.",
+       "size": 41,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 65,
+      "textLeft": 20,
+      "textRight": 65,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 8238,
+      "height": 548,
+      "words": 48,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "StoreScore",
+       "size": 82,
+       "tag": "div"
+      },
+      "left": 17,
+      "right": 49,
+      "textLeft": 17,
+      "textRight": 49,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Qu'est-ce qui vous cache sur Google ?",
+      "size": 41,
+      "top": 203,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 22
+     },
+     {
+      "x": 40,
+      "n": 4
+     },
+     {
+      "x": 67,
+      "n": 2
+     },
+     {
+      "x": 90,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 30,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "18 different font sizes (13, 14, 15, 16, 17, 18, 19, 20, 26, 32, 34, 35, 37, 64, 66, 107, 137, 266).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "off-centre",
+   "width": 1440,
+   "message": "The margins differ: 37px on the left, 65px on the right, at 1440px.",
+   "fix": "Put the navigation and the content on one pair of margins; check for padding on one side only, a scrollbar gutter, or a header on another inset than the page."
+  },
+  {
+   "level": "WARN",
+   "id": "blank-gap",
+   "width": 1440,
+   "message": "A 404px stretch at 6816px holds nothing.",
+   "fix": "Check that it is a deliberate rest (once per page at most); otherwise close it to the normal section gap.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "lopsided",
+   "width": 768,
+   "message": "A section keeps its content on one side and leaves 431px of the width empty: \"Vos questions\".",
+   "fix": "Fill the other side with what the section has (its picture, a second column, the figure), or defend the void in one sentence."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/home/claude/storescore-audit.github.io/.taste-skill/v2/desktop-fold.jpg",
+   "pages": [
+    "/home/claude/storescore-audit.github.io/.taste-skill/v2/desktop-page-01.jpg",
+    "/home/claude/storescore-audit.github.io/.taste-skill/v2/desktop-page-02.jpg",
+    "/home/claude/storescore-audit.github.io/.taste-skill/v2/desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/home/claude/storescore-audit.github.io/.taste-skill/v2/tablet-fold.jpg",
+   "pages": [
+    "/home/claude/storescore-audit.github.io/.taste-skill/v2/tablet-page-01.jpg",
+    "/home/claude/storescore-audit.github.io/.taste-skill/v2/tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/home/claude/storescore-audit.github.io/.taste-skill/v2/mobile-fold.jpg",
+   "pages": [
+    "/home/claude/storescore-audit.github.io/.taste-skill/v2/mobile-page-01.jpg",
+    "/home/claude/storescore-audit.github.io/.taste-skill/v2/mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
