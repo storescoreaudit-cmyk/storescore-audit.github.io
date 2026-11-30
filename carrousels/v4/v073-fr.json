@@ -1,0 +1,31 @@
+{
+ "lang": "fr",
+ "accent": "#2fe38a",
+ "accent_fg": "#05140b",
+ "slides": [
+  {"type":"photo","theme":"dark","tag":"🛍️ Boutique en ligne","photo":"photos/lib/boutique-portants-lampes.jpg","pos":"45% 50%","fh":90,
+   "title":"Ta boutique\nest belle.\n*Pourquoi personne\nne la trouve ?*","ty":380,"fs":92,"lh":1.04,
+   "sub":"Référencement boutique en ligne :\n4 vraies causes, et comment je t'aide 👇"},
+  {"type":"photo","theme":"dark","tag":"01 · Le titre Google","photo":"photos/lib/telephone-google-main.jpg","pos":"55% 40%","fh":86,
+   "huge":"« Accueil »","hb":700,"hs":170,"title":"Google lit ton titre.\n*Il ne dit pas ce que\ntu vends.*","ty":410,"fs":62,"lh":1.08,
+   "sub":"Pour être trouvé sur Google, le titre de\nta page doit contenir ton produit + ta\nville ou ton style. Pas « Accueil » ni\njuste le nom de ta marque."},
+  {"type":"photo","theme":"dark","tag":"02 · Les fiches produits","photo":"photos/lib/etiquettes-papier-quatre.jpg","pos":"50% 30%","fh":88,
+   "huge":"3 lignes","hb":700,"hs":200,"title":"Une photo, un prix…\n*et le client repart.*","ty":410,"fs":62,"lh":1.08,
+   "sub":"Taille, matière, délai, entretien :\nsi la fiche ne répond pas, il ne\ndemande pas. Il ferme l'onglet.\nEt Google n'a rien à lire non plus."},
+  {"type":"photo","theme":"dark","tag":"03 · Les avis","photo":"photos/lib/colis-remise-mains.jpg","pos":"50% 40%","fh":86,
+   "huge":"0 avis","hb":700,"hs":230,"title":"Tes clientes sont\ncontentes.\n*Personne ne le voit.*","ty":410,"fs":62,"lh":1.08,
+   "sub":"Pas d'avis visibles = pas de preuve\npour un inconnu qui hésite. Il suffit\nsouvent de les demander au bon\nmoment, après la livraison."},
+  {"type":"photo","theme":"dark","tag":"04 · ChatGPT","photo":"photos/lib/main-telephone-chatgpt-recommandations.jpg","pos":"45% 40%","fh":86,
+   "huge":"« Je ne sais pas »","hb":700,"hs":120,"title":"Tes clients demandent\nà ChatGPT.\n*Il ne te connaît pas.*","ty":410,"fs":62,"lh":1.08,
+   "sub":"L'IA recommande les boutiques\nqu'elle comprend : pages claires,\nnom cité ailleurs, fiches précises.\nSinon, elle propose tes concurrents."},
+  {"type":"photo","theme":"dark","tag":"🛠️ Ce que je fais pour toi","photo":"photos/lib/main-stylo-carnet-ligne.jpg","pos":"50% 50%","fh":92,
+   "title":"Je ne te donne pas\nun rapport. *Je te\ndonne le travail fait.*","ty":540,"fs":64,"lh":1.08,
+   "sub":"✅ J'analyse ta boutique page par page\n✅ Titres et fiches réécrits, prêts à coller\n✅ Un plan clair : quoi faire, dans quel ordre\n✅ Je reste avec toi pendant la mise en place"},
+  {"type":"photo","theme":"dark","tag":"🤝 Comment ça se passe","photo":"photos/lib/couture-mains-machine.jpg","pos":"50% 50%","fh":92,
+   "title":"Tu continues à créer.\n*On s'occupe du reste\nensemble.*","ty":540,"fs":64,"lh":1.08,
+   "sub":"1️⃣ Test gratuit de ta boutique\n2️⃣ Je te montre le plan, priorité par priorité\n3️⃣ On le met en place ensemble\n     (Shopify, Etsy, Wix, WooCommerce…)"},
+  {"type":"cta","theme":"green","tag":"🎁 Gratuit","title":"Commente\n*AUDIT*\net je regarde ta\nboutique gratuitement,\nen privé.","fs":86,"ty":190,
+   "sub":"Je t'envoie en DM ce qui l'empêche\nd'être trouvée sur Google et ChatGPT.\n\nOu teste-la seule en 2 min :\n👉 getstorescore.shop · NOEL10\n\n📤 Envoie ce post à quelqu'un\nqui a une boutique.","sy":760,"ss":40,
+   "emoji":[["💬",860,230,130,10]]}
+ ]
+}
