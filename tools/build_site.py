@@ -2,11 +2,11 @@ import json,html
 src=open('site-src.html').read()
 IMG={"t":"assets/site/telephone-google-main.jpg","c":"assets/site/cordonnier-mains.jpg","s":"assets/site/couture-mains-machine.jpg","a":"assets/site/atelier-etabli-outils.jpg"}
 FR=dict(LANG="fr",PATH="",HOME="/",FRCUR=' aria-current="page"',ENCUR="",
-TITLE="StoreScore – Visibilité Google et ChatGPT pour marques Made in France",
+TITLE="StoreScore – Plus de clientes pour votre boutique en ligne : Google, ChatGPT et ventes",
 DESC="Diagnostic offert : découvrez ce qui cache votre boutique sur Google et ChatGPT, puis recevez un mini-audit personnalisé.",
 NAVLABEL="Navigation",N1="Avant / après",N2="Méthode",N3="Tarifs",
 H1="Votre boutique est-elle invisible sur Google ?",
-LEAD="Testez votre site en 2 minutes : score sur 100, erreurs qui vous font perdre des clientes, et rapport PDF offert. Pensé pour les marques artisanales Made in France.",
+LEAD="StoreScore aide les petites marques à être trouvées sur Google et ChatGPT, puis à transformer les visites en ventes : référencement, fiches produits, stratégie commerciale. Commencez par le test gratuit, en 2 minutes.",
 STAT="des visiteurs de Marques de France offrent des cadeaux Made in France. Encore faut-il qu'ils vous trouvent.",
 BAH="Le même site, vu par Google",BAL="Faites glisser le curseur. À gauche, ce que je trouve sur la plupart des boutiques. À droite, après corrections.",
 BEFORE="Bienvenue ! Livraison offerte dès 60 €. Nous utilisons des cookies pour améliorer votre expérience. Accepter · Refuser · Panier (0)",
@@ -46,11 +46,11 @@ steps=[["1. Le diagnostic","Vous voyez ce qui vous cache","En deux minutes, votr
 ["2. La visio","On en parle quinze minutes","Je vous montre à l'écran, sur votre propre boutique, ce qu'il faut corriger en premier. Vous repartez avec un plan clair.",IMG["c"],"Mains d'un artisan au travail sur du cuir"],
 ["3. Les corrections","On corrige, Google vous trouve","Titres, fiches, avis, Google Shopping, canaux IA de Shopify. Rien n'est publié sans votre accord, et vous suivez vos progrès chaque mois.",IMG["s"],"Mains guidant un tissu sous une machine à coudre"]])
 EN=dict(LANG="en",PATH="en.html",HOME="/en.html",FRCUR="",ENCUR=' aria-current="page"',
-TITLE="StoreScore – Get found on Google and ChatGPT",
+TITLE="StoreScore – More customers for your online store: Google, ChatGPT and sales",
 DESC="Free diagnosis: find out what hides your online store on Google and ChatGPT, then get a personal mini-audit.",
 NAVLABEL="Navigation",N1="Before / after",N2="How it works",N3="Pricing",
 H1="Is your store invisible on Google?",
-LEAD="Test your site in 2 minutes: score out of 100, the mistakes costing you customers, and a free PDF report. Built for independent craft brands.",
+LEAD="StoreScore helps small brands get found on Google and ChatGPT, then turn visits into sales: SEO, product pages, sales strategy. Start with the free 2-minute test.",
 STAT="of visitors to the Marques de France directory buy French-made gifts. They still need to find you.",
 BAH="The same site, seen by Google",BAL="Drag the slider. On the left, what I find on most stores. On the right, after the fixes.",
 BEFORE="Welcome! Free shipping over €60. We use cookies to improve your experience. Accept · Decline · Cart (0)",
