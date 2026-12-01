@@ -1,0 +1,31 @@
+{
+ "lang": "fr",
+ "accent": "#ffc81a",
+ "accent_fg": "#111",
+ "slides": [
+  {"type":"photo","theme":"dark","tag":"🛍️ Boutique en ligne","photo":"photos/lib/open-neon-vitrine.jpg","pos":"50% 40%","fh":90,
+   "title":"Des visites.\n*Zéro vente.*\nOn regarde\npourquoi ?","ty":380,"fs":96,"lh":1.04,
+   "sub":"Vendre plus sur Shopify ou Etsy :\nles 4 fuites qui font repartir\ntes visiteurs sans acheter 👇"},
+  {"type":"photo","theme":"dark","tag":"01 · La surprise au panier","photo":"photos/lib/colis-pile-scotch.jpg","pos":"50% 50%","fh":86,
+   "huge":"+ 6,90 €","hb":700,"hc":"#ffe27a","hs":190,"title":"Les frais de port\n*découverts à la fin.*","ty":410,"fs":64,"lh":1.08,
+   "sub":"Le client arrive au paiement,\nle total grimpe, il ferme l'onglet.\nAnnonce la livraison dès la fiche\nproduit, et le seuil de livraison offerte."},
+  {"type":"photo","theme":"dark","tag":"02 · Le téléphone","photo":"photos/lib/telephone-photo-mains-interieur.jpg","pos":"50% 45%","fh":86,
+   "huge":"3 écrans","hb":700,"hc":"#ffe27a","hs":180,"title":"Tes clients achètent\nsur téléphone.\n*Ta boutique rame.*","ty":410,"fs":62,"lh":1.08,
+   "sub":"Photos trop lourdes, bouton « Ajouter\nau panier » caché sous 3 écrans de\ntexte, menu illisible. Ouvre ta boutique\nsur ton téléphone, en 4G, comme eux."},
+  {"type":"photo","theme":"dark","tag":"03 · Les photos","photo":"photos/lib/produit-boucles-orange.jpg","pos":"50% 50%","fh":86,
+   "huge":"1 photo","hb":700,"hc":"#ffe27a","hs":200,"title":"Il ne peut pas toucher.\n*Alors montre-lui.*","ty":410,"fs":62,"lh":1.08,
+   "sub":"Une belle photo studio ne suffit pas.\nPorté, en main, à l'échelle, la matière\nde près : 4 à 6 photos répondent\naux questions avant qu'il les pose."},
+  {"type":"photo","theme":"dark","tag":"04 · La confiance","photo":"photos/lib/ciseaux-tissu.jpg","pos":"50% 50%","fh":86,
+   "huge":"« C'est qui ? »","hb":700,"hc":"#ffe27a","hs":130,"title":"Un inconnu hésite\nà payer *un inconnu.*","ty":410,"fs":64,"lh":1.08,
+   "sub":"Délai d'expédition, retours, ton visage,\nton atelier, un contact facile à trouver.\nSans ces repères visibles, il garde\nsa carte bleue dans sa poche."},
+  {"type":"photo","theme":"dark","tag":"🛠️ Ce que je fais pour toi","photo":"photos/lib/croquis-crayon.jpg","pos":"50% 50%","fh":92,
+   "title":"Je trouve tes fuites.\n*Et on les répare\nensemble.*","ty":540,"fs":64,"lh":1.08,
+   "sub":"✅ J'analyse ta boutique page par page\n✅ Titres et fiches réécrits, prêts à coller\n✅ Être trouvé sur Google et ChatGPT\n✅ Un plan clair + je t'accompagne"},
+  {"type":"photo","theme":"dark","tag":"🤝 Comment ça se passe","photo":"photos/lib/cadeau-kraft-ruban-rose.jpg","pos":"50% 50%","fh":92,
+   "title":"Tu continues à créer.\n*On s'occupe du reste\nensemble.*","ty":540,"fs":64,"lh":1.08,
+   "sub":"1️⃣ Test gratuit de ta boutique (2 min)\n2️⃣ Je te montre les priorités, une par une\n3️⃣ On les met en place ensemble\n     (Shopify, Etsy, Wix, WooCommerce…)"},
+  {"type":"cta","theme":"green","tag":"🎁 Gratuit","title":"Commente\n*AUDIT*\net je regarde ta\nboutique gratuitement,\nen privé.","fs":86,"ty":190,
+   "sub":"Je t'envoie en DM les fuites qui te\ncoûtent le plus de ventes.\n\nOu teste-la seule en 2 min :\n👉 getstorescore.shop · NOEL10\n\n📤 Envoie ce post à quelqu'un\nqui a une boutique.","sy":760,"ss":40,
+   "emoji":[["💬",860,230,130,10]]}
+ ]
+}
