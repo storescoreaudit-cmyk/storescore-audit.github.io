@@ -1,0 +1,31 @@
+{
+ "lang": "fr",
+ "accent": "#ffc81a",
+ "accent_fg": "#111",
+ "slides": [
+  {"type":"photo","theme":"dark","tag":"🧶 Etsy · Shopify","photo":"photos/lib/velos-rangees-infinies.jpg","pos":"50% 50%","fh":92,
+   "title":"Sur Etsy, tu es\n*1 boutique parmi\ndes milliers.*\nComment on\nte trouve ?","ty":360,"fs":86,"lh":1.14,
+   "sub":"Être trouvé sur Etsy, Google et ChatGPT :\nles 4 raisons pour lesquelles ta boutique\nreste invisible 👇"},
+  {"type":"photo","theme":"dark","tag":"01 · Le titre","photo":"photos/lib/lettres-manuscrites-bois.jpg","pos":"50% 40%","fh":86,
+   "huge":"« Luna »","hb":700,"hc":"#ffe27a","hs":190,"title":"Ton titre dit le nom.\n*Pas ce que tu vends.*","ty":410,"fs":64,"lh":1.08,
+   "sub":"Personne ne tape « Luna ».\nOn tape « collier lune argent 925 ».\nMets au début les mots que ton client\nécrit vraiment dans la recherche."},
+  {"type":"photo","theme":"dark","tag":"02 · Les tags","photo":"photos/lib/post-it-mur-multicolore.jpg","pos":"50% 50%","fh":86,
+   "huge":"13 tags","hb":700,"hc":"#ffe27a","hs":190,"title":"Des tags vides,\n*ou en double.*","ty":410,"fs":66,"lh":1.08,
+   "sub":"Etsy t'en donne 13 par fiche.\nUtilise-les tous, en expressions\nde 2-3 mots : matière, style, usage,\npour qui, quelle occasion."},
+  {"type":"photo","theme":"dark","tag":"03 · La 1re photo","photo":"photos/lib/photographe-studio-produit.jpg","pos":"40% 50%","fh":86,
+   "huge":"1 clic","hb":700,"hc":"#ffe27a","hs":200,"title":"Dans les résultats,\n*on ne voit qu'elle.*","ty":410,"fs":64,"lh":1.08,
+   "sub":"Ta 1re photo, c'est ta vitrine.\nProduit en grand, fond net, lumière\ndu jour : c'est elle qui décide\nsi on clique chez toi ou à côté."},
+  {"type":"photo","theme":"dark","tag":"04 · En dehors d'Etsy","photo":"photos/lib/telephone-chatgpt-what-can-i-help.jpg","pos":"50% 85%","fh":86,
+   "huge":"Hors Etsy ?","hb":700,"hc":"#ffe27a","hs":130,"title":"Google et ChatGPT\n*ne te connaissent pas.*","ty":410,"fs":62,"lh":1.08,
+   "sub":"Tes clients demandent aussi « idée\ncadeau fait main » à Google ou ChatGPT.\nSans descriptions claires ni avis visibles,\ntu n'apparais pas dans leurs réponses."},
+  {"type":"photo","theme":"dark","tag":"🛠️ Ce que je fais pour toi","photo":"photos/lib/serigraphie-couleurs.jpg","pos":"50% 50%","fh":92,
+   "title":"Je rends ta boutique\n*trouvable.*","ty":560,"fs":66,"lh":1.08,
+   "sub":"✅ J'analyse tes fiches une par une\n✅ Titres, tags et descriptions réécrits,\n     prêts à coller\n✅ Être trouvé sur Google et ChatGPT\n✅ Un plan clair + je t'accompagne"},
+  {"type":"photo","theme":"dark","tag":"🤝 Comment ça se passe","photo":"photos/lib/pinceaux-main.jpg","pos":"50% 30%","fh":92,
+   "title":"Toi, tu crées.\n*Le référencement,\non le fait ensemble.*","ty":540,"fs":64,"lh":1.08,
+   "sub":"1️⃣ Test gratuit de ta boutique (2 min)\n2️⃣ Je te montre les priorités, une par une\n3️⃣ On les met en place ensemble\n     (Etsy, Shopify, Wix, WooCommerce…)"},
+  {"type":"cta","theme":"green","tag":"🎁 Gratuit","title":"Commente\n*AUDIT*\net je regarde ta\nboutique gratuitement,\nen privé.","fs":86,"ty":190,
+   "sub":"Je t'envoie en DM les 3 fiches\nà corriger en premier.\n\nOu teste-la seule en 2 min :\n👉 getstorescore.shop · NOEL10\n\n📤 Envoie ce post à quelqu'un\nqui vend sur Etsy.","sy":760,"ss":40,
+   "emoji":[["💬",860,230,130,10]]}
+ ]
+}
