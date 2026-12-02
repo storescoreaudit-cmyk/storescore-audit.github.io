@@ -655,3 +655,6 @@ Format paysage : utiliser en fond plein écran recadré ou en carte (card) dans 
 - poissons-rouges-aquarium-noir.jpg — Adly Hakim / Unsplash (photo-1720001586147)
 - nageuse-mer-calme.jpg — Ottr Dan / Unsplash (photo-1665071728154)
 - poulet-frit-barquettes-pince.jpg — Brian Chan / Unsplash (photo-1426869981800) (poulet frit en barquettes papier, sans marque ni visage)
+- boite-mouchoirs-sombre.jpg — Sebastian Schuster / Unsplash (photo-1758846945932)
+- homme-mouche-dehors.jpg — Richard Williams / Unsplash (photo-1758812928057) (N&B, homme qui se mouche, visage caché par le mouchoir)
+- boites-mouchoirs-lanterne-vintage.jpg — Far Chinberdiev / Unsplash (photo-1766289198899) (vitrine musée Walmart : boîtes Kleenex années 1950, marque visible)

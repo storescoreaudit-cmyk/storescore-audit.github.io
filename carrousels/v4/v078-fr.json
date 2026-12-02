@@ -1,0 +1,33 @@
+{
+ "lang": "fr",
+ "accent": "#5ab8ff",
+ "accent_fg": "#0a1a2a",
+ "slides": [
+  {"type":"photo","theme":"dark","tag":"📖 Histoire vraie","photo":"photos/lib/boite-mouchoirs-sombre.jpg","pos":"40% 40%","fh":72,
+   "mag":"Kleenex · 1924","title":"Ils vendaient\nun démaquillant.\nLeurs clients\n*s'en servaient\npour se moucher.*","ty":300,"fs":84,"lh":1.06,
+   "sub":"L'histoire vraie de Kleenex, et ce qu'elle\ndit de tes fiches produits 👇"},
+  {"type":"photo","theme":"dark","tag":"01 · Le début","photo":"photos/lib/usine-cartons-machines.jpg","pos":"50% 50%","fh":86,
+   "huge":"1914","hb":690,"hs":300,"hc":"#a8dcff","title":"un « coton »\n*sans coton.*","ty":400,"fs":64,"lh":1.08,
+   "sub":"Kimberly-Clark crée la Cellucotton,\nune ouate de cellulose. Pendant la guerre,\nelle sert de pansement et de filtre\npour masques à gaz (Kimberly-Clark)."},
+  {"type":"photo","theme":"dark","tag":"02 · Le problème","photo":"photos/lib/cartons-pile-fond-brun.jpg","pos":"50% 50%","fh":86,
+   "huge":"1918","hb":690,"hs":300,"hc":"#a8dcff","title":"La guerre s'arrête.\n*Les stocks restent.*","ty":400,"fs":64,"lh":1.08,
+   "sub":"Plus de masques à gaz à fabriquer.\nL'entreprise se retrouve avec\nun surplus de Cellucotton\nsur les bras (Kimberly-Clark)."},
+  {"type":"photo","theme":"dark","tag":"03 · Le lancement","photo":"photos/lib/creme-pot-mains-peignoir.jpg","pos":"50% 50%","fh":86,
+   "huge":"1924","hb":690,"hs":300,"hc":"#a8dcff","title":"Kleenex, pour enlever\n*la crème démaquillante.*","ty":400,"fs":58,"lh":1.08,
+   "sub":"100 feuilles pour 65 cents. Les pubs\nmontrent des stars de cinéma qui\nse démaquillent avec. Le message est\nclair… et à côté (Kimberly-Clark)."},
+  {"type":"photo","theme":"dark","tag":"04 · Le courrier","photo":"photos/lib/stylo-bille-lettre-dear.jpg","pos":"50% 50%","fh":86,
+   "huge":"Atchoum","hb":690,"hs":220,"hc":"#a8dcff","title":"Les clients écrivent :\n*« on se mouche avec ».*","ty":400,"fs":60,"lh":1.08,
+   "sub":"Les lettres affluent chez Kimberly-Clark.\nLes gens ont trouvé leur propre usage :\nun mouchoir qu'on jette après\nl'avoir utilisé (Kimberly-Clark)."},
+  {"type":"photo","theme":"dark","tag":"05 · Le déclic","photo":"photos/lib/homme-mouche-dehors.jpg","pos":"50% 40%","fh":86,
+   "huge":"×2","hb":690,"hs":320,"hc":"#a8dcff","title":"Ils changent les mots.\n*Pas le produit.*","ty":400,"fs":64,"lh":1.08,
+   "sub":"1930 : Kleenex devient « le mouchoir\nque l'on peut jeter ». Les ventes\ndoublent dès la 1re année de la campagne\n(Kimberly-Clark, Encyclopedia.com)."},
+  {"type":"quote","style":"min","theme":"dark","tag":"💬 Le slogan de 1930","title":"Le mouchoir que *l'on peut jeter.*",
+   "author":"« The handkerchief you can throw away »\nKleenex, 1930 (Kimberly-Clark)","ty":420,"tr":80,"fs":104,"sy":1000},
+  {"type":"photo","theme":"dark","tag":"💡 Et ta boutique ?","photo":"photos/lib/telephone-resultats-recherche.jpg","pos":"50% 30%","fh":90,
+   "title":"Tes clients ne tapent\npas tes mots.\n*Ils tapent les leurs.*","ty":540,"fs":66,"lh":1.08,
+   "sub":"✅ Relis tes avis : quels mots reviennent ?\n✅ Mets-les dans tes titres et descriptions\n✅ Réponds à leurs vraies questions\n✅ Google et ChatGPT te trouvent avec"},
+  {"type":"cta","theme":"green","tag":"🎁 Gratuit","title":"Commente\n*AUDIT*\net je regarde ta\nboutique gratuitement,\nen privé.","fs":86,"ty":190,
+   "sub":"Je t'envoie en DM les 3 titres\nà réécrire avec les mots de tes clients.\n\nOu teste-la seule en 2 min :\n👉 getstorescore.shop · NOEL10\n\n📤 Envoie ce post à quelqu'un\nqui a une boutique en ligne.","sy":760,"ss":40,
+   "emoji":[["🤧",860,230,130,10]]}
+ ]
+}
