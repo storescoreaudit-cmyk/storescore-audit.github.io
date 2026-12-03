@@ -1,0 +1,31 @@
+{
+ "lang": "fr",
+ "accent": "#ff7a59",
+ "accent_fg": "#111",
+ "slides": [
+  {"type":"photo","theme":"dark","tag":"📸 Instagram · Shopify","photo":"photos/lib/telephone-photo-mains-interieur.jpg","pos":"50% 40%","fh":92,
+   "title":"Tu postes sur\nInstagram.\n*Des likes.\nZéro vente ?*","ty":380,"fs":92,"lh":1.12,
+   "sub":"4 raisons pour lesquelles tes abonnés\nn'achètent pas (et comment être trouvé\nsur Google et ChatGPT) 👇"},
+  {"type":"photo","theme":"dark","tag":"01 · Le lien en bio","photo":"photos/lib/telephone-notifications-ecran-verrouille.jpg","pos":"50% 40%","fh":86,
+   "huge":"3 clics","hb":700,"hc":"#ffb199","hs":200,"title":"Ton lien mène\n*à l'accueil.*","ty":410,"fs":68,"lh":1.08,
+   "sub":"Elle a aimé le collier du post.\nElle arrive sur l'accueil, cherche,\nne trouve pas… et ferme.\nEnvoie-la directement sur le produit."},
+  {"type":"photo","theme":"dark","tag":"02 · Le post s'efface","photo":"photos/lib/sablier-lumieres.jpg","pos":"50% 50%","fh":86,
+   "huge":"Et après ?","hb":700,"hc":"#ffb199","hs":150,"title":"Ton post sort du fil.\n*Google, lui, reste.*","ty":410,"fs":64,"lh":1.08,
+   "sub":"Un post vit quelques jours.\nUne fiche produit bien titrée peut être\ntrouvée sur Google pendant des mois :\n« bague argent fine femme », pas « Nina »."},
+  {"type":"photo","theme":"dark","tag":"03 · Les questions en DM","photo":"photos/lib/friperie-cliente.jpg","pos":"50% 30%","fh":86,
+   "huge":"« Dispo ? »","hb":700,"hc":"#ffb199","hs":170,"title":"Tu réponds toujours\n*aux mêmes questions ?*","ty":410,"fs":62,"lh":1.08,
+   "sub":"Taille, délai, entretien, livraison.\nSi la réponse n'est pas sur ta fiche\nproduit, beaucoup n'osent pas demander.\nIls partent sans rien dire."},
+  {"type":"photo","theme":"dark","tag":"04 · L'IA","photo":"photos/lib/telephone-chatgpt-ask-anything.jpg","pos":"50% 60%","fh":86,
+   "huge":"ChatGPT ?","hb":760,"hc":"#ffb199","hs":170,"title":"On lui demande\n*une idée cadeau.*\nIl ne te cite pas.","ty":420,"fs":62,"lh":1.08,
+   "sub":"Tes clients cherchent aussi hors\nd'Instagram. Sans textes clairs ni avis\nvisibles, ta boutique n'existe pas\ndans les réponses de Google et ChatGPT."},
+  {"type":"photo","theme":"dark","tag":"🛠️ Ce que je fais pour toi","photo":"photos/lib/couture-mains-machine.jpg","pos":"50% 50%","fh":92,
+   "title":"Tes posts attirent.\n*Ta boutique vend.*","ty":560,"fs":68,"lh":1.08,
+   "sub":"✅ J'analyse ta boutique, fiche par fiche\n✅ Titres et descriptions réécrits,\n     prêts à coller\n✅ Être trouvé sur Google et ChatGPT\n✅ Un plan clair + je t'accompagne"},
+  {"type":"photo","theme":"dark","tag":"🤝 Comment ça se passe","photo":"photos/lib/femme-bureau-laptop.jpg","pos":"50% 40%","fh":92,
+   "title":"Toi, tu crées.\n*Le reste, on le fait\nensemble.*","ty":540,"fs":64,"lh":1.08,
+   "sub":"1️⃣ Test gratuit de ta boutique (2 min)\n2️⃣ Je te montre les priorités, une par une\n3️⃣ On les met en place ensemble\n     (Shopify, Etsy, Wix, WooCommerce…)"},
+  {"type":"cta","theme":"green","tag":"🎁 Gratuit","title":"Commente\n*AUDIT*\net je regarde ta\nboutique gratuitement,\nen privé.","fs":86,"ty":190,
+   "sub":"Je t'envoie en DM les 3 choses\nà corriger en premier.\n\nOu teste-la seule en 2 min :\n👉 getstorescore.shop · NOEL10\n\n📤 Envoie ce post à quelqu'un\nqui vend sur Instagram.","sy":760,"ss":40,
+   "emoji":[["💬",860,230,130,10]]}
+ ]
+}
