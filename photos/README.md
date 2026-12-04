@@ -666,3 +666,11 @@ Format paysage : utiliser en fond plein écran recadré ou en carte (card) dans 
 - mug-soleil-table-bois.jpg — Sebastian Schuster / Unsplash (photo-1782177628371)
 - trois-mugs-etagere-vert.jpg — Aleksandra Dementeva / Unsplash (photo-1775029676778)
 - ceramiques-etageres-atelier.jpg — Khanh Do / Unsplash (photo-1764072396689)
+- pub-irlandais-musique.jpg — Jonathan Borba / Unsplash (photo-1779455665174, TA5bVI9qiLY) — pub irlandais, musique live, enseignes Guinness
+- pluvier-plage-rochers.jpg — Pete Godfrey / Unsplash (photo-1753604145306, yM43nUQzKzU) — pluvier (grand gravelot) sur galets
+- pub-bar-bois-deux-personnes.jpg — Jonathan Borba / Unsplash (photo-1779372178480, gmCxK7_mIRo)
+- pub-interieur-traditionnel.jpg — Jonathan Borba / Unsplash (photo-1779372178574, H7QPTj-8aF8)
+- machine-ecrire-noire-marron.jpg — Andrew Seaman / Unsplash (photo-1521225753516, -m88z7ily-w)
+- biere-tireuse-verre.jpg — Amie Johnson / Unsplash (photo-1546622891, VJXLzQi5TlE)
+- pinte-biere-table-bois.jpg — Amy Vann / Unsplash (photo-1700481423812) — verre logo loutre, non utilisée
+- verre-bar-noir-blanc.jpg — David Valentine / Unsplash (photo-1725834387320) — non utilisée
