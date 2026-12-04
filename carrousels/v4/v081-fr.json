@@ -1,0 +1,31 @@
+{
+ "lang": "fr",
+ "accent": "#5eead4",
+ "accent_fg": "#06231e",
+ "slides": [
+  {"type":"photo","theme":"dark","tag":"📋 Shopify · Etsy · Wix","photo":"photos/lib/imprimante-bouton.jpg","pos":"50% 35%","fh":92,
+   "title":"Ta fiche produit,\nc'est un *copier-\ncoller du\nfournisseur ?*","ty":360,"fs":90,"lh":1.12,
+   "sub":"4 raisons pour lesquelles ça t'empêche\nd'être trouvé sur Google et ChatGPT\n(et de vendre plus) 👇"},
+  {"type":"photo","theme":"dark","tag":"01 · Le même texte partout","photo":"photos/lib/tshirts-noirs-portant-blanc.jpg","pos":"50% 50%","fh":86,
+   "huge":"Ctrl+C","hb":700,"hc":"#a7f3e8","hs":200,"title":"Ton texte existe\n*sur des dizaines\nde sites.*","ty":400,"fs":64,"lh":1.08,
+   "sub":"Google évite d'afficher 10 fois\nla même description. Il en garde\nsouvent une seule : rarement la tienne.\nUn texte à toi, c'est une chance en plus."},
+  {"type":"photo","theme":"dark","tag":"02 · Le ton catalogue","photo":"photos/lib/entrepot-rayonnages.jpg","pos":"60% 50%","fh":86,
+   "huge":"Réf. 4471-B","hb":700,"hc":"#a7f3e8","hs":140,"title":"Ta fiche parle\ncomme un entrepôt.\n*Ton client, lui,\ncherche un cadeau.*","ty":380,"fs":60,"lh":1.08,
+   "sub":"« Matière : coton. Coloris : noir. »\nOK. Mais pour qui ? Pour quelle occasion ?\nÇa taille comment ? Les mots de tes clients\nsont ceux qu'ils tapent sur Google."},
+  {"type":"photo","theme":"dark","tag":"03 · Les photos du fournisseur","photo":"photos/lib/studio-photo-projecteurs.jpg","pos":"50% 50%","fh":86,
+   "huge":"Déjà vu","hb":700,"hc":"#a7f3e8","hs":190,"title":"Les mêmes photos\nqu'ailleurs.\n*Pourquoi acheter\nchez toi ?*","ty":390,"fs":60,"lh":1.08,
+   "sub":"Si ta photo est aussi sur 3 autres sites,\nle client compare… le prix. Une photo\nà toi (portée, à l'échelle, en vrai)\nrassure et te distingue."},
+  {"type":"photo","theme":"dark","tag":"04 · L'IA","photo":"photos/lib/telephone-chatgpt-what-can-i-help.jpg","pos":"50% 50%","fh":86,
+   "huge":"ChatGPT ?","hb":760,"hc":"#a7f3e8","hs":170,"title":"ChatGPT ne voit\n*aucune différence*\nentre toi et les autres.","ty":420,"fs":60,"lh":1.08,
+   "sub":"Pour te recommander, il lui faut\nce que toi seul peux dire : ton histoire,\ntes délais, ton service, tes avis.\nPas la fiche du fournisseur."},
+  {"type":"photo","theme":"dark","tag":"🛠️ Ce que je fais pour toi","photo":"photos/lib/stylo-bleu-carnet-bois.jpg","pos":"50% 50%","fh":92,
+   "title":"Tes produits.\n*Tes mots à toi.*","ty":560,"fs":72,"lh":1.08,
+   "sub":"✅ J'analyse ta boutique, fiche par fiche\n✅ Titres et descriptions réécrits,\n     uniques et prêts à coller\n✅ Être trouvé sur Google et ChatGPT\n✅ Un plan clair + je t'accompagne"},
+  {"type":"photo","theme":"dark","tag":"🤝 Comment ça se passe","photo":"photos/lib/reunion-duo-business.jpg","pos":"50% 40%","fh":92,
+   "title":"Tu vends.\n*Les fiches, on les\nréécrit ensemble.*","ty":540,"fs":64,"lh":1.08,
+   "sub":"1️⃣ Test gratuit de ta boutique (2 min)\n2️⃣ Je te montre les priorités, une par une\n3️⃣ On les met en place ensemble\n     (Shopify, Etsy, Wix, WooCommerce…)"},
+  {"type":"cta","theme":"green","tag":"🎁 Gratuit","title":"Commente\n*AUDIT*\net je regarde ta\nboutique gratuitement,\nen privé.","fs":86,"ty":190,
+   "sub":"Je t'envoie en DM les 3 fiches\nà réécrire en premier.\n\nOu teste-la seul(e) en 2 min :\n👉 getstorescore.shop · NOEL10\n\n📤 Envoie ce post à quelqu'un\nqui a une boutique en ligne.","sy":760,"ss":40,
+   "emoji":[["💬",860,230,130,10]]}
+ ]
+}
