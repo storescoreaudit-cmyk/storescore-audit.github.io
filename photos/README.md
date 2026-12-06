@@ -676,3 +676,12 @@ Format paysage : utiliser en fond plein écran recadré ou en carte (card) dans 
 - verre-bar-noir-blanc.jpg — David Valentine / Unsplash (photo-1725834387320) — non utilisée
 - commercante-comptoir-sourire.jpg — Omar Lopez / Unsplash (photo-1687293233211) — commerçante souriante devant un comptoir, néon « Good S…y »
 - merci-papier-stylo-bois.jpg — Kelly Sikkema / Unsplash (photo-1549032305) — carte « thanks! » + feutre sur bois sombre
+- pull-vert-marguerites.jpg — Liana S / Unsplash (photo-1760127537832, AiF7muLqvX8)
+- pulls-portant-couleurs.jpg — Markus Winkler / Unsplash (photo-1582719188393, PQmXUxmfR44)
+- crochet-vert-pelote.jpg — Renata K. Needham / Unsplash (photo-1781995417415, c9HGlHTG8ik)
+- pulls-plies-tabouret.jpg — Katya Azimova / Unsplash (photo-1760013529817, oh1VbM3Gb6Q)
+- pull-maille-ombre-gros-plan.jpg — Yuliia Pakhomova / Unsplash (photo-1773747203076, PMdJl8L3Ajo)
+- mains-tricots-couleurs.jpg — Dan Gold / Unsplash (photo-1517677208171, aJN-jjFLyCU)
+- tricot-laine-orange-aiguilles.jpg — Yuliia Pakhomova / Unsplash (photo-1773747203069, bX5AIwxPTUs)
+- pulls-plies-neutres.jpg — Katya Azimova / Unsplash (photo-1760013531865, 05O5v_aBkO0) — non utilisée en couverture
+- femme-pull-rouge-boite.jpg — Laura Chouette / Unsplash (photo-1608984361471) — sac Prada visible, NE PAS utiliser

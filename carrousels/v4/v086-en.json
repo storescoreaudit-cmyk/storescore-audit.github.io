@@ -1,0 +1,139 @@
+{
+ "lang": "en",
+ "accent": "#ffb4a2",
+ "accent_fg": "#2a0c06",
+ "slides": [
+  {
+   "type": "photo",
+   "theme": "dark",
+   "tag": "🧶 Before / After",
+   "photo": "photos/lib/pull-vert-marguerites.jpg",
+   "pos": "50% 40%",
+   "fh": 88,
+   "title": "Same sweater.\nSame price.\n*Only the words\nchanged.*",
+   "ty": 360,
+   "fs": 96,
+   "lh": 1.04,
+   "sub": "One product page, rewritten to get found\non Google and ChatGPT. Swipe 👉\n(made-up example, not a real shop)"
+  },
+  {
+   "type": "photo",
+   "theme": "dark",
+   "tag": "❌ Before · the title",
+   "photo": "photos/lib/pulls-portant-couleurs.jpg",
+   "pos": "50% 50%",
+   "fh": 90,
+   "huge": "“#12”",
+   "hb": 700,
+   "hs": 260,
+   "hc": "#ff6b6b",
+   "title": "That's what Google reads.\n*Nobody searches for it.*",
+   "ty": 430,
+   "fs": 60,
+   "lh": 1.08,
+   "sub": "People type “hand-knit wool sweater”,\nnot “Sweater #12 | Knit Studio”.\nA vague title = an invisible page."
+  },
+  {
+   "type": "photo",
+   "theme": "dark",
+   "tag": "✅ After · the title",
+   "photo": "photos/lib/crochet-vert-pelote.jpg",
+   "pos": "50% 50%",
+   "fh": 92,
+   "title": "“Hand-Knit Merino\nWool Sweater, Forest\nGreen, Crew Neck”",
+   "ty": 560,
+   "fs": 74,
+   "lh": 1.06,
+   "sub": "Product + material + color + style.\nThe exact words a buyer types.\nThat's how you get found on Google."
+  },
+  {
+   "type": "photo",
+   "theme": "dark",
+   "tag": "❌ Before · the description",
+   "photo": "photos/lib/pulls-plies-tabouret.jpg",
+   "pos": "50% 50%",
+   "fh": 88,
+   "huge": "1 LINE",
+   "hb": 700,
+   "hs": 230,
+   "hc": "#ff6b6b",
+   "title": "“So cozy, perfect\nfor winter ❄️”\n*5 questions left.*",
+   "ty": 410,
+   "fs": 62,
+   "lh": 1.08,
+   "sub": "Which size should I take? Is it itchy?\nHow do I wash it? Will it shrink?\nWill it arrive before Christmas?\nNo answer = no sale."
+  },
+  {
+   "type": "photo",
+   "theme": "dark",
+   "tag": "✅ After · the description",
+   "photo": "photos/lib/pull-maille-ombre-gros-plan.jpg",
+   "pos": "50% 50%",
+   "fh": 92,
+   "title": "Every question\nanswered *before\nit's asked.*",
+   "ty": 500,
+   "fs": 70,
+   "lh": 1.06,
+   "sub": "📏 True to size · model is 5'7\", wears M\n🐑 100% merino: soft, not itchy\n🧼 Hand wash cold, dry flat\n✋ Knit by hand: each one is unique\n🎄 Ships in 48 h · order by Dec 18"
+  },
+  {
+   "type": "photo",
+   "theme": "dark",
+   "tag": "📸 Before / after · proof",
+   "photo": "photos/lib/mains-tricots-couleurs.jpg",
+   "pos": "50% 50%",
+   "fh": 90,
+   "title": "1 flat-lay shot\n→ *4 real ones.*",
+   "ty": 470,
+   "fs": 66,
+   "lh": 1.08,
+   "sub": "Worn, front and back · the knit\nup close · on someone with their height ·\nall the colors side by side. Then 2-3\nreviews about the fit under the price."
+  },
+  {
+   "type": "photo",
+   "theme": "dark",
+   "tag": "🤖 Why ChatGPT cares",
+   "photo": "photos/lib/tricot-laine-orange-aiguilles.jpg",
+   "pos": "50% 50%",
+   "fh": 90,
+   "title": "“Warm hand-knit sweater\ngift for my mom?”\n*AI can only pick\npages it understands.*",
+   "ty": 430,
+   "fs": 58,
+   "lh": 1.16,
+   "sub": "Material, fit, care, price, delivery\nin plain words = a page ChatGPT can\nrecommend. “Sweater #12” = skipped."
+  },
+  {
+   "type": "photo",
+   "theme": "dark",
+   "tag": "🔖 Save this formula",
+   "photo": "photos/lib/pulls-plies-neutres.jpg",
+   "pos": "50% 50%",
+   "fh": 96,
+   "title": "Sell more on Shopify\nor Etsy: *steal this.*",
+   "ty": 620,
+   "fs": 66,
+   "lh": 1.08,
+   "sub": "TITLE = product + material + color\n+ style / how it's made\nPAGE = fit · size guide · care · delivery\ndate · real photos · reviews under price"
+  },
+  {
+   "type": "cta",
+   "theme": "green",
+   "tag": "🎁 Free",
+   "title": "Comment\n*AUDIT*\nand I'll look at your\nstore for free,\nin private.",
+   "fs": 86,
+   "ty": 190,
+   "sub": "I'll DM you the product page to fix\nfirst, and why it's not getting found.\n\nOr test it yourself in 2 min:\n👉 getstorescore.shop · NOEL10\n\n📤 Send this to someone with a shop.",
+   "sy": 760,
+   "ss": 40,
+   "emoji": [
+    [
+     "💬",
+     860,
+     230,
+     130,
+     10
+    ]
+   ]
+  }
+ ]
+}
