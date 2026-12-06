@@ -674,3 +674,5 @@ Format paysage : utiliser en fond plein écran recadré ou en carte (card) dans 
 - biere-tireuse-verre.jpg — Amie Johnson / Unsplash (photo-1546622891, VJXLzQi5TlE)
 - pinte-biere-table-bois.jpg — Amy Vann / Unsplash (photo-1700481423812) — verre logo loutre, non utilisée
 - verre-bar-noir-blanc.jpg — David Valentine / Unsplash (photo-1725834387320) — non utilisée
+- commercante-comptoir-sourire.jpg — Omar Lopez / Unsplash (photo-1687293233211) — commerçante souriante devant un comptoir, néon « Good S…y »
+- merci-papier-stylo-bois.jpg — Kelly Sikkema / Unsplash (photo-1549032305) — carte « thanks! » + feutre sur bois sombre
