@@ -1,0 +1,31 @@
+{
+ "lang": "en",
+ "accent": "#ffd166",
+ "accent_fg": "#2a1f04",
+ "slides": [
+  {"type":"photo","theme":"dark","tag":"📊 New data","photo":"photos/lib/telephone-nuit-shanghai.jpg","pos":"50% 50%","fh":74,
+   "mag":"Salesforce · Dec 3, 2026","title":"Cyber Week 2026:\n1 shopper in 5\nstarted *inside\nan AI tool.*","ty":300,"fs":84,"lh":1.05,
+   "sub":"Not on Google. Not on your homepage.\nWhat it means for your online store 👇"},
+  {"type":"photo","theme":"dark","tag":"01 · The total","photo":"photos/lib/sacs-shopping-main-couleurs.jpg","pos":"50% 50%","fh":86,
+   "huge":"$352B","hb":690,"hs":280,"hc":"#ffd166","title":"spent online\n*in one week.*","ty":400,"fs":64,"lh":1.08,
+   "sub":"Global Cyber Week sales, Nov 24-30,\n2026. Up 4.7% vs last year\n(Salesforce, Dec 3)."},
+  {"type":"photo","theme":"dark","tag":"02 · The start","photo":"photos/lib/telephone-chatgpt-what-can-i-help.jpg","pos":"50% 50%","fh":88,
+   "huge":"1 IN 5","hb":690,"hs":260,"hc":"#ffd166","title":"shoppers started\n*inside an AI tool.*","ty":400,"fs":64,"lh":1.08,
+   "sub":"They asked an assistant first:\n\"What should I buy for...?\"\nThen they clicked (Salesforce)."},
+  {"type":"photo","theme":"dark","tag":"03 · The traffic","photo":"photos/lib/telephone-appli-mains-sombre.jpg","pos":"50% 50%","fh":88,
+   "huge":"+93%","hb":690,"hs":300,"hc":"#ffd166","title":"AI referral traffic\n*to brands.*","ty":400,"fs":64,"lh":1.08,
+   "sub":"Visits sent by AI search engines,\nchatbots, agents and AI social feeds\nnearly doubled (Salesforce)."},
+  {"type":"photo","theme":"dark","tag":"04 · The money","photo":"photos/lib/carte-credit-laptop.jpg","pos":"50% 50%","fh":88,
+   "huge":"$77.5B","hb":690,"hs":250,"hc":"#ffd166","title":"of sales driven by\n*AI and agents.*","ty":400,"fs":64,"lh":1.08,
+   "sub":"About 22% of all Cyber Week\nonline sales worldwide\n(Salesforce, Dec 3)."},
+  {"type":"photo","theme":"dark","tag":"05 · The screen","photo":"photos/lib/metro-voyageurs-telephones.jpg","pos":"50% 50%","fh":88,
+   "huge":"81%","hb":690,"hs":320,"hc":"#ffd166","title":"of U.S. traffic\n*came from phones.*","ty":400,"fs":64,"lh":1.08,
+   "sub":"And 71% of online orders.\nYour store is a phone screen\nfirst (Salesforce)."},
+  {"type":"photo","theme":"dark","tag":"💡 And your store?","photo":"photos/lib/telephone-resultats-recherche.jpg","pos":"50% 40%","fh":90,
+   "title":"An AI only\nrecommends\n*what it can read.*","ty":545,"fs":64,"lh":1.08,
+   "sub":"✅ Titles with the words buyers type\n✅ Price, size, delivery date in text\n✅ Reviews written on the page\n✅ Fast and clear on a phone\n✅ That's how you get found on\n     Google and ChatGPT"},
+  {"type":"cta","theme":"green","tag":"🎁 Free","title":"Comment\n*AUDIT*\nand I'll look at your\nstore for free,\nin private.","fs":86,"ty":190,
+   "sub":"I'll DM you what ChatGPT sees (and\nmisses) on your product pages.\n\nOr test it yourself in 2 min:\n👉 getstorescore.shop · NOEL10\n\n📤 Send this to someone with a shop.","sy":760,"ss":40,
+   "emoji":[["🤖",860,230,130,10]]}
+ ]
+}
